@@ -2306,9 +2306,9 @@
    "regions": [],
    "forWhat": "A one-time grant for respite care, paid directly to the chosen care provider.",
    "amount": "One-time respite grant (amount not published)",
-   "status": "closed",
+   "status": "window",
    "window": "Closed now. The next application window runs December 15, 2026 to January 15, 2027.",
-   "deadline": "2027-01-15",
+   "deadline": null,
    "eligibility": [
     "Confirmed ALS diagnosis",
     "One grant per recipient, paid directly to the respite provider"
@@ -3503,7 +3503,7 @@
    "amount": "Not published",
    "status": "window",
    "window": "Annual: online applications open February 1 and must be submitted by March 1. The 2026 round is closed ('Applications no longer accepted'); the next window should be February 1 to March 1, 2027.",
-   "deadline": "2027-03-01",
+   "deadline": null,
    "eligibility": [
     "New York State resident",
     "Graduating high-school senior accepted (or expecting acceptance) to an accredited college",
@@ -3540,7 +3540,7 @@
    "amount": "Not published",
    "status": "window",
    "window": "Annual; application deadline May 1 (the listing gives no year). The May 1, 2026 deadline has passed; the next should be May 1, 2027.",
-   "deadline": "2027-05-01",
+   "deadline": null,
    "eligibility": [
     "Child, stepchild, grandchild, spouse, domestic partner or primary caregiver of a person with ALS",
     "Graduate of a Maine high school or GED program",
@@ -4166,7 +4166,7 @@
    "amount": "$1,000 (one award per year)",
    "status": "window",
    "window": "Applications accepted January 1 to June 1 each year; recipient announced in August",
-   "deadline": "2027-06-01",
+   "deadline": null,
    "eligibility": [
     "Primary, unpaid caregiver for a family member with a chronic condition needing ongoing in-home care",
     "US legal resident starting a full-time 2-year, 4-year or graduate program in the fall",

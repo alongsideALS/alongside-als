@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "note": "Active registry entries the weekly refresh did not add because the ALS link is unclear. Add an id to data/trials.json (python3 _src/update_trials.py ... --include NCT...) or to _src/ct-reviewed.json to stop it reappearing.",
  "candidates": [
   {
@@ -962,6 +962,65 @@
     "Poland",
     "Spain",
     "United Kingdom",
+    "United States"
+   ]
+  },
+  {
+   "id": "NCT05635266",
+   "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+   "status": "RECRUITING",
+   "conditions": [
+    "Age-Related Macular Degeneration",
+    "Allergies",
+    "Alpha-Gal Syndrome",
+    "Alzheimer Disease",
+    "Amyloidosis",
+    "Ankylosing Spondylitis",
+    "Arthritis",
+    "Alopecia Areata",
+    "Asthma",
+    "Atopic Dermatitis",
+    "Autism",
+    "Autoimmune Hepatitis",
+    "Behcet's Disease",
+    "Beta-Thalassemia",
+    "Cancer",
+    "Celiac Disease",
+    "Kidney Diseases",
+    "COPD",
+    "Crohn Disease",
+    "Cystic Fibrosis",
+    "Diabetes",
+    "Dravet Syndrome",
+    "DMD",
+    "Fibromyalgia",
+    "Graves Disease",
+    "Thyroid Diseases",
+    "Hepatitis",
+    "Hidradenitis Suppurativa",
+    "ITP",
+    "Leukemia",
+    "ALS",
+    "Lupus or SLE",
+    "Lymphoma",
+    "Multiple Sclerosis",
+    "Myasthenia Gravis",
+    "Heart Diseases",
+    "Parkinson Disease",
+    "Pemphigus Vulgaris",
+    "Cirrhosis",
+    "Psoriasis",
+    "Schizophrenia",
+    "Scleroderma",
+    "Sickle Cell Disease",
+    "Stroke",
+    "Ulcerative Colitis",
+    "Vasculitis",
+    "Vitiligo"
+   ],
+   "start": "2021-10-26",
+   "sponsor": "Sanguine Biosciences",
+   "countries": [
     "United States"
    ]
   },
@@ -2048,7 +2107,7 @@
    "conditions": [
     "Spinal Muscular Atrophy"
    ],
-   "start": "2026-11",
+   "start": "2027-01",
    "sponsor": "St. Jude Children's Research Hospital",
    "countries": [
     "United States"
@@ -2209,6 +2268,19 @@
    "countries": [
     "Turkey (Türkiye)"
    ]
+  },
+  {
+   "id": "NCT07968662",
+   "title": "A Phase 3 Study of AJ201 (Rosolutamide) in Spinal and Bulbar Muscular Atrophy: ROMA-KD",
+   "status": "NOT_YET_RECRUITING",
+   "conditions": [
+    "Spinal and Bulbar Muscular Atrophy",
+    "Kennedy's Disease",
+    "SBMA"
+   ],
+   "start": "2027-02",
+   "sponsor": "AnnJi Pharmaceutical Co., Ltd.",
+   "countries": []
   }
  ]
 }

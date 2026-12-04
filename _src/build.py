@@ -266,6 +266,7 @@ FOOTER = '''<div class="install-hint" id="installHint" hidden role="region" aria
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 '''
 
+from build_detail import fit_title, BRAND
 urls = []
 build_images()
 build_icons()
@@ -276,7 +277,7 @@ for f in sorted((SRC/'pages').glob('*.html')):
     t, d, p = [x.strip() for x in m.groups()]
     body = s[m.end():]
     url = page_url(f.name)
-    full = t if "Alongside ALS" in t else f"{t} · Alongside ALS"
+    full = t if "Alongside ALS" in t else fit_title([t + BRAND, t])
     robots = "noindex, follow" if f.name in ("my-plan.html", "404.html", "offline.html") else "index, follow, max-image-preview:large, max-snippet:-1"
     jsonld = []
     if f.name == "index.html":
@@ -307,6 +308,14 @@ for f in sorted((SRC/'pages').glob('*.html')):
         qa = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', body.split('id="faq"', 1)[1].split('</section>', 1)[0], re.S)
         if qa: jsonld = list(jsonld or []) + [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": html.unescape(re.sub(r"<[^>]+>", "", q)), "acceptedAnswer": {"@type": "Answer", "text": html.unescape(re.sub(r"<[^>]+>", "", a))}} for q, a in qa]}]
+    if not jsonld and robots.startswith("index"):
+        # guide pages with no richer type: say what the page is and where it sits in the site
+        label = next((lab for href, lab, key, _ in NAV if href == f.name), re.split(r"[:·]", t)[0].strip())
+        jsonld = [{"@context": "https://schema.org", "@type": "AboutPage" if f.name == "about.html" else "WebPage", "name": t, "url": url, "description": d,
+                   "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": SITE + "/"}},
+                  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                      {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                      {"@type": "ListItem", "position": 2, "name": label}]}]
     out = (head.replace('{{FULLTITLE}}', esc(full)).replace('{{TITLE}}', esc(t)).replace('{{DESC}}', esc(d))
            .replace('{{URL}}', url).replace('{{ROBOTS}}', robots).replace('{{JSONLD}}', ld(jsonld)).replace('{{PAGE}}', p)
            .replace('{{CSS_V}}', CSS_V).replace('{{HEADER}}', header(p))
@@ -320,7 +329,8 @@ for f in sorted((SRC/'pages').glob('*.html')):
 import build_detail
 def _wrap_detail(name, t, d, body, jsonld, nav_key):
     url = SITE + "/" + name
-    full = f"{t} · Alongside ALS"
+    if isinstance(t, tuple): t, full = t          # (sharing title, search title that fits)
+    else: full = fit_title([t + BRAND, t])
     if 'id="faq"' in body and f.name != "understanding-als.html":
         qa = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', body.split('id="faq"', 1)[1].split('</section>', 1)[0], re.S)
         if qa: jsonld = list(jsonld or []) + [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

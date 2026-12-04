@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /my-plan
 Disallow: /api/
 Disallow: /_src/
 

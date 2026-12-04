@@ -24,6 +24,15 @@ def clip(text, n=160, sentence=True):
     i = cut.rfind(" ")
     return (cut[:i] if i > n * 0.6 else cut).rstrip(",;:") + "…"
 
+BRAND = " · Alongside ALS"
+TITLE_MAX = 60   # search results cut titles off at about this many characters
+
+def fit_title(cands, n=TITLE_MAX):
+    """The first candidate that fits in n characters; if none does, the last one cut at a word boundary."""
+    for c in cands:
+        if len(c) <= n: return c
+    return clip(cands[-1], n - 1, sentence=False)
+
 def status_pill(g, today):
     st = g.get("status"); dl = g.get("deadline")
     if dl:
@@ -61,7 +70,7 @@ def breadcrumb_ld(site, parts):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": t, **({"item": site + h} if h else {})} for i, (t, h) in enumerate(parts)]}
 
-def program_page(g, kind, site, today, by_state):
+def program_page(g, kind, site, today, by_state, shared_names=()):
     plural = "grants" if kind == "grant" else "services"
     label = "Grant" if kind == "grant" else "Service"
     cls, lab = status_pill(g, today)
@@ -108,11 +117,19 @@ def program_page(g, kind, site, today, by_state):
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": g["name"], "url": f"{site}/{kind}/{g['id']}", "description": g.get("forWhat", ""),
            "dateModified": g.get("lastVerified"), "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": site + "/"},
            "about": {"@type": "Organization", "name": g.get("org", ""), "url": g.get("url")}}, breadcrumb_ld(site, parts)]
-    title = f'{g["name"]} ({g.get("org", "")})' if len(g["name"]) + len(g.get("org", "")) < 56 else g["name"]
+    name, org = g["name"], g.get("org", "")
+    with_org = f"{name} ({org})" if org else name
+    if name in shared_names and org:
+        # two programs share this name: the organization has to stay in the title to tell them apart
+        title = with_org
+        head_title = fit_title([with_org + BRAND, with_org, f"{clip(name, max(20, TITLE_MAX - len(org) - 4), sentence=False)} ({org})"])
+    else:
+        title = with_org if len(name) + len(org) < 56 else name
+        head_title = fit_title([with_org + BRAND, with_org, name + BRAND, name])
     where_s = ", ".join(STATE_NAMES.get(r, r) for r in (g.get("regions") or [])[:3])
     lead = ("ALS grant" if kind == "grant" else "ALS service") + (f" in {where_s}" if where_s and g.get("scope") != "National" else " (nationwide)") + (f": {g['amount']}. " if g.get("amount") and len(g["amount"]) < 45 and g["amount"].lower() != "free" else ". ")
     desc = clip(lead + g.get("forWhat", ""), 160)
-    return title, desc, body, ld
+    return (title, head_title), desc, body, ld
 
 LD_STATUS = {"RECRUITING": "Recruiting", "NOT_YET_RECRUITING": "NotYetRecruiting", "ENROLLING_BY_INVITATION": "EnrollingByInvitation", "ACTIVE_NOT_RECRUITING": "ActiveNotRecruiting"}
 
@@ -211,7 +228,26 @@ def study_page(t, site, today, trials=()):
     kind_words = f"{ph} for ALS" if ph.lower().endswith("study") or ph.lower() in ("observational", "expanded access") else f"{ph} ALS study"
     desc = clip(f'{ENROLL.get(t.get("enrolling"), t.get("status", ""))} {kind_words}' + (f' of {", ".join(ivs)}' if ivs else "") + f' by {t.get("sponsor", "")}' + (f'; US sites in {", ".join(sts)}' if sts else (f'; sites in {", ".join(others[:3])}' if others else "")) + ". " + t.get("title", ""), 160, sentence=False)
     if len(desc) < 120: desc = clip(desc + " " + (summary or plain.get("purpose", "")), 160)
-    return f'{name} ALS study ({t["id"]})', desc, body, ld
+    import re
+    sid = f' ({t["id"]})'
+    says_als = lambda x: bool(re.search(r"\bALS\b|amyotrophic", x, re.I))
+    tail = lambda x: sid if says_als(x) else " ALS study" + sid      # don't repeat "ALS" when the name already says it
+    title = name + tail(name)
+    # Shorter forms for the search title, tried in order until one fits:
+    short = re.sub(r"amyotrophic lateral sclerosis(\s*\(ALS\))?", "ALS", name, flags=re.I)             # 1. spell the disease "ALS"
+    lead = re.sub(r"^(?:(?:a|an|the|this)\s+)?(?:[\w/-]+\s+){0,3}?(?:study|trial)\s+(?:to\s+(?:evaluate|assess|investigate|determine|test|learn more about)|evaluat\w+|assess\w+|investigat\w+|of|on)\s+(?:the\s+)?", "", short, flags=re.I)
+    lead = lead[:1].upper() + lead[1:]                                                                 # 2. drop "A study to evaluate the ..."
+    cands = [title + BRAND, title, short + tail(short), lead + tail(lead)]
+    drug = next((re.sub(r"\s*\(.*?\)", "", i).strip() for i in (t.get("interventions") or []) if norm_iv(i)), "")
+    if drug and ph.lower().startswith("phase"):                                                        # 3. name the treatment and phase instead
+        cands += [f"{drug}: {ph} ALS study{sid}", f"{drug} ALS study{sid}",
+                  clip(drug, TITLE_MAX - len(" ALS study") - len(sid) - 1, sentence=False) + " ALS study" + sid]
+    else:                                                                                              # 4. cut at a word, keep the registry number
+        cut = clip(lead, TITLE_MAX - len(sid) - 1, sentence=False)
+        if not says_als(cut): cut = clip(lead, TITLE_MAX - len(" ALS study") - len(sid) - 1, sentence=False)   # "ALS" fell past the cut: put it back
+        cands.append(cut + tail(cut))
+    head_title = fit_title(cands)
+    return (title, head_title), desc, body, ld
 
 def state_page(st, grants, services, m, site):
     name = STATE_NAMES[st]
@@ -247,8 +283,15 @@ def state_page(st, grants, services, m, site):
 '''
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"ALS help in {name}", "url": f"{site}/state/{st.lower()}",
            "description": f"ALS clinics, clinical study sites and local grants and services in {name}.", "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": site + "/"}}, breadcrumb_ld(site, parts)]
-    desc = f"ALS clinics, study sites and {len(lg) + len(lsv)} local grants and services in {name}, plus the nationwide programs that apply everywhere. Checked against official sources."
-    return f"ALS help in {name}: clinics, studies, grants and services", desc, body, ld
+    n_local = len(lg) + len(lsv)
+    if n_local:
+        local = "1 local program" if n_local == 1 else f"{n_local} local grants and services"
+        desc = f"ALS clinics, study sites and {local} in {name}, plus the nationwide programs that apply everywhere. Checked against official sources."
+    else:
+        desc = f"ALS clinics and study sites in {name}, plus the nationwide grants and services that apply in every state. Checked against official sources."
+    title = f"ALS help in {name}: clinics, studies, grants and services"
+    head_title = fit_title([title + BRAND, title, f"ALS help in {name}: clinics, studies and grants"])
+    return (title, head_title), desc, body, ld
 
 def build(site, wrap):
     """wrap(name_for_url, title, desc, body, jsonld, nav_key) -> writes the file; returns url. Returns list of urls."""
@@ -260,8 +303,11 @@ def build(site, wrap):
         for st in o.get("regions") or []: by_state.setdefault(st, []).append(o)
     for d in ("grant", "service", "study", "state"): pathlib.Path(d).mkdir(exist_ok=True)
     urls = []
-    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state), "grants"))
-    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state), "services"))
+    seen = {}
+    for o in grants + services: seen[o["name"]] = seen.get(o["name"], 0) + 1
+    shared = {n for n, c in seen.items() if c > 1}
+    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state, shared), "grants"))
+    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state, shared), "services"))
     for t in trials: urls.append(wrap(f"study/{t['id']}", *study_page(t, site, today, trials), "trials"))
     for st in STATE_NAMES: urls.append(wrap(f"state/{st.lower()}", *state_page(st, grants, services, m, site), "map"))
     # remove detail pages whose record no longer exists (a dropped grant, an ended study)

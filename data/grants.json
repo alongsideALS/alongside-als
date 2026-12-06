@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "hoffman-fap",
@@ -28,7 +28,7 @@
    "howToApply": "Complete the online application on the ALS Association site (a printable version is available).",
    "url": "https://www.als.org/hugh-and-herbert-hoffman-als-impact-fund/hoffman-als-financial-assistance-program",
    "contact": "alsa.tfaforms.net/forms/help/217",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "als.org fetch returned title 'The Hoffman ALS Financial Assistance Program | The ALS Association'; up to $1,000/yr for clinic-visit costs; no dates or closure notice. Unchanged."
   },
@@ -62,7 +62,7 @@
    "howToApply": "Apply online through the HealthWell Patient Portal or call (800) 675-8416, Mon to Fri, 9 to 5 ET.",
    "url": "https://www.healthwellfoundation.org/fund/amyotrophic-lateral-sclerosis/",
    "contact": "(800) 675-8416",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.healthwellfoundation.org/fund/amyotrophic-lateral-sclerosis/"
@@ -97,7 +97,7 @@
    "howToApply": "Complete the 'Request Assistance' online form.",
    "url": "https://projectmainst.org/request-help/",
    "contact": "info@projectmainst.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://projectmainst.org/request-help/"
@@ -131,7 +131,7 @@
    "howToApply": "Email Amy@RacingforALS.com with your name (and the patient's name if you are applying for someone else); questions to scott.lloyd@racingforals.com. Recipients may also get a free Giraffe Bottle hands-free drinking bottle. The Jungle Jim Cruiser van program ended in September 2025.",
    "url": "https://www.racingforals.com/patient-assistant-van-fund",
    "contact": "Amy@RacingforALS.com",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.racingforals.com/patient-assistant-van-fund"
@@ -167,7 +167,7 @@
    "howToApply": "Find your local chapter, then ask your Care Services Coordinator about grant programs.",
    "url": "https://www.als.org/support/programs",
    "contact": "Your local chapter",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.als.org/support/programs"
@@ -209,7 +209,7 @@
    "howToApply": "Talk with your Care Coordinator first, then submit all forms and receipts together.",
    "url": "https://als-ny.org/navigating-als/patient-grant-program/",
    "contact": "(212) 720-3059",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Jul 15 / Jan 15 deadlines confirmed; one grant per family per year; subject to funds; (212) 720-3059; page last modified Apr 2024. Unchanged."
   },
@@ -248,7 +248,7 @@
    "howToApply": "Talk with your Care Coordinator, then contact Care Services.",
    "url": "https://alsrockymountain.org/grant-programs/",
    "contact": "careservices@alsrockymountain.org · 303-832-2322",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Goldhirsh Family QoL Grant; CO/UT/WY, registration required; reimbursement-based; careservices@alsrockymountain.org / 303-832-2322. Unchanged."
   },
@@ -283,7 +283,7 @@
    "howToApply": "Submit a new application each period. Approval takes about 2 weeks, then you send reimbursement forms.",
    "url": "https://alsnorthwest.org/navigating-als/als-care-services/als-financial-assistance-program/",
    "contact": "careservices@alsnorthwest.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "'currently accepting applications for the August 1, 2026 - January 31, 2027 funding period'; deadline Jan 1, 2027; $500/period, $1,000/FY. Unchanged."
   },
@@ -318,7 +318,7 @@
    "howToApply": "Contact Support Services.",
    "url": "https://lesturnerals.org/support-services/grant-programs-equipment-loans/",
    "contact": "supportservices@lesturnerals.org · 847-679-3311",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://lesturnerals.org/support-services/grant-programs-equipment-loans/"
@@ -356,7 +356,7 @@
    "howToApply": "Fill out the short 'Request an application' form on the Request Support page (name, email, phone, state). The foundation reviews each request and emails you an application.",
    "url": "https://www.fannypackfoundation.org/request-support",
    "contact": "info@fannypackfoundation.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Request-support page Nov 23, 2026: \"The 2026-27 giving season is open\"."
   },
@@ -374,9 +374,9 @@
    ],
    "forWhat": "In-home care, equipment and home accessibility for people living with ALS or PLS.",
    "amount": "Up to $5,000 per calendar year",
-   "status": "window",
-   "window": "Two cycles a year. The current cycle runs Sept 1 to Nov 30, 2026. First-time applicants have priority.",
-   "deadline": "2026-11-30",
+   "status": "closed",
+   "window": "Two cycles a year. The 2026 cycles (March 1 to May 31 and Sept 1 to Nov 30) have ended; 2027 dates are not posted yet. First-time applicants have priority.",
+   "deadline": null,
    "eligibility": [
     "Living with ALS or PLS",
     "Maryland is the primary area; other states considered case by case",
@@ -390,12 +390,12 @@
    "howToApply": "Contact the foundation through its website.",
    "url": "https://brigancebrigade.org/programs/pals/",
    "contact": "brigancebrigade.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://brigancebrigade.org/programs/pals/"
    ],
-   "verifyNote": "Nov 23, 2026: 2026 cycle 2 runs Sept 1 to Nov 30, 2026; 2027 cycles not posted yet."
+   "verifyNote": "Dec 6: page still lists only the 2026 cycles; cycle 2 ended Nov 30. Set closed until 2027 dates are posted."
   },
   {
    "id": "ccals",
@@ -428,7 +428,7 @@
    "howToApply": "Contact CCALS directly.",
    "url": "https://ccals.org/",
    "contact": "ccals.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://ccals.org/programs/"
@@ -462,7 +462,7 @@
    "howToApply": "Email the program form. Confirm the email address on the Emory page first.",
    "url": "https://med.emory.edu/departments/neurology/programs_centers/emory_als_center/patient_resources/travel_assistance_program.html",
    "contact": "Emory ALS Center",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Goode Foundation covers night at Emory Conference Center Hotel; patients outside metro Atlanta; form to goodestrong@gmail.com; 404-778-3444. Unchanged."
   },
@@ -492,7 +492,7 @@
    "howToApply": "Apply on VA.gov, by mail to a VA Regional Loan Center, or in person. An SAH agent is then assigned.",
    "url": "https://www.va.gov/housing-assistance/disability-housing-grants/",
    "contact": "1-877-827-3702 (VA housing)",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: VA page now shows FY2027 maximums (SAH $133,042, SHA $26,654, TRA $53,585). Amount updated."
   },
@@ -519,7 +519,7 @@
    "howToApply": "Contact through the foundation website.",
    "url": "https://www.mattsplacefoundation.org/",
    "contact": "mattsplacefoundation.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.mattsplacefoundation.org/"
@@ -550,7 +550,7 @@
    "howToApply": "Apply through the foundation website.",
    "url": "https://catfishfoundation.org/",
    "contact": "catfishfoundation.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://catfishfoundation.org/pals-caregvier-corner/application/"
@@ -581,7 +581,7 @@
    "howToApply": "Each program has its own page on alsrideforlife.org with an online application during open windows (van rental any time). (631) 444-1292.",
    "url": "https://alsrideforlife.org/",
    "contact": "alsrideforlife.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 23, 2026: Plan for Life application form live (window Nov 15 to Dec 15).",
    "sources": [
@@ -622,7 +622,7 @@
    "howToApply": "Apply at petefrates.com/apply when the next quarterly window opens; have a letter or document confirming the ALS diagnosis ready to upload.",
    "url": "https://petefrates.com/apply/",
    "contact": "617-383-3458 · support@petefrates.com",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://petefrates.com/apply/"
@@ -659,7 +659,7 @@
    "howToApply": "Submit the online application on the axeALS 'Our Impact' page during the window. Questions: info@axeals.org.",
    "url": "https://axeals.org/our-impact/",
    "contact": "info@axeals.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://axeals.org/our-impact/"
@@ -694,7 +694,7 @@
    "howToApply": "Register on the Live Like Lou ALS Families page to get notified when the next cycle opens.",
    "url": "https://livelikelou.org/als-families",
    "contact": "support@livelikelou.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.livelikelou.org/news/2026qualityoflifegrants"
@@ -725,7 +725,7 @@
    "howToApply": "Register on the Live Like Lou ALS Families page.",
    "url": "https://livelikelou.org/als-families",
    "contact": "support@livelikelou.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 23, 2026: page still says the 2025 Holiday Respite Grant application is closed; no 2026 round announced yet."
   },
@@ -757,7 +757,7 @@
    "howToApply": "Watch for the next cycle on Live Like Lou's site. The 2026 interest form was hosted on Reviewr.",
    "url": "https://www.livelikelou.org/news/iron-horse-scholarships-application-open-for-2026",
    "contact": "support@livelikelou.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "2026 cycle page unchanged (due Jan 26, 2026; finalists mid-Feb; April announcement); Onward Awards $444-$2,130; no 2027 info. Unchanged."
   },
@@ -788,7 +788,7 @@
    "howToApply": "Apply through Scholarship America (scholarshipamerica.org/scholarship/segalman) when the cycle opens; recipients are notified in mid-August.",
    "url": "https://scholarshipamerica.org/scholarship/segalman/",
    "contact": "Scholarship America",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "'Applications Currently Closed'; 'upcoming cycle is tentative'; $5,000, at most one new award, renewable up to 3 yrs; notified mid-August. Unchanged."
   },
@@ -818,7 +818,7 @@
    "howToApply": "Create an account on the VCCF scholarship portal (vccf.academicworks.com) and submit the general application by January 29, 2027.",
    "url": "https://vccf.academicworks.com/opportunities/3883",
    "contact": "vccf.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: old listing redirects to the 2027 opportunity page; deadline January 29, 2027 and $2,500 award unchanged. Link updated."
   },
@@ -834,8 +834,8 @@
    "regions": [],
    "forWhat": "Help toward an accredited college degree or vocational certificate for students whose ability to pay is severely limited by their family's ALS costs.",
    "amount": "Up to $2,500 per semester or $5,000 per year",
-   "status": "window",
-   "window": "Applications open in early spring each year. Note: the ALS Association's page for this program was not loading on Oct 26, 2026, and the program no longer appears in the Association's online program catalog; confirm it is still offered with your local ALS Association care services team before counting on it.",
+   "status": "check",
+   "window": "Applications open in early spring each year. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
    "deadline": null,
    "eligibility": [
     "Student whose family's finances are strained by ALS"
@@ -846,9 +846,9 @@
    "howToApply": "See the scholarship page on als.org in early spring.",
    "url": "https://www.als.org/get-involved/jane-calmes-als-scholarship-fund",
    "contact": "als.org",
-   "lastVerified": "2026-10-24",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
-   "verifyNote": "Page 403 on 2026-10-26; not in als.org program catalog."
+   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "mary-jane-sanders",
@@ -877,7 +877,7 @@
    "howToApply": "Apply on Bold.org when the next round is posted. The application asks for a 400 to 600 word essay and a photo of you with your parent.",
    "url": "https://bold.org/scholarships/mary-jane-sanders-memorial-scholarship/",
    "contact": "Bold.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Bold.org page live; $1,000, 1 winner; deadline Jun 30, 2026; 'Awarded', Aug 2026 winner shown; 3.0 GPA; no 2027 dates. Unchanged."
   },
@@ -911,7 +911,7 @@
    "howToApply": "Mail the original signed application to Dream Foundation (faxes only for emergencies).",
    "url": "https://www.dreamfoundation.org/",
    "contact": "888-437-3267 · info@dreamfoundation.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Homepage live; 'Apply for a Dream' -> /how-to-apply; serving terminally-ill adults; no paused/closed notice; 888-437-3267. Unchanged."
   },
@@ -942,7 +942,7 @@
    "howToApply": "Use the 'Apply Here' form on MDA's equipment assistance page, or call the MDA Resource Center.",
    "url": "https://www.mda.org/care/resource-list/equipment-assistance",
    "contact": "1-833-275-6321 · ResourceCenter@mdausa.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "sources": [
     "https://www.mda.org/care/resource-list/equipment-assistance"
@@ -978,7 +978,7 @@
    "howToApply": "Mail the request form to ALS Recovery Fund – Patient Care Fund, c/o Kessenich Family MDA ALS Center, 1120 NW 14th St, Suite 1311, Miami, FL 33136.",
    "url": "https://www.alsrecovery.org/patient-services/",
    "contact": "Ginna Gonzalez · 305-243-7400 · GGonzal4@med.miami.edu",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Annual grants up to $10,000; Miami-Dade/Broward/Monroe/Palm Beach; AAC, DME stipends, respite; no closed language; page/forms dated 2019; Ginna Gonzalez 305-243-7400. Unchanged."
   },
@@ -999,8 +999,8 @@
    ],
    "forWhat": "Care Assist grants for respite, medical expenses, home and vehicle modifications and van purchases. Daily Living grants for assistive technology. Transportation grants for rides to an ALS Certified Center or affiliated clinic.",
    "amount": "Varies (see Grant Guidelines)",
-   "status": "window",
-   "window": "Quarterly windows open on the 1st and close on the 22nd (Feb, May, Aug, Nov). The November 2026 window has closed; the next window should be February 1-22, 2027. Approved funds must be spent within 6 months. Transportation grants are available any time. Note: the ALS Association page for this program returned an error again on November 2, 2026 and the program no longer appears in the Association's online program catalog; confirm it is still offered with your local ALS Association care services team before counting on it.",
+   "status": "check",
+   "window": "Quarterly windows open on the 1st and close on the 22nd (Feb, May, Aug, Nov). The November 2026 window has closed; the next window should be February 1-22, 2027. Approved funds must be spent within 6 months. Transportation grants are available any time. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
    "deadline": null,
    "eligibility": [
     "Diagnosed with ALS and living in Florida",
@@ -1013,9 +1013,9 @@
    "howToApply": "Contact your ALS Association Florida Regional Program Manager first: the application links are not on the website and only come from the manager, who also confirms the expense is allowed. Payment goes to the vendor where possible, otherwise reimbursement with proof of payment; approved money must be spent within six months of the approval letter.",
    "url": "https://www.als.org/florida/local-care-services/financial-assistance-program",
    "contact": "Your Florida Regional Program Manager",
-   "lastVerified": "2026-11-23",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
-   "verifyNote": "Window text rolled forward Nov 23, 2026 after the Nov 1-22 window ended; als.org page for this program still not loading.",
+   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning.",
    "sources": [
     "https://www.als.org/florida/local-care-services/financial-assistance-program"
    ]
@@ -1049,7 +1049,7 @@
    "howToApply": "Contact the Florida care team about the next opening.",
    "url": "https://www.als.org/support/programs/respite-care-als-caregivers-florida",
    "contact": "Jackie Kouri-Mathews · 813-497-4502",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "als.org page Nov 23, 2026: \"The Application Period is Currently Closed.\" Contact Jackie Kouri-Mathews 813-497-4502."
   },
@@ -1083,7 +1083,7 @@
    "howToApply": "Contact the Florida care team for the application, then submit by mail or email.",
    "url": "https://www.als.org/support/programs/rick-and-sherry-murray-medical-futures-scholarship",
    "contact": "Jackie Kouri-Mathews · 813-497-4502",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'The Rick and Sherry Murray Medical Futures Scholarship | The ALS Association'; 'The application period has closed'; 2026 recipients linked; no amount; 813-497-4502."
   },
@@ -1113,7 +1113,7 @@
    "howToApply": "Contact the ALS Association care services team for Alabama.",
    "url": "https://www.als.org/support/programs/respite-program-alabama",
    "contact": "ALS Association care services",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'Respite Program | The ALS Association'; first line 'provides respite care grants for ALS caregivers'; up to 80 hrs/fiscal yr via agency; Alabama only; no dates."
   },
@@ -1143,7 +1143,7 @@
    "howToApply": "Call the program for instructions.",
    "url": "https://www.als.org/support/programs/respite-program-illinois",
    "contact": "314-876-7008",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'Respite Program | The ALS Association'; $1,000-$3,000 twice a year; Southern Illinois; same exclusions; 314-876-7008; no closed note."
   },
@@ -1172,7 +1172,7 @@
    "howToApply": "Contact the ALS Association Missouri care team.",
    "url": "https://www.als.org/support/programs/respite-program-missouri",
    "contact": "infoMO@als.org · Eastern Missouri 314-876-7008 · Western Missouri 913-374-1275",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: page live; contact details now posted (infoMO@als.org, 314-876-7008 east, 913-374-1275 west). Still offered twice a year."
   },
@@ -1190,8 +1190,8 @@
    ],
    "forWhat": "Expenses that insurance usually doesn't cover, for families living with ALS or PLS.",
    "amount": "Up to $2,500 per year",
-   "status": "rolling",
-   "window": "No deadlines are posted. Note: the ALS Association's page for this program was not loading on Oct 26, 2026, and the program no longer appears in the Association's online program catalog; confirm it is still offered with your local ALS Association care services team before counting on it.",
+   "status": "check",
+   "window": "No deadlines are posted. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
    "deadline": null,
    "eligibility": [
     "Living with ALS or PLS in Indiana"
@@ -1202,9 +1202,9 @@
    "howToApply": "Contact your ALS Association Care Services team member.",
    "url": "https://www.als.org/support/programs/clevenger-family-financial-assistance-program",
    "contact": "ALS Association care services",
-   "lastVerified": "2026-10-24",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
-   "verifyNote": "Page 403 on 2026-10-26; not in als.org program catalog."
+   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "alsa-wpa-grant",
@@ -1233,7 +1233,7 @@
    "howToApply": "Call the care team.",
    "url": "https://www.als.org/support/programs/grant-program-pennsylvania",
    "contact": "412-821-3254",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'Grant Program | The ALS Association'; 31 western/central PA counties; 'subject to the availability of funds'; 412-821-3254; AT Grants 2026 banner is separate."
   },
@@ -1264,7 +1264,7 @@
    "howToApply": "Contact your regional representative (Middlesex, North Shore, South Shore, or Worcester and Western MA).",
    "url": "https://www.als.org/support/programs/foundation-life-grant",
    "contact": "781-255-8884",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'Foundation for Life Grant | The ALS Association'; first line 'In 2001, Frank Carlson...'; vendor-paid for wheelchairs, lifts, bath mods, speech/eye-gaze; 781-255-8884."
   },
@@ -1296,7 +1296,7 @@
    "howToApply": "Check the program page or call to ask when it reopens.",
    "url": "https://www.als.org/support/programs/senator-tomassoni-caregiver-support-program-minnesota",
    "contact": "888-672-0484",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Title 'Senator Tomassoni Caregiver Support Program | The ALS Association'; first line '...Grant Application is currently closed.'; one app/family/yr; 888-672-0484."
   },
@@ -1327,7 +1327,7 @@
    "howToApply": "Call the Tennessee care team.",
    "url": "https://www.als.org/support/programs/bronczek-blessings-angel-fund",
    "contact": "615-331-5556",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "No <title> returned; first line 'Bronczek Blessings Angel Fund directly supports individuals living with ALS'; QoL grants for home mods, respite, groceries, lawn care; no contact after 'contact:'."
   },
@@ -1360,7 +1360,7 @@
    "howToApply": "Request an application by email or phone, or use the online link when a cycle is open.",
    "url": "https://alsgeorgia.org/navigating-als/chapter-grant-program/",
    "contact": "404-636-9909 · careservices@alsgeorgia.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Live; cycles open twice a year, no current cycle dates; up to $1,000/cycle, $2,000/yr; must be registered; careservices@alsgeorgia.org, 404-636-9909."
   },
@@ -1390,7 +1390,7 @@
    "howToApply": "Contact your care manager.",
    "url": "https://alsnetwork.org/understanding-als/living-with-als/support-for-families/",
    "contact": "866-750-2572 · info@alsnetwork.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: ALS Network moved the page; link updated. Program text unchanged."
   },
@@ -1422,7 +1422,7 @@
    "howToApply": "Contact your care manager.",
    "url": "https://alsnetwork.org/understanding-als/living-with-als/support-for-families/",
    "contact": "866-750-2572 · info@alsnetwork.org",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: ALS Network moved the page; link updated. Program text unchanged."
   },
@@ -1464,7 +1464,7 @@
     "https://www.alsnc.org/who-we-are/our-care-services/chapter-grant-program/",
     "https://alsnc.org/who-we-are/our-care-services/chapter-grant-program/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live, form active; up to $500/period (meta still says $750), 3 submissions/period, online only, ALS or PLS, NC residence; checks up to 8 weeks; Claudia Beirne 919-390-0125."
   },
   {
@@ -1506,7 +1506,7 @@
     "https://alsohio.org/patient-grants",
     "https://alsohio.org/navigating-als/our-care-services/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Apr 7, 2026); up to $1,200/patient/yr, order received until budget met; ALS or PLS, registered; Lexi Bridges (614) 273-2572 x107; no closed note."
   },
   {
@@ -1540,7 +1540,7 @@
    "sources": [
     "https://alsunitedri.org/financial-programs/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Financial Programs page; annual respite stipend via partner home health providers; RI resident + physician diagnosis letter; no amount, dates or status; 401-732-1609."
   },
   {
@@ -1574,7 +1574,7 @@
    "sources": [
     "https://alsunitedri.org/financial-programs/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live; one-time home modification stipend (ramps, bathroom) with partner-vendor pricing; RI resident + diagnosis letter; no amount, dates or status; 401-732-1609."
   },
   {
@@ -1609,7 +1609,7 @@
     "https://alsunitedct.org/who-we-are/our-impact/",
     "https://alsunitedct.org/wp-content/uploads/2026/07/2026-ALSUCT-Annual-Report-WEB.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Apr 27, 2026); still lists only 'Reimbursement Grants' with no amounts, window or eligibility; Care Assist name not on page; (203) 874-5050."
   },
   {
@@ -1646,7 +1646,7 @@
    "sources": [
     "https://alsmidatlantic.org/care-services/our-care-services/home-care/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Jun 12, 2026); registered, PA/NJ/DE, lacks resources for adequate personal care; no amounts, dates or closed note; 215-643-5434 opt 3."
   },
   {
@@ -1685,7 +1685,7 @@
    "sources": [
     "https://alsmidatlantic.org/care-services/our-care-services/ramping-stair-guides/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Jul 8, 2026); loaner modular ramps / rental stair glide, vendor-paid, case-by-case cost share, no pre-existing projects, equipment stays org property; Alisa Brownlee 215-631-1877."
   },
   {
@@ -1717,7 +1717,7 @@
    "sources": [
     "https://alsaz.org/navigating-als/our-care-services/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live; one-line Care Grant (equipment, caregiving, transportation, other ALS costs); link still /no-title/ placeholder; no respite program; Melissa Poure 602-422-9578, Brielle Hester 480-229-2019."
   },
   {
@@ -1749,7 +1749,7 @@
    "sources": [
     "https://alsunitedillinois.org/navigating-als/respite-care-program/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Jan 22, 2024); intermittent third-party caregiver relief; no amounts, hours, dates or eligibility; (312) 932-0000; no closed note."
   },
   {
@@ -1783,7 +1783,7 @@
    "sources": [
     "https://alsofnevada.org/care-services/the-porrello-project/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live (modified Jan 28, 2025); guidelines and application PDFs still linked; page gives no amounts, status or eligibility; 702-777-0500."
   },
   {
@@ -1801,8 +1801,8 @@
    "regions": [],
    "forWhat": "Grants to help families with the costs of caregiving and care needs: respite care, communication devices, home modifications, medical care and related expenses. Created in memory of Jane Calmes.",
    "amount": "Varies; not published",
-   "status": "rolling",
-   "window": "Applications processed as received; awards granted annually until funds run out. Contact your local care services team. Note: the ALS Association's page for this program was not loading on Oct 26, 2026, and the program no longer appears in the Association's online program catalog; confirm it is still offered with your local ALS Association care services team before counting on it.",
+   "status": "check",
+   "window": "Applications processed as received; awards granted annually until funds run out. Contact your local care services team. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
    "deadline": null,
    "eligibility": [
     "Families of people living with ALS connected to an ALS Association care services team"
@@ -1816,8 +1816,8 @@
    "sources": [
     "https://als.org/angel-fund"
    ],
-   "lastVerified": "2026-10-24",
-   "verifyNote": "Page 403 on 2026-10-26; not in als.org program catalog."
+   "lastVerified": "2026-12-06",
+   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "hope-loves-company-hope-grants",
@@ -1853,7 +1853,7 @@
    "sources": [
     "https://www.hopelovescompany.org/hopegrants"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Nov 23, 2026: \"HOPE GRANTS (CURRENTLY CLOSED)\". Unchanged."
   },
   {
@@ -1883,7 +1883,7 @@
    "sources": [
     "https://rarediseases.org/patient-assistance-programs/financial-assistance/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live; ALS Travel & Lodging Assistance 'Accepting Applications'; 203-794-6992, fax 203-702-4215; Apply Online link; no amounts or deadlines on page."
   },
   {
@@ -1919,7 +1919,7 @@
     "https://www.va.gov/disability/eligibility/special-claims/automobile-allowance-adaptive-equipment/",
     "https://www.va.gov/disability/compensation-rates/special-benefit-allowance-rates/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live, last updated May 19, 2026; ALS still a qualifying condition; Forms 21-4502 / 10-1394; amount on separate rates page; no change notices."
   },
   {
@@ -1955,7 +1955,7 @@
    "sources": [
     "https://www.prosthetics.va.gov/psas/HISA2.asp"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live, last updated Feb 12, 2025; $6,800/$2,000 lifetime tiers; Form 10-0103; notarized owner statement for renters; no closure notice."
   },
   {
@@ -1971,7 +1971,7 @@
    "forWhat": "Small, one-time emergency grants (paid directly to the creditor or vendor) for low-income working households facing an unexpected expense that could push them into poverty. Not ALS-specific.",
    "amount": "Varies; small one-time grants",
    "status": "check",
-   "window": "Applications accepted online; funding depends on donors choosing to fund your application.",
+   "window": "The Modest Needs website would not load on November 28 or December 6, 2026, in two different browsers. Try the site again before relying on this listing. When it is working: applications are accepted online, and funding depends on donors choosing to fund your application.",
    "deadline": null,
    "eligibility": [
     "Low-income working household with no other source of immediate help; full criteria on the applicant pages"
@@ -1986,8 +1986,8 @@
    "sources": [
     "https://www.modestneeds.org"
    ],
-   "lastVerified": "2026-10-29",
-   "verifyNote": "Site live; still describes small emergency grants for low-income workers; no open/closed notice; latest visible activity still Jul 24-26, 2024 (possibly stale site)."
+   "lastVerified": "2026-12-06",
+   "verifyNote": "Dec 6: modestneeds.org did not load in the built-in browser or in Chrome (also failed Nov 28). Warning added."
   },
   {
    "id": "automaker-mobility-rebates",
@@ -2032,7 +2032,7 @@
     "https://www.audiusa.com/myaudi/service/mobility-subsidy",
     "https://www.bmwusa.com/special-offers/mobility-program.html"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live, modified Jun 22, 2026; 14 brand programs with same amounts (Stellantis, GM, Toyota, Audi $1,500, BMW/MINI $2,500, Ford, Honda, Hyundai, Lexus, Mazda, Nissan, Subaru, VW); no ended-program notes."
   },
   {
@@ -2054,7 +2054,7 @@
    "forWhat": "Funding and/or materials for a modular wheelchair ramp from the Association's ramp partner (AmRamp St. Louis). Ramp pieces are later donated to the Ramp Re-Use Program.",
    "amount": "60% of ramp cost from AmRamp St. Louis, up to $4,800",
    "status": "check",
-   "window": "No published deadline or application link; call 866-211-6009 to ask about availability. Serves the St. Louis area (Missouri and Illinois). Note: the ALS Association's page for this program was not loading on Oct 26, 2026, and the program no longer appears in the Association's online program catalog; confirm it is still offered with your local ALS Association care services team before counting on it.",
+   "window": "No published deadline or application link; call 866-211-6009 to ask about availability. Serves the St. Louis area (Missouri and Illinois). Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
    "deadline": null,
    "eligibility": [
     "Person living with ALS in Illinois (program text references the St. Louis area; confirm coverage by calling)"
@@ -2068,8 +2068,8 @@
    "sources": [
     "https://www.als.org/support/programs/modular-ramp-program-illinois"
    ],
-   "lastVerified": "2026-10-24",
-   "verifyNote": "Page 403 on 2026-10-26; not in als.org program catalog."
+   "lastVerified": "2026-12-06",
+   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "alsa-maurer-heinsen",
@@ -2113,7 +2113,7 @@
     "https://www.als.org/support/programs/maurer-heinsen-home-access-program-north-dakota",
     "https://www.als.org/support/programs/maurer-heinsen-home-access-program-wisconsin"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Unchanged; apply form linked; ALS/PLS/PMA, no other covering resources, home assessment, approved vendor, consent form; 612-672-0484; no closure notice."
   },
   {
@@ -2146,7 +2146,7 @@
    "sources": [
     "https://www.mbbloves.com/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Waitlist",
    "verifyNote": "Live Oct 29: waitlist, 4-6 weeks minimum; MBB-Grant-Request-Form-2024.pdf; mbbfoundation@gmail.com, (774) 275-0240, P.O. Box 160 Holden MA. Unchanged."
   },
@@ -2190,7 +2190,7 @@
    "sources": [
     "https://www.thesusiefoundation.org/flexgrant"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Applications advertised",
    "verifyNote": "Live Oct 29 (©2026): New England residents with definitive ALS diagnosis; Formstack application; Ryan.Matthews@TheSusieFoundation.org, 203-490-6694. Unchanged."
   },
@@ -2209,7 +2209,7 @@
    "forWhat": "Assistance for unexpected family expenses related to illness, injury, loss, or other hardship. Not limited to ALS.",
    "amount": "Amount not published",
    "status": "check",
-   "window": "The fund's website is showing a security-certificate error (checked Oct 24, 2026), so the page cannot be opened in a normal browser. Contact the fund directly to ask about family grants.",
+   "window": "The fund's website is showing a security-certificate error (checked again December 6, 2026), so the page cannot be opened in a normal browser. Contact the fund directly to ask about family grants.",
    "deadline": null,
    "eligibility": [
     "Massachusetts families facing illness-related hardship (not ALS-specific)"
@@ -2223,9 +2223,9 @@
    "sources": [
     "https://www.jeffcoombsfund.org/blog/scholarships-grants/family-grants/"
    ],
-   "lastVerified": "2026-10-24",
+   "lastVerified": "2026-12-06",
    "note": "Application advertised; confirm intake",
-   "verifyNote": "Unchanged; no amounts, no residency rule, no closure notice; only date on page remains the 'final' 5K on Sept 19, 2021, so activity still unconfirmed."
+   "verifyNote": "Dec 6: site still shows a certificate (privacy) error in Chrome, with and without www."
   },
   {
    "id": "paint-for-a-cure",
@@ -2255,7 +2255,7 @@
    "sources": [
     "https://paintforacure.org/apply-for-help/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Assistance form available",
    "verifyNote": "Live Oct 29: form present; children under 15; request types rent/mortgage, accessible vehicle, home automation, voice banking, equipment; Tempe AZ address. Unchanged."
   },
@@ -2290,7 +2290,7 @@
    "sources": [
     "https://cocktailsandcaregivers.org/our-tribe"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Childcare applications advertised",
    "verifyNote": "Nov 28: page moved on the organization site; link updated."
   },
@@ -2323,7 +2323,7 @@
    "sources": [
     "https://alsrideforlife.org/programs-assistance/care-for-life-grant/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Open through October 15, 2026",
    "verifyNote": "Nov 17, 2026: \"The application is closed at this time. It will reopen from December 15 through January 15.\" Unchanged."
   },
@@ -2355,7 +2355,7 @@
     "https://hark-als.org/contact-us/",
     "https://hark-als.org/what-we-do/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Contact to confirm intake",
    "verifyNote": "Live Oct 29 (© 2025): Donna York donna@hark-als.org 908-642-4321; Deb Fabricatore deb@hark-als.org 908-420-4751; only general 'provides assistance' statement. Unchanged."
   },
@@ -2388,7 +2388,7 @@
    "sources": [
     "https://brpf.org/charitable-grant-application/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Application available; confirm ALS eligibility",
    "verifyNote": "Live Oct 29 (modified Jun 18, 2026): spinal cord injury or related disorder, ALS not named; U.S. residents, WI priority; no vehicles; BRPF_CharitableGrantApplication_2022.pdf. Unchanged."
   },
@@ -2425,7 +2425,7 @@
    "sources": [
     "https://www.rockin4als.org/qol.php"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "note": "Applications advertised",
    "verifyNote": "Live Oct 29 (© 2026): $1,000 unrestricted; Wisconsin residents, confirmed ALS, honor-system need; NeverWalkAlone-QOLGrant@Rockin4ALS.org; 414.704.0209; no funds-exhausted notice. Unchanged."
   },
@@ -2465,7 +2465,7 @@
     "https://form.jotform.com/241546195445057",
     "https://www.coloradofmd.org/wp-content/uploads/2025/12/CFMD-grant-brochure-2021.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: $1,000 max payable to a vendor; U.S. residents with neuromuscular disorder, ALS listed; no loans or reimbursements; info@coloradofmd.org. Unchanged."
   },
   {
@@ -2503,7 +2503,7 @@
     "https://teamgleason.org/need-assistance/",
     "https://teamgleason.org/need-assistance-adventure/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: people with ALS living in the U.S.; vendors paid directly, no reimbursements; approval at Team Gleason's sole discretion; no pause notice. Unchanged."
   },
   {
@@ -2521,7 +2521,7 @@
    ],
    "forWhat": "Pays or reimburses the caregiver you choose (home health agency, hospice aide, or an individual) for short-term care of the person with ALS so the primary caregiver can take a break, up to a monthly cap the page doesn't state. Care is only covered from the application date and intake session onward, and funding ends when the person with ALS dies.",
    "amount": "Not published (monthly cap set by the program)",
-   "status": "closed",
+   "status": "check",
    "window": "Currently at full capacity: new applicants go on a waitlist. The organization still encourages families to apply so they are on file when a spot opens.",
    "deadline": null,
    "eligibility": [
@@ -2543,8 +2543,8 @@
     "https://alsintheheartland.org/",
     "https://alsintheheartland.org/what-we-do/register.html"
    ],
-   "lastVerified": "2026-11-28",
-   "verifyNote": "Live Oct 29: 'currently at full capacity, and new applicants will be placed on a waitlist'; Griffin Bokamper griffin@alsintheheartland.org 402.592.2374 x203. Unchanged."
+   "lastVerified": "2026-12-06",
+   "verifyNote": "Dec 6: page says the program is at full capacity and new applicants go on a waitlist; applications still accepted. Status changed from closed to check."
   },
   {
    "id": "als-of-michigan-in-home-care",
@@ -2575,7 +2575,7 @@
     "https://alsofmichigan.org/respite-care/",
     "https://alsofmichigan.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (modified May 5, 2026): up to $500/month of care; caregivers living with pALS or pALS without caregiver; (800) 882-5764, info@alsofmi.org. Unchanged."
   },
   {
@@ -2609,7 +2609,7 @@
     "https://alsofmichigan.org/wp-content/uploads/2026/03/Transportation-Program.pdf",
     "https://alsofmichigan.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (page last modified Oct 10, 2023): pALS reimbursed $300/year for independent transportation companies; can't drive or need wheelchair transport; (800) 882-5764. Unchanged."
   },
   {
@@ -2643,7 +2643,7 @@
     "https://alsofmichigan.org/wp-content/uploads/2026/01/2026-Al-Burstein-Wish-Fund-Application.pdf",
     "https://alsofmichigan.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Homepage Nov 10, 2026: \"apply here\" now links 2027-Al-Burstein-Wish-Fund-Application.pdf (uploaded November 2026)."
   },
   {
@@ -2683,7 +2683,7 @@
     "https://alsutica.org/als-of-utica-registration/",
     "https://alsutica.org/contact-us/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (published Nov 2020, modified Jan 2021): registered patients in Oneida/Herkimer County debilitated by ALS; request form present; no cap or status. Unchanged."
   },
   {
@@ -2719,7 +2719,7 @@
     "https://alsutica.org/contact-us/",
     "https://alsutica.org/als-of-utica-registration/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Estate Planning Grant listed; three partner firms (Ward Arcuri, Hilton, Estate Planning Law Center); Oneida & Herkimer; contact by email; no closure note. Unchanged."
   },
   {
@@ -2760,7 +2760,7 @@
     "https://www.heartsforalsny.org/about-us",
     "https://www.heartsforalsny.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (© 2024): Patient Request Form (web + hearts-request-for-funds.pdf) and Registration Form present; P.O. Box 10593 Rochester NY; no amounts/criteria/closure. Unchanged."
   },
   {
@@ -2798,7 +2798,7 @@
     "https://wefightals.org/donations",
     "https://wefightals.org/live-auction"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "about-us page returned server error twice; home page live (© 2026, 2026 event video, 2027 save-the-date); mission mentions financial burden relief and children's education; no application or amounts."
   },
   {
@@ -2842,7 +2842,7 @@
     "https://www.tanner-foundation.org/wp-content/uploads/2022/03/3.2.22Patient-Assistance-Fund-Policy-and-Procedure.pdf",
     "https://www.tanner-foundation.org/wp-content/uploads/2022/03/PATIENT-ASSISTANCE-REQUEST-FORM.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (modified Sep 4, 2026): still links March 2022 Policy & Procedure and Request Form; MS/ALS/Parkinson's; 334.312.3328, melissaenfinger@tannerfoundation.org; no closure. Unchanged."
   },
   {
@@ -2886,7 +2886,7 @@
     "https://www.wvmda.org/grant-program",
     "https://www.wvmda.org/documents/Grant-request-form.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: ALS listed; WV, eastern KY, southern OH; travel, copays, PT, mobility equipment, ramps; request form linked; info@wvmda.org; no closure note. Unchanged."
   },
   {
@@ -2921,7 +2921,7 @@
     "https://alsintheheartland.org/what-we-do/brad-meyer-memorial-scholarship.html",
     "https://alsintheheartland.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 2026-2027 applications closed, reopen spring 2027; immediate family of pALS in NE/IA families served; 402.592.2374 / 866.789.5512. Unchanged."
   },
   {
@@ -2953,7 +2953,7 @@
    "sources": [
     "https://alsintheheartland.org/what-we-do/childrens-funds.html"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: children 18 and younger, immediate family of pALS, families served in NE/IA; Sydney Nordeen x204, Tammy Stalzer x201; no amounts. Unchanged."
   },
   {
@@ -2990,7 +2990,7 @@
     "https://alsintheheartland.org/",
     "https://alsintheheartland.org/what-we-do/register.html"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (© 2026): up to $500 on one occasion; check Equipment Loan Program first; Sydney Nordeen / Tammy Stalzer 402-592-2374; no pause notice. Unchanged."
   },
   {
@@ -3025,7 +3025,7 @@
    "sources": [
     "https://www.josephkiley.org/joseph-kiley-memorial-grant"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: reimburses Healey Center (MGH) trial travel with receipts; pALS applicant; reviewed every 4 weeks; email hello@josephkiley.org; requirements 'subject to change'. Unchanged."
   },
   {
@@ -3067,7 +3067,7 @@
     "https://www.theinfluentials.org/grant-application/",
     "https://www.theinfluentials.org/wordpress/wp-content/uploads/2025/04/InfluentiALS_Grant_Application_Terms_FORM_April2025.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: $250-$10,000; deadlines April 15 and October 15; proof of diagnosis/residency/need; funds used within 12 months; PDF still April 2025; info@theinfluentiALS.org. Unchanged."
   },
   {
@@ -3108,7 +3108,7 @@
     "https://myimpact.alsnetwork.org/your-impact/",
     "https://myimpact.alsnetwork.org/wp-content/uploads/sites/182/2026/02/CareServices_Infographic-ALSN2025.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Nov 28: ALS Network moved the page; link updated. Quality of Life Grants for Respite Care still described."
   },
   {
@@ -3145,7 +3145,7 @@
     "https://alsso.org/about-us-1",
     "https://alsso.org/faq"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (footer 2024): funds adaptive equipment, mobility vans, home mods, bidets, caregiving for E. WA/N. ID/W. MT; next meeting Nov 4; (509) 467-8761. Unchanged."
   },
   {
@@ -3181,7 +3181,7 @@
     "https://www.coopstrong.org/programs",
     "https://www.coopstrong.org/blank-page-1"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Page live Oct 24, 2026: Word assistance request form emailed to coopstrongorg@gmail.com; applicants contacted about eligibility; no amounts, service area or dates."
   },
   {
@@ -3215,7 +3215,7 @@
     "https://jimboswish.org/about",
     "https://jimboswish.org/contact"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: heading 'Comprehensive Onboarding & Grant Application Form' but embedded form still unreadable; 1500 E Bogard Rd Wasilla AK; (818) 307-2398; no amounts/criteria. Unchanged."
   },
   {
@@ -3255,7 +3255,7 @@
     "https://touchedbyals.org/get-help/",
     "https://touchedbyals.org/assistance-application"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (modified Sep 1, 2026): four programs unchanged; $5,000 in-home care grants; Upstate SC; (864) 214-6745, TouchedByALS@gmail.com; no paused/closed note. Unchanged."
   },
   {
@@ -3294,7 +3294,7 @@
     "https://www.agivingspiritfoundation.org/",
     "https://www.agivingspiritfoundation.org/one-grant"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: same four criteria (Charlotte MSA, debilitating disease, dependent children, medical-related financial need); no amounts, dates or closed notes."
   },
   {
@@ -3331,7 +3331,7 @@
     "https://rarediseases.org/patient-assistance-program/",
     "https://rarediseases.org/living-with-a-rare-disease/caregiver-resources/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Caregiver Respite' / 'Help Getting Caregiver Aid'; Apply Now link, 203.616.4328; eligibility unchanged; no cap or paused note; content last modified May 2025."
   },
   {
@@ -3364,7 +3364,7 @@
     "https://rarediseases.org/patient-assistance-programs/rare-disease-educational-support/",
     "https://rarediseases.org/patient-assistance-programs/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Educational Support tab still present; registration reimbursed, limited travel/lodging; events with own scholarships excluded; rdeducate@ email and phones unchanged."
   },
   {
@@ -3401,7 +3401,7 @@
     "https://www.theleithlab.com/possibilities-grant",
     "https://docs.google.com/document/d/1z9J6K2F6zJZfWiKP8fky_SAq43_WLdTB_1FsNS6dyBg/edit?usp=sharing"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: still the July 2026 update (due Oct 15, 2026; 2027 cycles open Mar 15/Sep 15, no closing dates); no amount on main page; no post-deadline update yet."
   },
   {
@@ -3446,7 +3446,7 @@
     "https://form.jotform.com/241194879717067",
     "https://newmexicoals.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Zia ALwayS Cares up to $2,500, Pitre Home Modification up to $5,000 one-time, AT&T Technology Grant laptop + $1,500; all forms linked; no funds-exhausted note."
   },
   {
@@ -3483,7 +3483,7 @@
     "https://alsrideforlife.org/programs-assistance/",
     "https://alsrideforlife.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: up to 15 sessions by phone/text/Zoom/in person; 'all ALS patients and families'; form active; 'A limited number of grants are available'."
   },
   {
@@ -3520,7 +3520,7 @@
     "https://alsrideforlife.org/programs-assistance/college-scholarship-program/",
     "https://alsrideforlife.org/programs-assistance/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Applications no longer accepted'; Feb 1-Mar 1 window; NY resident graduating senior with verifiable ALS family link; paid to college ~Aug 1; no amount."
   },
   {
@@ -3556,7 +3556,7 @@
     "https://www.mainecf.org/find-a-scholarship/available-scholarships/for-adult-learners/",
     "https://www.mainecf.org/find-a-scholarship/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Joseph W. Mayo ALS Scholarship listed under Other Adult Learner Scholarships; deadline May 1; contact Rebecca Wyke; eligibility unchanged; no amount."
   },
   {
@@ -3593,7 +3593,7 @@
     "https://alexargoodals.com/about-alexargood-foundation/",
     "https://alexargoodals.com/contact-us/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (footer 2026): equipment, caregivers, direct family aid for NC/SC residents with ALS; PO Box Rock Hill SC; referral rule not on homepage; no paused note."
   },
   {
@@ -3626,7 +3626,7 @@
     "https://www.loveforals.org/",
     "https://www.loveforals.org/contact"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Homepage Nov 23, 2026: still \"Applications for assistance is currently closed\"."
   },
   {
@@ -3669,7 +3669,7 @@
     "https://busbyals.org/how-we-help",
     "https://content.app-sources.com/s/011447897340943451/uploads/Images/BusbyFoundation-MasterApplication2024-5902723.pdf"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: same programs (Federal Gap, Accessibility, Home Health, Transportation, Equipment, Making Memories, Education for Children); Central Texas only; no amounts; no paused note."
   },
   {
@@ -3714,7 +3714,7 @@
     "https://harrygreggfoundation.org/apply/",
     "https://harrygreggfoundation.org/contact/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Nov 23, 2026: deadlines page lists Nov 23, 2026 (Dec 8 meeting) then Mar 22, 2027 (Apr 13, 2027 meeting). Listing rolled to the March deadline."
   },
   {
@@ -3754,7 +3754,7 @@
     "https://www.theaftd.org/comstock-respite-application",
     "https://www.theaftd.org/living-with-ftd/resources/comstock-grants/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Respite up to $500/family/yr and QoL $500/fiscal yr open; Travel Grant applications currently unavailable while guidelines updated (conference-only from Jul 1, 2026; May 13-14, 2027 Ralei"
   },
   {
@@ -3798,7 +3798,7 @@
     "https://quietheroparty.com/",
     "https://www.factrelief.org/how-to-get-help/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29 (footer 2020): Quiet Hero Party ALS grants, Brian Parker EQOL (paralysis), Project Hope, Accident & Injury Fund; no amounts, criteria or apply link on this page."
   },
   {
@@ -3832,7 +3832,7 @@
    "sources": [
     "https://alsrideforlife.org/programs-assistance/emotional-support-services-grant/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: up to 15 sessions for pALS and family/significant others by phone, Zoom or in person; form active; 'A limited number of grants are available'."
   },
   {
@@ -3869,7 +3869,7 @@
    "sources": [
     "https://alsuoc.org/respite-care/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: $500 grants, one per quarter per calendar year, apply by the 15th, use within one year; definitive ALS diagnosis in service area; form active; no paused note."
   },
   {
@@ -3902,7 +3902,7 @@
    "sources": [
     "https://chivecharities.org/recipient"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Apply for a Chive Charities Grant'; US only; rare diagnosis (NORD/GARD), veterans, first responders; $100K income / $30K fundraised limits; exclusions unchanged; no paused note."
   },
   {
@@ -3933,7 +3933,7 @@
    "sources": [
     "https://bold.org/scholarships/sandra-west-als-foundation-scholarship/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Bold.org Nov 23, 2026: marked AWARDED; application deadline was Oct 23, 2026, winners announced Nov 23, 2026. No next cycle posted."
   },
   {
@@ -3963,7 +3963,7 @@
    "sources": [
     "https://bridgetomobility.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'last dollar' grants up to $5,000 for wheelchair accessible vehicles, submitted by NMEDA dealer after Needs Analysis, awarded quarterly; 233 grants approved; no paused note."
   },
   {
@@ -3994,7 +3994,7 @@
    "sources": [
     "https://josephgrohfoundation.org/assistance-application"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Apply for Assistance'; funds DME and ramps/doorways/bathroom remodels, no cash; trades connection + life-altering disability; Map of Hope shows 40 states; no paused note."
   },
   {
@@ -4024,7 +4024,7 @@
    "sources": [
     "https://fisherhouse.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: VA Fisher Houses charge no room fee (Foundation pays military house fees); Hotels for Heroes and Hero Miles listed with eligibility by medical center; no paused note."
   },
   {
@@ -4054,7 +4054,7 @@
    "sources": [
     "https://independencefund.org/pages/mobility-program"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Trackchairs for Veterans' / Mobility Program; veterans of all eras with service-related mobility loss; waitlist; 2,723 chairs gifted; no paused note."
   },
   {
@@ -4085,7 +4085,7 @@
    "sources": [
     "https://thefund.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: Service Member & Family Support (direct financial aid, equipment, home/vehicle mods), LCpl Parsons Welcome Home Fund for Vietnam vets; 760-725-3680; no paused note."
   },
   {
@@ -4117,7 +4117,7 @@
    "sources": [
     "https://alsuoc.org/transportation-program/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: '$75 transportation vouchers each way to ALS patients to and from medical appointments'; rides within Orange County only; 5 business days' notice; no paused note."
   },
   {
@@ -4148,7 +4148,7 @@
    "sources": [
     "https://www.friendsofman.org/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: applications come from referring professionals on behalf of clients; funds mobility equipment, ramps, stair lifts, speech devices, home accessibility; income limit not on homepage; no pau"
   },
   {
@@ -4179,7 +4179,7 @@
    "sources": [
     "https://www.180medical.com/caregiver-scholarship/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'We are not accepting applications at this time; please wait until the next application period'; Jan 1-Jun 1 window, announced August; $1,000; eligibility unchanged."
   },
   {
@@ -4210,7 +4210,7 @@
    "sources": [
     "https://www.blossomlaw.com/scholarship"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: 'Applications Open for Spring 2027'; deadline Feb 8, 2027; $1,000, offered twice a year; 18+, US citizen/PR, enrolled with 3.0 GPA, caregiver connection."
   },
   {
@@ -4245,7 +4245,7 @@
    "sources": [
     "https://sacregcf.academicworks.com/opportunities/1913"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Nov 17, 2026: page still shows the past deadline 03/13/2026; next cycle not posted yet."
   },
   {
@@ -4276,7 +4276,7 @@
    "sources": [
     "https://redrover.org/relief/urgent-care-grants/"
    ],
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: weekly Mon 9am-Fri 4pm PT window; typical grant $250-300; household income $60,000 max; US only; one grant per household; 'no guarantee' of funding; not paused."
   }
  ]

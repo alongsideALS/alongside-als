@@ -1830,37 +1830,6 @@
    "verifyNote": "Live, last updated Feb 12, 2025; $6,800/$2,000 lifetime tiers; Form 10-0103; notarized owner statement for renters; no closure notice."
   },
   {
-   "id": "modest-needs-self-sufficiency-grant",
-   "kind": "grant",
-   "name": "Modest Needs Emergency Grants",
-   "org": "Modest Needs Foundation",
-   "categories": [
-    "Quality of life"
-   ],
-   "scope": "National",
-   "regions": [],
-   "forWhat": "Small, one-time emergency grants (paid directly to the creditor or vendor) for low-income working households facing an unexpected expense that could push them into poverty. Not ALS-specific.",
-   "amount": "Varies; small one-time grants",
-   "status": "check",
-   "window": "The Modest Needs website would not load on November 28 or December 6, 2026, in two different browsers. Try the site again before relying on this listing. When it is working: applications are accepted online, and funding depends on donors choosing to fund your application.",
-   "deadline": null,
-   "eligibility": [
-    "Low-income working household with no other source of immediate help; full criteria on the applicant pages"
-   ],
-   "youllNeed": [
-    "Online application",
-    "Documentation of income and the bill or expense"
-   ],
-   "howToApply": "Create an account at modestneeds.org and submit an application with supporting documents.",
-   "url": "https://www.modestneeds.org",
-   "contact": "See website contact form",
-   "sources": [
-    "https://www.modestneeds.org"
-   ],
-   "lastVerified": "2026-12-06",
-   "verifyNote": "Dec 6: modestneeds.org did not load in the built-in browser or in Chrome (also failed Nov 28). Warning added."
-  },
-  {
    "id": "automaker-mobility-rebates",
    "kind": "grant",
    "name": "Automaker mobility rebates for adaptive equipment",

@@ -298,40 +298,6 @@
    "verifyNote": "Fetched title 'Virtual Home Assessment Program | The ALS Association'; first line 'Our Virtual Home Assessment Program (VHA) connects families...'. Free, referral via Care Services, 10 business days."
   },
   {
-   "id": "alsa-ramp-loans",
-   "name": "Ramp Reutilization Loan Program",
-   "org": "The ALS Association",
-   "categories": [
-    "Home access",
-    "Equipment & loans"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "DC",
-    "MD",
-    "PA",
-    "SC"
-   ],
-   "forWhat": "Lends temporary, reusable steel ramps for home access, with financial and consulting help.",
-   "amount": "Ramp loan",
-   "status": "check",
-   "window": "Needs confirmation: the Maryland ramp-loan page no longer loads, and the ALS Association's Independence & Mobility page now says modular ramps are offered only in grant-funded counties (installation and removal paid by the family). Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Living with ALS in a participating area"
-   ],
-   "youllNeed": [
-    "Home access details",
-    "Conversation with the care team"
-   ],
-   "howToApply": "Ask your local ALS Association care services team whether a ramp loan is available in your county.",
-   "url": "https://www.als.org/support/programs/ramp-reutilization-loan-program-maryland",
-   "contact": "Local care services",
-   "lastVerified": "2026-12-06",
-   "kind": "service",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
-  },
-  {
    "id": "als-georgia-equipment",
    "name": "Equipment Loans (Ricky P. Sweat program) & Sally Panfel In-Home Care and Respite",
    "org": "ALS United of Georgia",
@@ -932,39 +898,6 @@
    ],
    "lastVerified": "2026-12-06",
    "verifyNote": "Live (updated Oct 9, 2026). Stipend, CHAMPVA, counseling, travel, 30+ days respite; 70%+ rating, 6 months care; 855-260-3274; legacy transition through Sep 30, 2028. Paper checks discontinued (direct "
-  },
-  {
-   "id": "als-assoc-smart-home-program-wisconsin",
-   "kind": "service",
-   "name": "SMART Home Program (Wisconsin)",
-   "org": "The ALS Association",
-   "categories": [
-    "Equipment & loans",
-    "Communication"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "WI"
-   ],
-   "forWhat": "Loans of Amazon Alexa-compatible smart home devices through the Equipment Lending Program so people with ALS can call contacts, control lights and outlets, stream media, manage lists and calendars, and control the TV by voice.",
-   "amount": "Free (loaned); limited supply",
-   "status": "check",
-   "window": "Ongoing, subject to device availability. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "People with ALS served by the ALS Association in Wisconsin"
-   ],
-   "youllNeed": [
-    "Contact the equipment manager"
-   ],
-   "howToApply": "Contact Michelle Fredrick, PT, Manager of Equipment and Assistive Technology.",
-   "url": "https://www.als.org/support/programs/smart-home-program-8",
-   "contact": "Michelle Fredrick, 414-763-2220",
-   "sources": [
-    "https://www.als.org/support/programs/smart-home-program-8"
-   ],
-   "lastVerified": "2026-12-06",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "als-united-ri-equipment-loan-program",
@@ -1722,42 +1655,6 @@
    ],
    "lastVerified": "2026-12-06",
    "verifyNote": "Page 'What Does TIGLUTIK Cost?' (c2026): $0 per fill, max savings limit, commercial only, Medicare/Medicaid/TRICARE excluded, Anovo only, USA/PR; footer now EDW Pharma (formerly ITF). Meta tag still s"
-  },
-  {
-   "id": "als-association-jack-norton-caregiver-respite",
-   "kind": "service",
-   "name": "Jack Norton Caregiver Respite Program",
-   "org": "The ALS Association",
-   "categories": [
-    "Caregiving & education"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "ND",
-    "SD"
-   ],
-   "forWhat": "Scheduled breaks for the live-in family caregiver of a person with ALS in North or South Dakota. Choose coordinated respite (The ALS Association arranges a paid aide from a partner home care agency) or self-directed respite (the Association reimburses you for a caregiver you hire, who can't be the person's spouse/partner, parent or child). The program FAQ describes weekly respite in 3-4 hour blocks, up to 18 hours a month, not for emergencies and not a replacement for regular care; respite can continue during hospice.",
-   "amount": "Free; up to 18 hours of respite a month (per the program FAQ)",
-   "status": "check",
-   "window": "Apply any time, close to when you are ready to start; allow up to two weeks for care services staff to contact you after you apply. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "The person with ALS lives in North Dakota or South Dakota",
-    "Applicant is the primary caregiver and lives with the person with ALS",
-    "Caregivers of veterans may apply, but the FAQ asks that VA home care and respite benefits be used first"
-   ],
-   "youllNeed": [
-    "Online application (it also serves as a release of information), then a 30-minute phone or Zoom intake with the program manager and, for coordinated respite, an in-home nursing assessment by the agency"
-   ],
-   "howToApply": "Submit the online application linked from the program page ('APPLY for the Jack Norton Caregiver Respite Program'); questions to respitemn@als.org or 888-672-0484.",
-   "url": "https://www.als.org/mn-nd-sd/norton-caregiver-respite",
-   "contact": "888-672-0484 · respitemn@als.org",
-   "sources": [
-    "https://www.als.org/mn-nd-sd/norton-caregiver-respite",
-    "https://www.als.org/sites/default/files/2024-03/10.23_Jack%20Norton%20Caregiver%20Respite%20Program%20FAQs.pdf"
-   ],
-   "lastVerified": "2026-12-06",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "touched-by-als-generator-loan",

@@ -823,34 +823,6 @@
    "verifyNote": "Nov 28: old listing redirects to the 2027 opportunity page; deadline January 29, 2027 and $2,500 award unchanged. Link updated."
   },
   {
-   "id": "jane-calmes",
-   "name": "Jane Calmes ALS Scholarship Fund",
-   "org": "The ALS Association",
-   "categories": [
-    "Education & scholarships",
-    "Family & children"
-   ],
-   "scope": "National",
-   "regions": [],
-   "forWhat": "Help toward an accredited college degree or vocational certificate for students whose ability to pay is severely limited by their family's ALS costs.",
-   "amount": "Up to $2,500 per semester or $5,000 per year",
-   "status": "check",
-   "window": "Applications open in early spring each year. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Student whose family's finances are strained by ALS"
-   ],
-   "youllNeed": [
-    "Online application when it opens"
-   ],
-   "howToApply": "See the scholarship page on als.org in early spring.",
-   "url": "https://www.als.org/get-involved/jane-calmes-als-scholarship-fund",
-   "contact": "als.org",
-   "lastVerified": "2026-12-06",
-   "kind": "grant",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
-  },
-  {
    "id": "mary-jane-sanders",
    "name": "Mary Jane Sanders Memorial Scholarship",
    "org": "Sanders family, hosted on Bold.org",
@@ -981,44 +953,6 @@
    "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Annual grants up to $10,000; Miami-Dade/Broward/Monroe/Palm Beach; AAC, DME stipends, respite; no closed language; page/forms dated 2019; Ginna Gonzalez 305-243-7400. Unchanged."
-  },
-  {
-   "id": "alsa-florida-grants",
-   "name": "Care Assist, Daily Living & Transportation Grants",
-   "org": "The ALS Association, Florida",
-   "categories": [
-    "Respite & caregiving",
-    "Medical costs",
-    "Home modification",
-    "Equipment & technology",
-    "Travel"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "FL"
-   ],
-   "forWhat": "Care Assist grants for respite, medical expenses, home and vehicle modifications and van purchases. Daily Living grants for assistive technology. Transportation grants for rides to an ALS Certified Center or affiliated clinic.",
-   "amount": "Varies (see Grant Guidelines)",
-   "status": "check",
-   "window": "Quarterly windows open on the 1st and close on the 22nd (Feb, May, Aug, Nov). The November 2026 window has closed; the next window should be February 1-22, 2027. Approved funds must be spent within 6 months. Transportation grants are available any time. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Diagnosed with ALS and living in Florida",
-    "Expenses must fit the Grant Guidelines. Approval isn't guaranteed"
-   ],
-   "youllNeed": [
-    "Conversation with your Regional Program Manager (they send the application link)",
-    "Receipts or vendor invoices dated within your approval window"
-   ],
-   "howToApply": "Contact your ALS Association Florida Regional Program Manager first: the application links are not on the website and only come from the manager, who also confirms the expense is allowed. Payment goes to the vendor where possible, otherwise reimbursement with proof of payment; approved money must be spent within six months of the approval letter.",
-   "url": "https://www.als.org/florida/local-care-services/financial-assistance-program",
-   "contact": "Your Florida Regional Program Manager",
-   "lastVerified": "2026-12-06",
-   "kind": "grant",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning.",
-   "sources": [
-    "https://www.als.org/florida/local-care-services/financial-assistance-program"
-   ]
   },
   {
    "id": "alsa-florida-respite",
@@ -1175,36 +1109,6 @@
    "lastVerified": "2026-12-06",
    "kind": "grant",
    "verifyNote": "Nov 28: page live; contact details now posted (infoMO@als.org, 314-876-7008 east, 913-374-1275 west). Still offered twice a year."
-  },
-  {
-   "id": "alsa-indiana-clevenger",
-   "name": "Clevenger Family Financial Assistance Program",
-   "org": "The ALS Association, Indiana",
-   "categories": [
-    "Medical costs",
-    "Quality of life"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "IN"
-   ],
-   "forWhat": "Expenses that insurance usually doesn't cover, for families living with ALS or PLS.",
-   "amount": "Up to $2,500 per year",
-   "status": "check",
-   "window": "No deadlines are posted. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Living with ALS or PLS in Indiana"
-   ],
-   "youllNeed": [
-    "Conversation with your Care Services team member"
-   ],
-   "howToApply": "Contact your ALS Association Care Services team member.",
-   "url": "https://www.als.org/support/programs/clevenger-family-financial-assistance-program",
-   "contact": "ALS Association care services",
-   "lastVerified": "2026-12-06",
-   "kind": "grant",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "alsa-wpa-grant",
@@ -1787,39 +1691,6 @@
    "verifyNote": "Live (modified Jan 28, 2025); guidelines and application PDFs still linked; page gives no amounts, status or eligibility; 702-777-0500."
   },
   {
-   "id": "als-assoc-community-of-angels-fund",
-   "kind": "grant",
-   "name": "Community of Angels Fund",
-   "org": "The ALS Association",
-   "categories": [
-    "Respite & caregiving",
-    "Equipment & technology",
-    "Home modification",
-    "Medical costs"
-   ],
-   "scope": "National",
-   "regions": [],
-   "forWhat": "Grants to help families with the costs of caregiving and care needs: respite care, communication devices, home modifications, medical care and related expenses. Created in memory of Jane Calmes.",
-   "amount": "Varies; not published",
-   "status": "check",
-   "window": "Applications processed as received; awards granted annually until funds run out. Contact your local care services team. Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Families of people living with ALS connected to an ALS Association care services team"
-   ],
-   "youllNeed": [
-    "Contact your local care services team for the application"
-   ],
-   "howToApply": "Contact your local ALS Association care services team to apply.",
-   "url": "https://als.org/angel-fund",
-   "contact": "Local ALS Association care services team; 800-782-4747",
-   "sources": [
-    "https://als.org/angel-fund"
-   ],
-   "lastVerified": "2026-12-06",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
-  },
-  {
    "id": "hope-loves-company-hope-grants",
    "kind": "grant",
    "name": "Hope Grants",
@@ -2034,42 +1905,6 @@
    ],
    "lastVerified": "2026-12-06",
    "verifyNote": "Live, modified Jun 22, 2026; 14 brand programs with same amounts (Stellantis, GM, Toyota, Audi $1,500, BMW/MINI $2,500, Ford, Honda, Hyundai, Lexus, Mazda, Nissan, Subaru, VW); no ended-program notes."
-  },
-  {
-   "id": "alsa-modular-ramp-program",
-   "kind": "grant",
-   "name": "Modular Ramp Program",
-   "org": "The ALS Association",
-   "categories": [
-    "Home modification"
-   ],
-   "scope": "Regional",
-   "regions": [
-    "IL",
-    "MO",
-    "KS",
-    "IN",
-    "NE"
-   ],
-   "forWhat": "Funding and/or materials for a modular wheelchair ramp from the Association's ramp partner (AmRamp St. Louis). Ramp pieces are later donated to the Ramp Re-Use Program.",
-   "amount": "60% of ramp cost from AmRamp St. Louis, up to $4,800",
-   "status": "check",
-   "window": "No published deadline or application link; call 866-211-6009 to ask about availability. Serves the St. Louis area (Missouri and Illinois). Note: the ALS Association's page for this program still returned an error on December 6, 2026, and the program is not in the Association's online program directory. It may have ended; call 800-782-4747 or your local care services team to confirm before counting on it.",
-   "deadline": null,
-   "eligibility": [
-    "Person living with ALS in Illinois (program text references the St. Louis area; confirm coverage by calling)"
-   ],
-   "youllNeed": [
-    "Contact the program for requirements"
-   ],
-   "howToApply": "Call 866-211-6009 or contact your local ALS Association care services team.",
-   "url": "https://www.als.org/support/programs/modular-ramp-program-illinois",
-   "contact": "866-211-6009",
-   "sources": [
-    "https://www.als.org/support/programs/modular-ramp-program-illinois"
-   ],
-   "lastVerified": "2026-12-06",
-   "verifyNote": "Dec 6: als.org page returns 403 (page taken down) and the program is not in the als.org program directory; listing kept with a warning."
   },
   {
    "id": "alsa-maurer-heinsen",

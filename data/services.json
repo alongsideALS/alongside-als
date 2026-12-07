@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "id": "ssdi-als",
@@ -2615,6 +2615,168 @@
    ],
    "lastVerified": "2026-12-06",
    "verifyNote": "Added 2026-11-05. Services by State page live ('helps family caregivers locate public, nonprofit, and private programs and services nearest their loved one')."
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-indiana-adaptive-equipment-lending",
+   "kind": "service",
+   "name": "Adaptive Equipment Lending Program",
+   "org": "ALS United Indiana",
+   "categories": [
+    "Equipment & loans"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "IN"
+   ],
+   "forWhat": "Free loans of manual and power wheelchairs, bathroom safety equipment, walkers, patient lifts, hospital beds, lift chair recliners, stair climbers and other medical equipment.",
+   "amount": "Free",
+   "status": "open",
+   "window": "Ongoing, subject to inventory. If an item is not available you are placed on a waiting list.",
+   "eligibility": [
+    "Diagnosis of ALS",
+    "Registered with ALS United Indiana",
+    "Have applied to your insurance for the item, or have no insurance coverage for it"
+   ],
+   "youllNeed": [
+    "Registration with ALS United Indiana"
+   ],
+   "howToApply": "Contact your Care Services Coordinator or call the office at 317-203-4921.",
+   "url": "https://alsunitedindiana.org/navigating-als/adaptive-equipment/",
+   "contact": "317-203-4921",
+   "verifyNote": "Added Dec 7, 2026. Page live. Note: the coverage-area line on the page still names the Chicago area (text shared with ALS United Illinois); confirm your area by phone.",
+   "sources": [
+    "https://alsunitedindiana.org/navigating-als/adaptive-equipment/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-missouri-adaptive-equipment-lending",
+   "kind": "service",
+   "name": "Adaptive Equipment Lending Program",
+   "org": "ALS United Missouri",
+   "categories": [
+    "Equipment & loans"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "MO"
+   ],
+   "forWhat": "Free loans of manual and power wheelchairs, bathroom safety equipment, walkers, patient lifts, hospital beds, lift chair recliners, stair climbers and other medical equipment.",
+   "amount": "Free",
+   "status": "open",
+   "window": "Ongoing, subject to inventory. If an item is not available you are placed on a waiting list.",
+   "eligibility": [
+    "Diagnosis of ALS",
+    "Registered with ALS United Missouri",
+    "Have applied to your insurance for the item, or have no insurance coverage for it"
+   ],
+   "youllNeed": [
+    "Registration with ALS United Missouri"
+   ],
+   "howToApply": "Contact your Care Services Coordinator or call the office at 314-279-5213.",
+   "url": "https://alsunitedmissouri.org/navigating-als/adaptive-equipment/",
+   "contact": "314-279-5213",
+   "verifyNote": "Added Dec 7, 2026. Page live. Note: the coverage-area line on the page still names the Chicago area (text shared with ALS United Illinois); confirm your area by phone.",
+   "sources": [
+    "https://alsunitedmissouri.org/navigating-als/adaptive-equipment/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-indiana-online-counseling",
+   "kind": "service",
+   "name": "ALS Online Counseling Services",
+   "org": "ALS United Indiana",
+   "categories": [
+    "Caregiving & education",
+    "Family & kids"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "IN"
+   ],
+   "forWhat": "A limited number of free online sessions with a Licensed Clinical Social Worker for people living with ALS and their caregivers, for depression, anxiety, grief, adjustment and other emotional struggles. Works on a phone, tablet or computer with no software to download.",
+   "amount": "Free",
+   "status": "open",
+   "window": "Ongoing; a limited number of sessions per person.",
+   "eligibility": [
+    "People living with ALS and caregivers served by ALS United Indiana"
+   ],
+   "youllNeed": [],
+   "howToApply": "Contact Kellie Branch-Dircks, MSW, LCSW at 309-696-7184 or kellie@alsunitedillinois.org.",
+   "url": "https://alsunitedindiana.org/navigating-als/onlinecounseling/",
+   "contact": "309-696-7184 · kellie@alsunitedillinois.org",
+   "verifyNote": "Added Dec 7, 2026. Page live: limited sessions with an LCSW, online, confidential and HIPAA-compliant.",
+   "sources": [
+    "https://alsunitedindiana.org/navigating-als/onlinecounseling/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-missouri-online-counseling",
+   "kind": "service",
+   "name": "ALS Online Counseling Services",
+   "org": "ALS United Missouri",
+   "categories": [
+    "Caregiving & education",
+    "Family & kids"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "MO"
+   ],
+   "forWhat": "A limited number of free online sessions with a Licensed Clinical Social Worker for people living with ALS and their caregivers, for depression, anxiety, grief, adjustment and other emotional struggles. Works on a phone, tablet or computer with no software to download.",
+   "amount": "Free",
+   "status": "open",
+   "window": "Ongoing; a limited number of sessions per person.",
+   "eligibility": [
+    "People living with ALS and caregivers served by ALS United Missouri"
+   ],
+   "youllNeed": [],
+   "howToApply": "Speak with your Care Services Coordinator, or contact the counselor directly. Contact Kellie Branch-Dircks, MSW, LCSW at 309-696-7184 or kellie@alsunitedchicago.org.",
+   "url": "https://alsunitedmissouri.org/navigating-als/onlinecounseling/",
+   "contact": "309-696-7184 · kellie@alsunitedchicago.org",
+   "verifyNote": "Added Dec 7, 2026. Page live: limited sessions with an LCSW, online, confidential and HIPAA-compliant.",
+   "sources": [
+    "https://alsunitedmissouri.org/navigating-als/onlinecounseling/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "allys-wish",
+   "kind": "service",
+   "name": "Wishes for Terminally Ill Mothers",
+   "org": "Ally’s Wish",
+   "categories": [
+    "Family & kids"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "TX"
+   ],
+   "forWhat": "Grants a last wish to a young, terminally ill mother with children, to make a lasting family memory: services, gifts, transportation, lodging or a trip. Not specific to ALS.",
+   "amount": "Free; the wish is provided by the organization",
+   "status": "check",
+   "window": "There is a long waiting list. Since November 1, 2024, new applications are limited to Texas residents whose children are all under 18.",
+   "eligibility": [
+    "Mother with a terminal illness",
+    "Texas resident",
+    "All children in the family under 18 at the time of application"
+   ],
+   "youllNeed": [],
+   "howToApply": "Submit the Referral Inquiry Form on the Refer a Mom page. Referrals are accepted from the mother herself, medical professionals and others; the organization reviews eligibility for each case.",
+   "url": "https://allyswish.org/get-involved/refer-a-mom/",
+   "contact": "See program page",
+   "verifyNote": "Added Dec 7, 2026. Page live: Texas residents only since Nov 1, 2024, all children under 18, extended wait list.",
+   "sources": [
+    "https://allyswish.org/get-involved/refer-a-mom/"
+   ]
   }
  ]
 }

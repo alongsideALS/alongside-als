@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "id": "hoffman-fap",
@@ -4082,6 +4082,143 @@
    ],
    "lastVerified": "2026-12-06",
    "verifyNote": "Live Oct 29: weekly Mon 9am-Fri 4pm PT window; typical grant $250-300; household income $60,000 max; US only; one grant per household; 'no guarantee' of funding; not paused."
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-indiana-respite-care-program",
+   "kind": "grant",
+   "name": "Respite Care Program",
+   "org": "ALS United Indiana",
+   "categories": [
+    "Respite & caregiving"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "IN"
+   ],
+   "forWhat": "Makes it possible for families to receive intermittent care for the person with ALS from a third-party caregiver so family caregivers can rest.",
+   "amount": "Not published; contact the organization",
+   "status": "check",
+   "window": "Not published. Call 312-932-0000 to learn more.",
+   "eligibility": [
+    "Person with ALS served by ALS United Indiana"
+   ],
+   "youllNeed": [
+    "Call to learn requirements"
+   ],
+   "howToApply": "Call 312-932-0000 to learn more and request respite care.",
+   "url": "https://alsunitedindiana.org/navigating-als/respite-care-program/",
+   "contact": "312-932-0000",
+   "verifyNote": "Added Dec 7, 2026. Page live: intermittent third-party caregiver relief; no amounts, hours, dates or eligibility posted; phone on page 312-932-0000.",
+   "sources": [
+    "https://alsunitedindiana.org/navigating-als/respite-care-program/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "als-united-missouri-respite-care-program",
+   "kind": "grant",
+   "name": "Respite Care Program",
+   "org": "ALS United Missouri",
+   "categories": [
+    "Respite & caregiving"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "MO"
+   ],
+   "forWhat": "Makes it possible for families to receive intermittent care for the person with ALS from a third-party caregiver so family caregivers can rest.",
+   "amount": "Not published; contact the organization",
+   "status": "check",
+   "window": "Not published. Call 314-279-5213 to learn more.",
+   "eligibility": [
+    "Person with ALS served by ALS United Missouri"
+   ],
+   "youllNeed": [
+    "Call to learn requirements"
+   ],
+   "howToApply": "Call 314-279-5213 to learn more and request respite care.",
+   "url": "https://alsunitedmissouri.org/navigating-als/respite-care-program/",
+   "contact": "314-279-5213",
+   "verifyNote": "Added Dec 7, 2026. Page live: intermittent third-party caregiver relief; no amounts, hours, dates or eligibility posted; phone on page 314-279-5213.",
+   "sources": [
+    "https://alsunitedmissouri.org/navigating-als/respite-care-program/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "one-family-one-cause-mn-emergency-assistance",
+   "kind": "grant",
+   "name": "Minnesota Emergency Assistance for People with ALS (MNEAPALS)",
+   "org": "One Family One Cause",
+   "categories": [
+    "Quality of life",
+    "Home modification",
+    "Travel"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "MN"
+   ],
+   "forWhat": "Emergency financial help for Minnesota families affected by ALS: ALS-related care costs such as a hotel, gas or food; an immediate home safety need such as a ramp or a fall risk; or a utility bill that affects ALS care. Payment goes to the vendor or payee you name.",
+   "amount": "The form offers $250, $500 or another amount you state",
+   "status": "rolling",
+   "window": "No deadlines posted; apply online when an emergency need comes up.",
+   "eligibility": [
+    "Minnesota resident",
+    "Person diagnosed with ALS, or a caregiver applying for them"
+   ],
+   "youllNeed": [
+    "A short description of the emergency need and the medical situation",
+    "Name and phone number of the vendor or payee",
+    "Medical provider or ALS care coordinator details, if possible"
+   ],
+   "howToApply": "Fill in the online MNEAPALS form on the One Family One Cause website.",
+   "url": "https://www.onefamilyonecause.org/mneapals/",
+   "contact": "onefamilyonecause@gmail.com",
+   "verifyNote": "Added Dec 7, 2026. Application form live; family-led nonprofit funding emergency assistance through community events. No award limits or timelines published.",
+   "sources": [
+    "https://www.onefamilyonecause.org/mneapals/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-07",
+   "id": "road-scholar-caregiver-grant",
+   "kind": "grant",
+   "name": "Caregiver Grant",
+   "org": "Road Scholar",
+   "categories": [
+    "Respite & caregiving",
+    "Travel"
+   ],
+   "scope": "National",
+   "regions": [],
+   "forWhat": "A tuition credit toward a Road Scholar learning trip in the United States or Canada, meant as a break for unpaid family caregivers. Not specific to ALS. You can also apply for up to two years after the person you cared for has died.",
+   "amount": "Up to $2,000, toward a program costing no more than $2,500",
+   "status": "rolling",
+   "window": "No deadline is posted. You apply for a specific program and date.",
+   "eligibility": [
+    "Primary unpaid caregiver giving daily care to an ill or disabled family member (spouse, parent, adult child, partner or sibling), or you lost that person within the past two years",
+    "Age 50 or older",
+    "Live in the United States",
+    "Facing financial barriers; awards generally go to households under 80% of the state median income",
+    "Have not taken a Road Scholar program in the last two years"
+   ],
+   "youllNeed": [
+    "The program number and date you are applying for",
+    "A complete application; incomplete applications are not reviewed"
+   ],
+   "howToApply": "Choose an eligible program, then complete the Caregiver Grant application on the Road Scholar website. One application per person.",
+   "url": "https://www.roadscholar.org/about/financial-assistance/caregiver-grants/",
+   "contact": "See program page",
+   "verifyNote": "Added Dec 7, 2026. Page live: up to $2,000 tuition credit, age 50+, US residents, US or Canada programs costing no more than $2,500.",
+   "sources": [
+    "https://www.roadscholar.org/about/financial-assistance/caregiver-grants/"
+   ]
   }
  ]
 }

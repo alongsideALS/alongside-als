@@ -95,6 +95,47 @@ def trial_list():
     out.append('</ul>')
     return "\n".join(out), data
 
+# ---------- scholarships page: every scholarship listing, open ones first (rebuilt daily, so the status pills stay current) ----------
+def scholarship_list():
+    from build_detail import status_pill, where as where_s, clip
+    items = json.load(open('data/grants.json'))["items"]
+    edu = [g for g in items if "Education & scholarships" in (g.get("categories") or [])]
+    is_sch = lambda g: "scholarship" in g["name"].lower()   # by name: some descriptions mention scholarships they are not
+    today = datetime.date.today()
+    groups = {0: [], 1: [], 2: []}          # open now · opens in cycles / check · closed for now
+    for g in edu:
+        if not is_sch(g): continue
+        cls, lab = status_pill(g, today)
+        groups[0 if cls in ("s-good", "s-warn") else 2 if cls == "s-bad" else 1].append((g, cls, lab))
+    groups[0].sort(key=lambda r: (r[0].get("deadline") or "9999", r[0]["name"].lower()))
+    for k in (1, 2): groups[k].sort(key=lambda r: r[0]["name"].lower())
+    def li(g, cls, lab, n=260):
+        facts = []
+        if g.get("amount"): facts.append(f'<b>Amount:</b> {esc(g["amount"])}')
+        if g.get("window"): facts.append(f'<b>When:</b> {esc(clip(g["window"], 200))}')
+        return (f'<li><div class="org">{esc(g.get("org", ""))} · {esc(where_s(g))}</div>'
+                f'<b><a href="/grant/{esc(g["id"])}">{esc(g["name"])}</a></b> <span class="pill {cls}">{esc(lab)}</span>'
+                f'<p>{esc(clip(g.get("forWhat", ""), n))}</p>'
+                + (f'<p class="small">{" · ".join(facts)}</p>' if facts else "") + '</li>')
+    heads = {0: ("Open now", "Soonest deadline first."),
+             1: ("Opens in cycles, or check with the program", "These open once a year or haven't posted their next round yet. Each listing says when to look."),
+             2: ("Closed for now", "Watch for the next round.")}
+    out = []
+    for k in (0, 1, 2):
+        if not groups[k]: continue
+        h, sub = heads[k]
+        out.append(f'  <section class="section"><div class="sec-head"><h2>{h} ({len(groups[k])})</h2><p class="muted">{sub}</p></div>\n'
+                   f'  <ul class="static-list">{"".join(li(*r) for r in groups[k])}</ul></section>')
+    other = sorted((g for g in edu if not is_sch(g)), key=lambda g: g["name"].lower())
+    if other:
+        out.append('  <section class="section"><div class="sec-head"><h2>Other help with education costs</h2><p class="muted">Not scholarships, but they can help pay for classes, conferences or continuing education.</p></div>\n'
+                   f'  <ul class="static-list">{"".join(li(g, *status_pill(g, today), n=460) for g in other)}</ul></section>')
+    sch = [r[0] for k in (0, 1, 2) for r in groups[k]]
+    n_open = len(groups[0])
+    intro = (f'{len(sch)} scholarships for students with a parent or other family member living with ALS, and for family caregivers. '
+             f'{n_open} {"is" if n_open == 1 else "are"} open now; the rest show when the next round is expected.')
+    return "\n".join(out), sch, intro
+
 def item_list_ld(name, url, items, url_of):
     return {
         "@context": "https://schema.org", "@type": "ItemList", "name": name, "url": url,
@@ -294,6 +335,14 @@ for f in sorted((SRC/'pages').glob('*.html')):
         static, items = trial_list()
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
         jsonld = [item_list_ld("Active ALS clinical studies", url, items, lambda t: f"https://clinicaltrials.gov/study/{t['id']}")]
+    elif f.name == "scholarships.html":
+        static, items, intro = scholarship_list()
+        body = body.replace('{{SCH_INTRO}}', esc(intro)).replace('{{SCH_LIST}}', static)
+        jsonld = [item_list_ld("ALS scholarships", url, items, lambda g: f"{SITE}/grant/{g['id']}"),
+                  {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                      {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                      {"@type": "ListItem", "position": 2, "name": "Grants", "item": SITE + "/grants"},
+                      {"@type": "ListItem", "position": 3, "name": "Scholarships"}]}]
     elif f.name == "understanding-als.html":
         qa = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', body, re.S)
         jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -318,7 +367,7 @@ for f in sorted((SRC/'pages').glob('*.html')):
                       {"@type": "ListItem", "position": 2, "name": label}]}]
     out = (head.replace('{{FULLTITLE}}', esc(full)).replace('{{TITLE}}', esc(t)).replace('{{DESC}}', esc(d))
            .replace('{{URL}}', url).replace('{{ROBOTS}}', robots).replace('{{JSONLD}}', ld(jsonld)).replace('{{PAGE}}', p)
-           .replace('{{CSS_V}}', CSS_V).replace('{{HEADER}}', header(p))
+           .replace('{{CSS_V}}', CSS_V).replace('{{HEADER}}', header({"scholarships": "grants"}.get(p, p)))
            + body + foot.replace('{{FOOTER}}', FOOTER).replace('{{JS_V}}', JS_V))
     (pathlib.Path('.') / f.name).write_text(out)
     if robots.startswith("index"):

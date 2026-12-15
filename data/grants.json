@@ -1797,6 +1797,8 @@
    "id": "va-hisa-grant",
    "kind": "grant",
    "name": "Home Improvements and Structural Alterations (HISA) Grant",
+   "searchTitle": "VA HISA Grant: up to $6,800 for home modifications",
+   "searchDescription": "VA HISA grant: up to $6,800 lifetime ($2,000 if not service-connected) for roll-in showers, ramps, entry access and other medically needed home changes.",
    "org": "U.S. Department of Veterans Affairs",
    "categories": [
     "Home modification"

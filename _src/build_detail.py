@@ -107,7 +107,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
     <aside class="detail-side" aria-label="Related">
       <div class="side-box"><h2>More for {esc(STATE_NAMES.get(regions[0], regions[0])) if regions else "you"}</h2>
         {'<ul class="plain-list">' + "".join(f'<li><a href="/{"grant" if o["kind"] == "grant" else "service"}/{esc(o["id"])}">{esc(o["name"])}</a> <span class="muted small">{esc(o["org"])}</span></li>' for o in related) + "</ul>" if related else '<p class="small muted">Nationwide programs apply in every state.</p>'}
-        <p class="small">{"".join(f'<a href="/state/{st.lower()}">All ALS help in {esc(STATE_NAMES.get(st, st))}</a> · ' for st in regions[:3])}<a href="/{plural}">Browse all {plural}</a></p>
+        <p class="small">{"".join(f'<a href="/state/{st.lower()}">All ALS help in {esc(STATE_NAMES.get(st, st))}</a> · ' for st in regions[:3])}{'<a href="/scholarships">All ALS scholarships</a> · ' if "Education & scholarships" in (g.get("categories") or []) else ""}<a href="/{plural}">Browse all {plural}</a></p>
       </div>
       <div class="help-box"><div><b>Before applying:</b> "up to" amounts are maximums, not promised payments. Ask the program what documents they want first; <a href="/get-ready">Get ready</a> lists the usual ones.</div></div>
     </aside>
@@ -129,6 +129,9 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
     where_s = ", ".join(STATE_NAMES.get(r, r) for r in (g.get("regions") or [])[:3])
     lead = ("ALS grant" if kind == "grant" else "ALS service") + (f" in {where_s}" if where_s and g.get("scope") != "National" else " (nationwide)") + (f": {g['amount']}. " if g.get("amount") and len(g["amount"]) < 45 and g["amount"].lower() != "free" else ". ")
     desc = clip(lead + g.get("forWhat", ""), 160)
+    # Hand-written search title/description for a single listing (optional fields in the data file); every other page keeps the rules above.
+    if g.get("searchTitle"): head_title = fit_title([g["searchTitle"] + BRAND, g["searchTitle"]])
+    if g.get("searchDescription"): desc = clip(g["searchDescription"], 160)
     return (title, head_title), desc, body, ld
 
 LD_STATUS = {"RECRUITING": "Recruiting", "NOT_YET_RECRUITING": "NotYetRecruiting", "ENROLLING_BY_INVITATION": "EnrollingByInvitation", "ACTIVE_NOT_RECRUITING": "ActiveNotRecruiting"}

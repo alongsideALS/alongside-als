@@ -109,17 +109,23 @@ def scholarship_list():
         groups[0 if cls in ("s-good", "s-warn") else 2 if cls == "s-bad" else 1].append((g, cls, lab))
     groups[0].sort(key=lambda r: (r[0].get("deadline") or "9999", r[0]["name"].lower()))
     for k in (1, 2): groups[k].sort(key=lambda r: r[0]["name"].lower())
+    generic = {"the", "a", "an", "of", "for", "and", "als", "foundation", "fund", "program", "programs", "scholarship", "scholarships",
+               "memorial", "family", "community", "association", "inc", "grant", "grants"}
+    words = lambda x: set(re.findall(r"[a-z0-9]+", x.lower())) - generic
     def li(g, cls, lab, n=260):
+        # Heading = the listing's name; when the name doesn't say whose it is ("College Scholarship Program"), add the organization.
+        name, org = g["name"], (g.get("org") or "").strip()
+        with_org = bool(org) and not (words(name) & words(org)) and len(name) + len(org) + 3 <= 70
         facts = []
         if g.get("amount"): facts.append(f'<b>Amount:</b> {esc(g["amount"])}')
         if g.get("window"): facts.append(f'<b>When:</b> {esc(clip(g["window"], 200))}')
-        return (f'<li><div class="org">{esc(g.get("org", ""))} · {esc(where_s(g))}</div>'
-                f'<b><a href="/grant/{esc(g["id"])}">{esc(g["name"])}</a></b> <span class="pill {cls}">{esc(lab)}</span>'
+        return (f'<li><div class="org">{esc(where_s(g)) if with_org else esc(org) + " · " + esc(where_s(g))}</div>'
+                f'<h3><a href="/grant/{esc(g["id"])}">{esc(name)}{" (" + esc(org) + ")" if with_org else ""}</a></h3><p><span class="pill {cls}">{esc(lab)}</span></p>'
                 f'<p>{esc(clip(g.get("forWhat", ""), n))}</p>'
                 + (f'<p class="small">{" · ".join(facts)}</p>' if facts else "") + '</li>')
-    heads = {0: ("Open now", "Soonest deadline first."),
-             1: ("Opens in cycles, or check with the program", "These open once a year or haven't posted their next round yet. Each listing says when to look."),
-             2: ("Closed for now", "Watch for the next round.")}
+    heads = {0: ("Scholarships open now", "Soonest deadline first."),
+             1: ("Scholarships not open yet, or ask the program", "Each listing says when the next round is expected. Where a program doesn't publish dates, ask it directly."),
+             2: ("Scholarships closed for now", "Watch for the next round.")}
     out = []
     for k in (0, 1, 2):
         if not groups[k]: continue
@@ -132,7 +138,7 @@ def scholarship_list():
                    f'  <ul class="static-list">{"".join(li(g, *status_pill(g, today), n=460) for g in other)}</ul></section>')
     sch = [r[0] for k in (0, 1, 2) for r in groups[k]]
     n_open = len(groups[0])
-    intro = (f'{len(sch)} scholarships for students with a parent or other family member living with ALS, and for family caregivers. '
+    intro = (f'{len(sch)} scholarships, mostly for college, for students whose parent or another family member has ALS, and for family caregivers. '
              f'{n_open} {"is" if n_open == 1 else "are"} open now; the rest show when the next round is expected.')
     return "\n".join(out), sch, intro
 

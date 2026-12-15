@@ -290,6 +290,8 @@ def state_page(st, grants, services, m, site):
     if n_local:
         local = "1 local program" if n_local == 1 else f"{n_local} local grants and services"
         desc = f"ALS clinics, study sites and {local} in {name}, plus the nationwide programs that apply everywhere. Checked against official sources."
+        if len(desc) > 160:   # long state names (North/South Carolina) or large counts: Bing flags descriptions over 160 characters
+            desc = f"ALS clinics, study sites and {local} in {name}, plus nationwide programs. Checked against official sources."
     else:
         desc = f"ALS clinics and study sites in {name}, plus the nationwide grants and services that apply in every state. Checked against official sources."
     title = f"ALS help in {name}: clinics, studies, grants and services"

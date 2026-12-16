@@ -31,7 +31,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="/site.css?v=ba03f841">
+<link rel="stylesheet" href="/site.css?v=e8073a5d">
 <script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "About & contact", "url": "https://alongside-als.org/about", "description": "A free, independent guide to ALS grants, benefits and clinical trials, kept up by a family going through ALS. How listings are chosen, privacy and contact.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": "https://alongside-als.org/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://alongside-als.org/"}, {"@type": "ListItem", "position": 2, "name": "About & contact"}]}</script>
@@ -126,6 +126,12 @@
     </section>
 
         <section id="updates"><h2>What changed</h2>
+      <h3>December 16, 2026</h3>
+      <ul>
+        <li>New page: <a href="/local-organizations">Find your local ALS organization</a>. Phone numbers, by state, for the 15 ALS United member organizations, which serve all or part of 23 states, as well as the ALS Association. Before, the site only gave the ALS Association's number. Suggested by a reader.</li>
+        <li>Each state page and the map's state and ZIP views now have a "Talk to a person" section listing the local ALS organizations that serve that area.</li>
+        <li>Fixed a problem that stopped some messages sent with the form on this page. If the form ever fails again, it offers to open your email with your message already filled in.</li>
+      </ul>
       <h3>December 15, 2026</h3>
       <ul>
         <li>Checked all 119 grants again against each program’s own page.</li>
@@ -221,6 +227,14 @@
   if(!form) return;
   var btn=form.querySelector('button[type=submit]');
   function say(msg,kind){ st.textContent=msg; st.className='contact-status'+(kind?' '+kind:''); }
+  // If sending fails, keep the visitor's words: a mail link with the message already filled in.
+  function offerEmail(){
+    var body=(form.page.value?'About: '+form.page.value+'\n\n':'')+form.message.value.trim();
+    var a=document.createElement('a');
+    a.href='mailto:alsalongside@gmail.com?subject='+encodeURIComponent('Alongside ALS: '+form.topic.value)+'&body='+encodeURIComponent(body.slice(0,1500));
+    a.textContent='Open your message in your email app';
+    st.appendChild(document.createTextNode(' ')); st.appendChild(a);
+  }
   form.addEventListener('submit', async function(e){
     e.preventDefault();
     var msg=form.message.value.trim();
@@ -235,10 +249,11 @@
         form.reset();
         if(window.turnstile) try{ turnstile.reset(); }catch(_){}
       } else {
-        say(d.error||'Something went wrong. Please try again or email alsalongside@gmail.com.','bad');
+        say(d.error||'Sorry, the form could not send your message.','bad');
+        if(!d.error || r.status>=500) offerEmail();
         if(window.turnstile) try{ turnstile.reset(); }catch(_){}
       }
-    }catch(_){ say('No connection. Please try again or email alsalongside@gmail.com.','bad'); }
+    }catch(_){ say('No connection. Please try again or email alsalongside@gmail.com.','bad'); offerEmail(); }
     btn.disabled=false;
   });
 })();
@@ -256,11 +271,11 @@
       <p>An independent, volunteer-maintained guide. It does not give medical, legal or financial advice, award grants or decide eligibility. Confirm every program's rules with the organization, and talk with your care team before joining a study.</p>
       <p id="freshness" class="mono small"></p>
     </div>
-    <nav aria-label="Site sections"><b>Find</b><a href="/grants">Grants</a><a href="/services">Services &amp; benefits</a><a href="/trials">Clinical studies</a><a href="/map">Map: help near you</a><a href="/my-plan">My plan</a></nav>
+    <nav aria-label="Site sections"><b>Find</b><a href="/grants">Grants</a><a href="/services">Services &amp; benefits</a><a href="/trials">Clinical studies</a><a href="/map">Map: help near you</a><a href="/local-organizations">Local ALS organizations</a><a href="/my-plan">My plan</a></nav>
     <nav aria-label="Guides"><b>Learn</b><a href="/understanding-als">Understanding ALS</a><a href="/road-ahead">The road ahead</a><a href="/get-ready">Get ready to apply</a><a href="/resources">Resources</a></nav>
     <nav aria-label="About this site"><b>About</b><a href="/about">About &amp; contact</a><a href="/about#corrections">Report outdated information</a><a href="/about#privacy">Privacy</a><a href="/about#disclaimer">Disclaimer</a><a href="/about#updates">What changed</a><a class="app-link" href="/app">Use as an app</a></nav>
   </div>
-  <p class="small">Talk to a person: ALS Association information and referral line <a href="tel:18007824747">800-782-4747</a>. If you are in crisis, call or text <a href="tel:988">988</a> (U.S.).</p>
+  <p class="small">Talk to a person: <a href="/local-organizations">find your local ALS organization</a> (ALS Association or ALS United), or call the ALS Association's information and referral line at <a href="tel:18007824747">800-782-4747</a>. If you are in crisis, call or text <a href="tel:988">988</a> (U.S.).</p>
 </div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="/site.js?v=aada9b9b"></script>

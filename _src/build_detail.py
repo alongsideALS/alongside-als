@@ -8,6 +8,28 @@ NET = {"alsa-coe": "ALS Association Certified Center of Excellence", "alsa-rtc":
 ENROLL = {"yes": "Recruiting", "soon": "Not yet recruiting", "invite": "Enrolling by invitation", "no": "Active, not recruiting"}
 HEART = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.4C1.6 7.2 3.8 4 7 4c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.2 0 5.4 3.2 4.2 6.6C19.5 15.4 12 20 12 20z"/></svg>'
 esc = lambda s: html.escape(str(s if s is not None else ""), quote=True)
+# Local ALS organizations people can call (ALS United members + the ALS Association line); also used by build.py and build_map.py.
+LOCAL = json.load(open(pathlib.Path(__file__).resolve().parent / "local-orgs.json"))
+tel_href = lambda phone: "tel:+1" + "".join(ch for ch in phone if ch.isdigit())
+
+def local_orgs(st):
+    """ALS United member organizations that serve state `st`, as (org, area wording for that state), in file order."""
+    return [(o, o["areas"][st]) for o in LOCAL["orgs"] if st in o["areas"]]
+
+def talk_section(st, name):
+    """'Talk to a person' block for a state page: local ALS United members first, then the ALS Association line."""
+    a = LOCAL["alsa"]
+    items = [f'<li><b>{esc(o["name"])}</b> <span class="pill alsu">ALS United member</span><span class="org">Serves {esc(area)}</span>'
+             f'<p><a href="{tel_href(o["phone"])}">{esc(o["phone"])}</a>{" (" + esc(o["phoneNote"]) + ")" if o.get("phoneNote") else ""} · '
+             f'<a href="{esc(o["url"])}" target="_blank" rel="noopener">Website<span class="sr"> (opens in a new tab)</span></a></p></li>'
+             for o, area in local_orgs(st)]
+    items.append(f'<li><b>{esc(a["name"])}</b> <span class="pill">Every state</span><span class="org">{esc(a["what"])}</span>'
+                 f'<p><a href="{tel_href(a["phone"])}">{esc(a["phone"])}</a> · '
+                 f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">Its team for {esc(name)}<span class="sr"> (opens in a new tab)</span></a></p></li>')
+    return f'''<section class="section" id="talk"><div class="sec-head"><h2>Talk to a person in {esc(name)}</h2><p class="muted">A local ALS organization can assign a care coordinator, lend equipment and point you to the grants and services that fit. You can contact more than one.</p></div>
+    <ul class="static-list dir-list">{"".join(items)}</ul>
+    <p class="small"><a href="/local-organizations">Local ALS organizations in every state</a></p>
+  </section>'''
 
 def fmt_date(d):
     try: return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
@@ -272,11 +294,12 @@ def state_page(st, grants, services, m, site):
     <p class="intro">{len(clinics)} multidisciplinary ALS clinic{"" if len(clinics) == 1 else "s"}, {len(studies)} clinical stud{"y" if len(studies) == 1 else "ies"} with sites in {len(sites)} {"city" if len(sites) == 1 else "cities"}, and {len(lg) + len(lsv)} grant{"" if len(lg) + len(lsv) == 1 else "s"} and services that serve {esc(name)} in particular. Every nationwide program on this site applies too.</p>
     <p><a class="btn btn-primary btn-sm" href="/map?state={st}">Open the {esc(name)} map</a> <a class="btn btn-line btn-sm" href="/grants?state={st}">Grants, {esc(name)} first</a> <a class="btn btn-line btn-sm" href="/trials?state={st}">Studies with {st} sites</a></p>
   </div>
+  {talk_section(st, name)}
   <section class="section"><div class="sec-head"><h2>Grants and services just for {esc(name)}</h2></div>
     {'<ul class="static-list">' + "".join(prog_li(o, "grant") for o in lg) + "".join(prog_li(o, "service") for o in lsv) + "</ul>" if lg or lsv else f'<p>Nothing is listed only for {esc(name)} yet, but every nationwide program applies: see <a href="/grants">Grants</a> and <a href="/services">Services</a>. Know of a local program? <a href="/about#corrections">Tell us</a>.</p>'}
   </section>
   <section class="section"><div class="sec-head"><h2>ALS clinics and specialists in {esc(name)}</h2></div>
-    {'<ul class="static-list dir-list">' + "".join(f'<li><b>{esc(c["name"])}</b>' + (f'<span class="org">{esc(c["inst"])}</span>' if c.get("inst") else "") + f'<p>{esc(", ".join(x for x in [c.get("addr"), c["city"], c["state"] + (" " + c["zip"] if c.get("zip") else "")] if x))}</p><p class="small">{esc(" · ".join(NET.get(n, n) for n in c.get("nets", [])))}</p>' + ("<p>" + " · ".join([f'<a href="tel:{esc("".join(ch for ch in c["phone"].split(",")[0] if ch.isdigit() or ch == "+"))}">{esc(c["phone"])}</a>' if c.get("phone") else "", f'<a href="{esc(c["url"])}" target="_blank" rel="noopener">Website</a>' if c.get("url") else ""]).strip(" ·") + "</p>") + "</li>" for c in clinics) + "</ul>" if clinics else f'<p>No multidisciplinary ALS clinic is listed in {esc(name)}. Try the <a href="/map">map</a> with a 200-mile search from your ZIP code, and ask your ALS Association chapter about telehealth.</p>'}
+    {'<ul class="static-list dir-list">' + "".join(f'<li><b>{esc(c["name"])}</b>' + (f'<span class="org">{esc(c["inst"])}</span>' if c.get("inst") else "") + f'<p>{esc(", ".join(x for x in [c.get("addr"), c["city"], c["state"] + (" " + c["zip"] if c.get("zip") else "")] if x))}</p><p class="small">{esc(" · ".join(NET.get(n, n) for n in c.get("nets", [])))}</p>' + ("<p>" + " · ".join([f'<a href="tel:{esc("".join(ch for ch in c["phone"].split(",")[0] if ch.isdigit() or ch == "+"))}">{esc(c["phone"])}</a>' if c.get("phone") else "", f'<a href="{esc(c["url"])}" target="_blank" rel="noopener">Website</a>' if c.get("url") else ""]).strip(" ·") + "</p>") + "</li>" for c in clinics) + "</ul>" if clinics else f'<p>No multidisciplinary ALS clinic is listed in {esc(name)}. Try the <a href="/map">map</a> with a 200-mile search from your ZIP code, and ask your <a href="#talk">local ALS organization</a> about telehealth.</p>'}
   </section>
   <section class="section"><div class="sec-head"><h2>Clinical studies with sites in {esc(name)}</h2></div>
     {'<ul class="static-list">' + "".join(f'<li><a href="/study/{esc(s["id"])}"><b>{esc(s["name"])}</b></a> <span class="muted">· {esc(ENROLL.get(s.get("enrolling"), ""))} · {esc(s.get("phase") or s.get("type") or "")}</span><p class="small">{esc("; ".join(sorted({c["city"] for c in sites if any(x["id"] == s["id"] for x in c["studies"])})))}</p></li>' for s in sorted(studies.values(), key=lambda s: s["name"])) + "</ul>" if studies else f'<p>No recruiting study lists a site in {esc(name)} right now. Some studies run from home: see <a href="/trials">Trials</a>.</p>'}

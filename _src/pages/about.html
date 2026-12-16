@@ -77,6 +77,12 @@
     </section>
 
         <section id="updates"><h2>What changed</h2>
+      <h3>December 16, 2026</h3>
+      <ul>
+        <li>New page: <a href="/local-organizations">Find your local ALS organization</a>. Phone numbers, by state, for the 15 ALS United member organizations, which serve all or part of 23 states, as well as the ALS Association. Before, the site only gave the ALS Association's number. Suggested by a reader.</li>
+        <li>Each state page and the map's state and ZIP views now have a "Talk to a person" section listing the local ALS organizations that serve that area.</li>
+        <li>Fixed a problem that stopped some messages sent with the form on this page. If the form ever fails again, it offers to open your email with your message already filled in.</li>
+      </ul>
       <h3>December 15, 2026</h3>
       <ul>
         <li>Checked all 119 grants again against each program’s own page.</li>
@@ -172,6 +178,14 @@
   if(!form) return;
   var btn=form.querySelector('button[type=submit]');
   function say(msg,kind){ st.textContent=msg; st.className='contact-status'+(kind?' '+kind:''); }
+  // If sending fails, keep the visitor's words: a mail link with the message already filled in.
+  function offerEmail(){
+    var body=(form.page.value?'About: '+form.page.value+'\n\n':'')+form.message.value.trim();
+    var a=document.createElement('a');
+    a.href='mailto:alsalongside@gmail.com?subject='+encodeURIComponent('Alongside ALS: '+form.topic.value)+'&body='+encodeURIComponent(body.slice(0,1500));
+    a.textContent='Open your message in your email app';
+    st.appendChild(document.createTextNode(' ')); st.appendChild(a);
+  }
   form.addEventListener('submit', async function(e){
     e.preventDefault();
     var msg=form.message.value.trim();
@@ -186,10 +200,11 @@
         form.reset();
         if(window.turnstile) try{ turnstile.reset(); }catch(_){}
       } else {
-        say(d.error||'Something went wrong. Please try again or email alsalongside@gmail.com.','bad');
+        say(d.error||'Sorry, the form could not send your message.','bad');
+        if(!d.error || r.status>=500) offerEmail();
         if(window.turnstile) try{ turnstile.reset(); }catch(_){}
       }
-    }catch(_){ say('No connection. Please try again or email alsalongside@gmail.com.','bad'); }
+    }catch(_){ say('No connection. Please try again or email alsalongside@gmail.com.','bad'); offerEmail(); }
     btn.disabled=false;
   });
 })();

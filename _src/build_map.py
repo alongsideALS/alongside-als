@@ -197,6 +197,14 @@ def build():
                 "alsa": "https://www.als.org/local-support/certified-centers-clinics", "mda": "https://www.mda.org/care/care-center-list",
                 "va": "https://www.va.gov/health/als.asp", "neals": "https://neals.org/about/neals-member-sites/", "alsu": "https://www.alsunited.org/our-members", "trials": "ClinicalTrials.gov snapshot " + json.load(open('data/trials.json'))['registrySnapshot']},
             "clinics": clinics, "sites": sites, "programs": programs, "counts": counts}
+    # Local ALS organizations to call, by state (ALS United members; the ALS Association line applies everywhere). Source: _src/local-orgs.json
+    lo = json.load(open(SRC / 'local-orgs.json'))
+    orgs = {}
+    for o in lo['orgs']:
+        for st, area in o['areas'].items():
+            orgs.setdefault(st, []).append({k: v for k, v in {"name": o['name'], "area": area, "phone": o['phone'], "phoneNote": o.get('phoneNote'), "url": o['url']}.items() if v})
+    data["orgs"] = orgs
+    data["alsa"] = {"name": lo['alsa']['name'], "phone": lo['alsa']['phone'], "url": lo['alsa']['url']}
     pathlib.Path('data').mkdir(exist_ok=True)
     json.dump(data, open('data/map.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     # ZIP tables, split by first digit

@@ -227,6 +227,17 @@ function programItem(p){
 }
 const cityHeading = (g, extra = "") => `<h3 class="city-h" id="city-${slug(g.city + "-" + g.state)}">${esc(g.city)}, ${esc(g.state)}${extra}</h3>`;
 
+// "Talk to a person": ALS United members serving these states (data.orgs, from _src/local-orgs.json) and the ALS Association line.
+function talkSec(codes, label){
+  const seen = new Set(), orgs = [];
+  codes.forEach(c => ((DATA.orgs || {})[c] || []).forEach(o => { const k = o.name + "|" + o.area; if (!seen.has(k)) { seen.add(k); orgs.push(o); } }));
+  const a = DATA.alsa || { name: "The ALS Association", phone: "800-782-4747", url: "https://www.als.org/support/states" };
+  const item = (o) => `<li class="prog"><div class="study-head"><span class="pill alsu">ALS United member</span></div><b>${esc(o.name)}</b><div class="org">Serves ${esc(o.area)}</div><div class="place-foot"><a class="btn btn-line btn-sm" href="${telHref(o.phone)}">Call ${esc(o.phone)}</a>${o.phoneNote ? `<span class="small muted">${esc(o.phoneNote)}</span>` : ""}<a class="btn btn-line btn-sm" href="${esc(o.url)}" target="_blank" rel="noopener">Website<span class="sr"> (opens in a new tab)</span></a></div></li>`;
+  return `<section class="side-sec"><h3 class="sec-h">Talk to a person</h3>
+      <ul class="places">${orgs.map(item).join("")}<li class="prog"><div class="study-head"><span class="pill">Every state</span></div><b>${esc(a.name)}</b><div class="org">Care services and information and referral line</div><div class="place-foot"><a class="btn btn-line btn-sm" href="${telHref(a.phone)}">Call ${esc(a.phone)}</a><a class="btn btn-line btn-sm" href="${esc(a.url)}" target="_blank" rel="noopener">${label ? `Its team for ${esc(label)}` : "Find its team for your state"}<span class="sr"> (opens in a new tab)</span></a></div></li></ul>
+      <p class="small"><a href="/local-organizations">Local ALS organizations in every state</a></p></section>`;
+}
+
 function renderUS(){
   const tot = { clinics: DATA.clinics.length, cities: DATA.sites.length, studies: new Set(DATA.sites.flatMap(c => c.studies.map(s => s.id))).size, programs: new Set(Object.values(DATA.programs).flatMap(l => l.map(p => p.kind + p.id))).size, states: Object.keys(DATA.programs).length };
   const mine = AA.getState ? AA.getState() : "";
@@ -248,7 +259,8 @@ function renderState(code){
     <p class="small"><a href="/grants" data-setstate="${code}">Grants for ${esc(name)}</a> · <a href="/services" data-setstate="${code}">Services</a> · <a href="/trials" data-setstate="${code}">Studies with ${esc(code)} sites</a></p></div>
     <section class="side-sec"><h3 class="sec-h">Clinics <span class="muted">(${clinics.length})</span></h3>
       ${clinics.length ? cg.map(g => `${cityHeading(g, g.items.length > 1 ? ` <span class="muted small">${g.items.length} clinics</span>` : "")}<ul class="places">${g.items.map(x => clinicItem(x)).join("")}</ul>`).join("")
-        : `<p class="empty-line">No multidisciplinary ALS clinic is listed in ${esc(name)}. Nearby states may have one — try the ZIP search with a 200-mile range, and ask your <a href="https://www.als.org/support/states" target="_blank" rel="noopener">ALS Association chapter</a> about telehealth.</p>`}</section>
+        : `<p class="empty-line">No multidisciplinary ALS clinic is listed in ${esc(name)}. Nearby states may have one — try the ZIP search with a 200-mile range, and ask your <a href="/local-organizations">local ALS organization</a> about telehealth.</p>`}</section>
+    ${talkSec([code], name)}
     <section class="side-sec"><h3 class="sec-h">Study sites <span class="muted">(${c.studies} studies in ${cities.length} ${cities.length === 1 ? "city" : "cities"})</span></h3>
       ${cities.length ? cities.map(g => `<details class="city-d" id="city-${slug(g.city + "-" + g.state)}"><summary><span>${esc(g.city)}</span><span class="muted small">${plural(g.studies.length, "study", "studies")}</span></summary><ul class="places">${g.studies.map(studyItem).join("")}</ul></details>`).join("")
         : `<p class="empty-line">No recruiting study lists a site in ${esc(name)} right now. Some studies run from home: see <a href="/trials">Trials</a> and tick "From home".</p>`}</section>
@@ -263,7 +275,8 @@ function renderZip(zip, place, lat, lng, radius, found){
   side.innerHTML = `<div class="side-head"><span class="eyebrow">Near you</span><h2>Within ${radius} miles of ${esc(zip)}</h2><p>${esc(place)} · ${plural(clinics.length, "clinic")} · ${plural(new Set(cities.flatMap(c => c.studies.map(s => s.id))).size, "study", "studies")} at sites in ${plural(cities.length, "city", "cities")}</p>
     <div class="side-actions">${[50,100,200].map(m => `<button class="chip" type="button" data-radius="${m}" aria-pressed="${m === radius}">${m} mi</button>`).join("")}<button class="btn btn-line btn-sm print-btn" type="button" data-print>Print this list</button></div></div>
     <section class="side-sec"><h3 class="sec-h">Clinics, closest first</h3>
-      ${clinics.length ? `<ul class="places">${clinics.map(x => clinicItem(x, `<span class="mi">${fmtMi(x.mi)}</span>`)).join("")}</ul>` : `<p class="empty-line">No multidisciplinary ALS clinic within ${radius} miles. ${radius < 200 ? `Try <button class="linkish" type="button" data-radius="200">200 miles</button>, or ask` : "Ask"} your <a href="https://www.als.org/support/states" target="_blank" rel="noopener">ALS Association chapter</a> about telehealth clinics.</p>`}</section>
+      ${clinics.length ? `<ul class="places">${clinics.map(x => clinicItem(x, `<span class="mi">${fmtMi(x.mi)}</span>`)).join("")}</ul>` : `<p class="empty-line">No multidisciplinary ALS clinic within ${radius} miles. ${radius < 200 ? `Try <button class="linkish" type="button" data-radius="200">200 miles</button>, or ask` : "Ask"} your <a href="/local-organizations">local ALS organization</a> about telehealth clinics.</p>`}</section>
+    ${talkSec([place.slice(-2)], stateName(place.slice(-2)))}
     <section class="side-sec"><h3 class="sec-h">Study sites, closest first</h3>
       ${cities.length ? cities.map(g => `<details class="city-d" id="city-${slug(g.city + "-" + g.state)}"><summary><span>${esc(g.city)}, ${esc(g.state)} <span class="mi">${fmtMi(g.mi)}</span></span><span class="muted small">${plural(g.studies.length, "study", "studies")}</span></summary><ul class="places">${g.studies.map(studyItem).join("")}</ul></details>`).join("")
         : `<p class="empty-line">No recruiting study has a site within ${radius} miles. Some run from home: see <a href="/trials">Trials</a> and tick "From home".</p>`}</section>

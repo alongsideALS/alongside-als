@@ -10,6 +10,7 @@ Site: https://alongside-als.org · Contact: alsalongside@gmail.com · Data licen
 - [Services and benefits](https://alongside-als.org/services): 57 programs (one page each at /service/<id>): Social Security and VA benefits, equipment loans, copay programs, respite, travel help.
 - [Clinical studies](https://alongside-als.org/trials): 316 active or planned ALS studies from ClinicalTrials.gov (one page each at /study/<NCT id>) with plain-language summaries and US sites.
 - [Map](https://alongside-als.org/map): 206 multidisciplinary ALS clinics, study sites and local programs by state or within 50/100/200 miles of a ZIP code. One page per state at /state/<two-letter code>, for example https://alongside-als.org/state/ma
+- [Local ALS organizations](https://alongside-als.org/local-organizations): who to call in each state, with phone numbers: the 15 ALS United member organizations (all or part of 23 states) and the ALS Association's care services line (800-782-4747), which covers every state.
 - Machine-readable data: https://alongside-als.org/data/grants.json, /data/services.json, /data/trials.json, /data/map.json
 
 ## Guides

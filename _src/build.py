@@ -95,6 +95,31 @@ def trial_list():
     out.append('</ul>')
     return "\n".join(out), data
 
+# ---------- local organizations page: ALS United members by state, plus the ALS Association line (data: _src/local-orgs.json) ----------
+def local_orgs_page(body):
+    from build_detail import LOCAL, STATE_NAMES, local_orgs, tel_href
+    a, u = LOCAL["alsa"], LOCAL["alsu"]
+    states = sorted({st for o in LOCAL["orgs"] for st in o["areas"]}, key=lambda s: STATE_NAMES[s])
+    cards = []
+    for st in states:
+        name = STATE_NAMES[st]
+        rows = "".join(
+            f'<p><b>{esc(o["name"])}</b>' + ("" if area == name else f'<span class="org">{esc(area)}</span>')
+            + f'<span class="reach"><a href="{tel_href(o["phone"])}">{esc(o["phone"])}</a>' + (f' ({esc(o["phoneNote"])})' if o.get("phoneNote") else "")
+            + f' · <a href="{esc(o["url"])}" target="_blank" rel="noopener">Website<span class="sr"> (opens in a new tab)</span></a></span></p>'
+            for o, area in local_orgs(st))
+        if st in LOCAL.get("partly", []):
+            rows += f'<p class="small muted">Elsewhere in {esc(name)}: the ALS Association, <a href="{tel_href(a["phone"])}">{esc(a["phone"])}</a>.</p>'
+        cards.append(f'<li id="{st.lower()}"><h3><a href="/state/{st.lower()}">{esc(name)}</a></h3>{rows}</li>')
+    listing = '  <ul class="static-list org-grid">\n    ' + "\n    ".join(cards) + '\n  </ul>'
+    n_orgs = u["members"]   # ALS United's own count (Illinois, Indiana and Missouri are one member there, three entries here)
+    desc =(f"Phone numbers for the local ALS organization in your state: the {n_orgs} ALS United members, "
+            f"by state, and the ALS Association's care services line.")
+    body = (body.replace("{{LOCAL_ORGS}}", listing).replace("{{ALSA_URL}}", esc(a["url"])).replace("{{ALSA_TEL}}", tel_href(a["phone"]))
+            .replace("{{ALSA_PHONE}}", esc(a["phone"])).replace("{{ALSU_URL}}", esc(u["url"])).replace("{{ALSU_COUNT}}", str(n_orgs))
+            .replace("{{ALSU_STATES}}", str(len(states))).replace("{{LOCAL_CHECKED}}", esc(datetime.date.fromisoformat(LOCAL["checked"]).strftime("%B %-d, %Y"))))
+    return body, desc
+
 # ---------- scholarships page: every scholarship listing, open ones first (rebuilt daily, so the status pills stay current) ----------
 def scholarship_list():
     from build_detail import status_pill, where as where_s, clip
@@ -304,11 +329,11 @@ FOOTER = '''<div class="install-hint" id="installHint" hidden role="region" aria
       <p>An independent, volunteer-maintained guide. It does not give medical, legal or financial advice, award grants or decide eligibility. Confirm every program's rules with the organization, and talk with your care team before joining a study.</p>
       <p id="freshness" class="mono small"></p>
     </div>
-    <nav aria-label="Site sections"><b>Find</b><a href="/grants">Grants</a><a href="/services">Services &amp; benefits</a><a href="/trials">Clinical studies</a><a href="/map">Map: help near you</a><a href="/my-plan">My plan</a></nav>
+    <nav aria-label="Site sections"><b>Find</b><a href="/grants">Grants</a><a href="/services">Services &amp; benefits</a><a href="/trials">Clinical studies</a><a href="/map">Map: help near you</a><a href="/local-organizations">Local ALS organizations</a><a href="/my-plan">My plan</a></nav>
     <nav aria-label="Guides"><b>Learn</b><a href="/understanding-als">Understanding ALS</a><a href="/road-ahead">The road ahead</a><a href="/get-ready">Get ready to apply</a><a href="/resources">Resources</a></nav>
     <nav aria-label="About this site"><b>About</b><a href="/about">About &amp; contact</a><a href="/about#corrections">Report outdated information</a><a href="/about#privacy">Privacy</a><a href="/about#disclaimer">Disclaimer</a><a href="/about#updates">What changed</a><a class="app-link" href="/app">Use as an app</a></nav>
   </div>
-  <p class="small">Talk to a person: ALS Association information and referral line <a href="tel:18007824747">800-782-4747</a>. If you are in crisis, call or text <a href="tel:988">988</a> (U.S.).</p>
+  <p class="small">Talk to a person: <a href="/local-organizations">find your local ALS organization</a> (ALS Association or ALS United), or call the ALS Association's information and referral line at <a href="tel:18007824747">800-782-4747</a>. If you are in crisis, call or text <a href="tel:988">988</a> (U.S.).</p>
 </div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 '''
@@ -341,6 +366,8 @@ for f in sorted((SRC/'pages').glob('*.html')):
         static, items = trial_list()
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
         jsonld = [item_list_ld("Active ALS clinical studies", url, items, lambda t: f"https://clinicaltrials.gov/study/{t['id']}")]
+    elif f.name == "local-organizations.html":
+        body, d = local_orgs_page(body)
     elif f.name == "scholarships.html":
         static, items, intro = scholarship_list()
         body = body.replace('{{SCH_INTRO}}', esc(intro)).replace('{{SCH_LIST}}', static)

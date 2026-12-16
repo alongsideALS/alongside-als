@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "note": "Active registry entries the weekly refresh did not add because the ALS link is unclear. Add an id to data/trials.json (python3 _src/update_trials.py ... --include NCT...) or to _src/ct-reviewed.json to stop it reappearing.",
  "candidates": [
   {
@@ -1677,7 +1677,7 @@
    "conditions": [
     "Muscular Atrophy, Spinal"
    ],
-   "start": "2026-04-28",
+   "start": "2026-04-20",
    "sponsor": "Biogen",
    "countries": [
     "Australia",
@@ -1869,9 +1869,10 @@
    "conditions": [
     "Muscular Atrophy, Spinal"
    ],
-   "start": "2026-10-31",
+   "start": "2027-03-19",
    "sponsor": "Biogen",
    "countries": [
+    "Australia",
     "United States"
    ]
   },
@@ -2297,6 +2298,24 @@
    "start": "2027-02",
    "sponsor": "AnnJi Pharmaceutical Co., Ltd.",
    "countries": []
+  },
+  {
+   "id": "NCT07995702",
+   "title": "Gene Therapy Long-Term Follow Up Biorepository",
+   "status": "RECRUITING",
+   "conditions": [
+    "Adeno-Associated Virus (AAV) Gene Therapy",
+    "Duchenne Muscular Dystrophy (DMD)",
+    "Spinal Muscular Atrophy (SMA)",
+    "Hemophilia A or B",
+    "Glycogen Storage Disease Type Ia",
+    "MPS IIIA"
+   ],
+   "start": "2024-01-03",
+   "sponsor": "Lindsey A. George",
+   "countries": [
+    "United States"
+   ]
   }
  ]
 }

@@ -9,4 +9,4 @@ An independent guide for people living with ALS and their families: grants, serv
 
 Hosted on Cloudflare Pages. Any commit to `main` goes live automatically.
 
-Data last refreshed: December 16, 2026 (119 grants, 86 services, 314 studies).
+Data last refreshed: December 17, 2026 (119 grants, 86 services, 314 studies).

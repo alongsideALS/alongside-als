@@ -74,7 +74,7 @@ def clearly_als(c):
     als = r"amyotrophic lateral sclerosis|motor neuron(e)? disease|lou gehrig|primary lateral sclerosis|\bALS\b|\bMND\b"
     if NOISE_RE.search(primary): return False
     if re.search(als, primary, re.I): return True
-    if re.search(r"amyotrophic lateral sclerosis|\bALS\b", c["title"]) and any(re.search(als, x, re.I) for x in conds) and len(conds) <= 4: return True
+    if re.search(r"(?i:amyotrophic lateral sclerosis)|\bALS\b", c["title"]) and any(re.search(als, x, re.I) for x in conds) and len(conds) <= 4: return True
     return False
 
 def main():
@@ -82,11 +82,13 @@ def main():
     current = [t["id"] for t in data["items"]]
     reviewed_path = SRC / "ct-reviewed.json"      # ids a person has already looked at and rejected
     reviewed = set(json.load(open(reviewed_path))) if reviewed_path.exists() else set()
+    include_path = SRC / "ct-include.json"        # ids a person has looked at and approved although the automatic rule missed them
+    include = set(json.load(open(include_path))) if include_path.exists() else set()
 
     print("searching registry..."); active = search_active()
     print(" ", len(active), "active studies match the broad search")
     new_ids = [n for n in active if n not in current and n not in reviewed]
-    auto = sorted(n for n in new_ids if clearly_als(active[n]))
+    auto = sorted(n for n in new_ids if clearly_als(active[n]) or n in include)
     review = sorted(n for n in new_ids if n not in auto)
     print(" ", len(auto), "clearly ALS -> added automatically;", len(review), "left for review")
 

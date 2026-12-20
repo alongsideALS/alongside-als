@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-20",
  "items": [
   {
    "id": "ssdi-als",
@@ -2776,6 +2776,68 @@
    "verifyNote": "Added Dec 7, 2026. Page live: Texas residents only since Nov 1, 2024, all children under 18, extended wait list.",
    "sources": [
     "https://allyswish.org/get-involved/refer-a-mom/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-20",
+   "kind": "service",
+   "id": "pals-for-pals-cincinnati-family-help",
+   "name": "Free help at home for ALS families in Greater Cincinnati",
+   "org": "Pals for pALS",
+   "categories": [
+    "Caregiving & education"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "OH",
+    "KY"
+   ],
+   "forWhat": "A volunteer organization that helps families affected by ALS in the Greater Cincinnati region with non-medical needs and tasks around the home, free of charge. Its programs are Steve's Kitchen, Home Haircuts and Orly's Garden. It also gives the Rumberg Family Scholarship, listed under grants.",
+   "amount": "Free",
+   "status": "open",
+   "window": "Ongoing; send a service request any time.",
+   "eligibility": [
+    "Family affected by ALS in the Greater Cincinnati area"
+   ],
+   "youllNeed": [],
+   "howToApply": "Fill in the Service Request form on the Pals for pALS website (it also registers you on the site); the team contacts you to confirm next steps. Questions: info@palsforpals.org.",
+   "url": "https://www.palsforpals.org/service-request/",
+   "contact": "info@palsforpals.org",
+   "verifyNote": "Added Dec 20, 2026. Service request form and program pages live.",
+   "sources": [
+    "https://www.palsforpals.org/service-request/",
+    "https://www.palsforpals.org/program-details/"
+   ]
+  },
+  {
+   "deadline": null,
+   "lastVerified": "2026-12-20",
+   "kind": "service",
+   "id": "als-lifeline-direct-help",
+   "name": "Hands-on help and donated equipment",
+   "org": "ALS Lifeline",
+   "categories": [
+    "Equipment & loans"
+   ],
+   "scope": "Regional",
+   "regions": [
+    "NJ"
+   ],
+   "forWhat": "A small New Jersey nonprofit that gives direct, practical help to people with ALS and their families. Its site gives wheelchairs, therapy sessions and compression socks as examples, and it passes on donated equipment such as walkers, shower chairs, wheelchairs, hospital beds and lift chairs.",
+   "amount": "Free",
+   "status": "check",
+   "window": "No request form or schedule is posted. Email to ask what help is available.",
+   "eligibility": [
+    "Person with ALS or their family. The nonprofit is registered in New Jersey and does not state a service area, so ask"
+   ],
+   "youllNeed": [],
+   "howToApply": "Email alslifelineinc@gmail.com or use the Contact page.",
+   "url": "https://alslifeline.org/",
+   "contact": "alslifelineinc@gmail.com",
+   "verifyNote": "Added Dec 20, 2026. Site live; registered 501(c)(3) in New Jersey; no application process or service area published.",
+   "sources": [
+    "https://alslifeline.org/"
    ]
   }
  ]

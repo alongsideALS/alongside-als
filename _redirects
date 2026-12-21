@@ -48,3 +48,6 @@
 /service/hope-jg-foundation.html /services 301
 /service/with-eddie-s-help-inc /services 301
 /service/with-eddie-s-help-inc.html /services 301
+
+# Older iPhones and some link previews ask for this name
+/apple-touch-icon-precomposed.png /apple-touch-icon.png 301

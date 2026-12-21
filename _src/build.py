@@ -95,6 +95,19 @@ def trial_list():
     out.append('</ul>')
     return "\n".join(out), data
 
+def study_index(items):
+    """Every study on one plain list. The explorer above it starts with U.S. studies that are enrolling, so without this
+    list the other studies' pages can't be reached from /trials."""
+    label = {"yes": "Recruiting", "soon": "Not yet recruiting", "invite": "Enrolling by invitation", "no": "Active, not recruiting"}
+    rows = []
+    for t in sorted(items, key=lambda t: (t.get("name") or t.get("title") or t["id"]).lower()):
+        cs = t.get("countries") or []
+        where = "United States" + (f" and {len(cs) - 1} more" if len(cs) > 1 else "") if t.get("us") else ", ".join(cs[:3]) + (f" and {len(cs) - 3} more" if len(cs) > 3 else "")
+        facts = " · ".join(x for x in (label.get(t.get("enrolling"), ""), t.get("phase", ""), where) if x)
+        rows.append(f'<li><a href="/study/{esc(t["id"])}">{esc(t.get("name") or t.get("title") or t["id"])}</a> <span class="muted small">{esc(facts)}</span></li>')
+    return (f'<details class="dir-state all-list" id="all-studies"><summary><span>All {len(rows)} studies, A to Z</span><span class="muted small">Worldwide</span></summary>'
+            f'<ul class="plain-list">{"".join(rows)}</ul></details>')
+
 # ---------- local organizations page: ALS United members by state, plus the ALS Association line (data: _src/local-orgs.json) ----------
 def local_orgs_page(body):
     from build_detail import LOCAL, STATE_NAMES, local_orgs, tel_href
@@ -176,7 +189,7 @@ def item_list_ld(name, url, items, url_of):
 
 ORG = {
     "@context": "https://schema.org", "@type": "Organization", "name": "Alongside ALS", "url": SITE + "/",
-    "logo": SITE + "/favicon.svg", "email": "alsalongside@gmail.com",
+    "logo": SITE + "/icons/icon-512.png", "email": "alsalongside@gmail.com",
     "description": "An independent, volunteer-maintained guide to grants, benefits, clinical studies and practical help for people living with ALS and their families.",
 }
 WEBSITE = {"@context": "https://schema.org", "@type": "WebSite", "name": "Alongside ALS", "url": SITE + "/"}
@@ -357,15 +370,15 @@ for f in sorted((SRC/'pages').glob('*.html')):
     elif f.name == "grants.html":
         static, items = grant_list("grants")
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("ALS grants and scholarships", url, items, lambda g: g["url"])]
+        jsonld = [item_list_ld("ALS grants and scholarships", url, items, lambda g: f"{SITE}/grant/{g['id']}")]
     elif f.name == "services.html":
         static, items = grant_list("services")
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("ALS services and benefits", url, items, lambda g: g["url"])]
+        jsonld = [item_list_ld("ALS services and benefits", url, items, lambda g: f"{SITE}/service/{g['id']}")]
     elif f.name == "trials.html":
         static, items = trial_list()
-        body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("Active ALS clinical studies", url, items, lambda t: f"https://clinicaltrials.gov/study/{t['id']}")]
+        body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1).replace('{{ALL_STUDIES}}', study_index(items), 1)
+        jsonld = [item_list_ld("Active ALS clinical studies", url, items, lambda t: f"{SITE}/study/{t['id']}")]
     elif f.name == "local-organizations.html":
         body, d = local_orgs_page(body)
     elif f.name == "scholarships.html":
@@ -427,16 +440,14 @@ detail_urls = build_detail.build(SITE, _wrap_detail)
 print('built', len(detail_urls), 'detail pages')
 
 # ---------- sitemap ----------
-# lastmod only moves when a page's content changes (asset hashes and the snapshot line are ignored), so Google can trust it.
+# lastmod only moves when what a page says changes (see content_sig in build_detail.py), so search engines can trust it.
 LM = SRC / 'lastmod.json'
 lastmod = json.loads(LM.read_text()) if LM.exists() else {}
 def page_sig(u):
     name = u[len(SITE) + 1:] or 'index'
     try: txt = pathlib.Path(name + '.html').read_text()
     except FileNotFoundError: return None
-    txt = re.sub(r'\?v=[0-9a-f]{8}', '', txt)
-    txt = re.sub(r'snapshot taken [^.<]*', '', txt)
-    return hashlib.sha256(txt.encode()).hexdigest()[:16]
+    return build_detail.content_sig(txt)
 def lm(u):
     sig = page_sig(u)
     prev = lastmod.get(u)
@@ -451,5 +462,16 @@ for u in detail_urls:
 sm.append('</urlset>')
 open('sitemap.xml', 'w').write("\n".join(sm) + "\n")
 LM.write_text(json.dumps({u: v for u, v in lastmod.items() if u in set(urls) | set(detail_urls)}, separators=(',', ':')))
+
+# ---------- llms.txt (plain summary for AI assistants; counts come from the data) ----------
+_n = lambda k: len(json.load(open(f'data/{k}.json'))["items"])
+_m = json.load(open('data/map.json'))
+llms = (SRC/'_llms.txt').read_text()
+for k, v in {"GRANTS": _n("grants"), "SERVICES": _n("services"), "STUDIES": _n("trials"), "CLINICS": len(_m["clinics"]),
+             "ALSU_MEMBERS": build_detail.LOCAL["alsu"]["members"], "ALSU_STATES": len({st for o in build_detail.LOCAL["orgs"] for st in o["areas"]})}.items():
+    llms = llms.replace("{{" + k + "}}", str(v))
+assert "{{" not in llms, "unfilled placeholder in _llms.txt"
+open('llms.txt', 'w').write(llms)
+
 print('built sitemap.xml with', len(urls) + len(detail_urls), 'urls; css', CSS_V, 'js', JS_V)
 build_sw([u.replace(SITE, "") or "/" for u in urls])

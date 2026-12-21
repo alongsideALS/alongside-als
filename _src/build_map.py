@@ -15,6 +15,8 @@ from albers import PROJECT
 MAPDATA = SRC / 'tools/clinic-sources'
 STATES50 = set("AL AK AZ AR CA CO CT DC DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
 TODAY = datetime.date.today().isoformat()
+# When the clinic lists in clinic-sources/ were gathered (shown on the state pages and the map). Change this only when those files are refreshed.
+CLINIC_LISTS = "October 19, 2026 (ALS United partner clinics: November 2, 2026)"
 
 EXCLUDE_NOTE = ('consider excluding', 'not a patient clinic', 'not a community clinic', 'not a clinic', 'sparse')
 EXCLUDE_NAMES = ('roseman university',)
@@ -190,10 +192,10 @@ def build():
     sites = study_sites()
     programs = local_programs()
     counts = {}
-    for s in STATES50:
+    for s in sorted(STATES50):     # sorted, so an unchanged map gives an unchanged file
         cl = [c for c in clinics if c['state'] == s]; st = [c for c in sites if c['state'] == s]
         counts[s] = {"clinics": len(cl), "siteCities": len(st), "studies": len({x['id'] for c in st for x in c['studies']}), "programs": len(programs.get(s, []))}
-    data = {"updated": TODAY, "sources": {
+    data = {"updated": TODAY, "clinicLists": CLINIC_LISTS, "sources": {
                 "alsa": "https://www.als.org/local-support/certified-centers-clinics", "mda": "https://www.mda.org/care/care-center-list",
                 "va": "https://www.va.gov/health/als.asp", "neals": "https://neals.org/about/neals-member-sites/", "alsu": "https://www.alsunited.org/our-members", "trials": "ClinicalTrials.gov snapshot " + json.load(open('data/trials.json'))['registrySnapshot']},
             "clinics": clinics, "sites": sites, "programs": programs, "counts": counts}
@@ -206,6 +208,11 @@ def build():
     data["orgs"] = orgs
     data["alsa"] = {"name": lo['alsa']['name'], "phone": lo['alsa']['phone'], "url": lo['alsa']['url']}
     pathlib.Path('data').mkdir(exist_ok=True)
+    # "updated" is the day the map's content last changed, not the day it was rebuilt
+    try:
+        old = json.load(open('data/map.json')); strip = lambda d: {k: v for k, v in d.items() if k not in ("updated", "sources", "clinicLists")}
+        if strip(old) == json.loads(json.dumps(strip(data))): data["updated"] = old["updated"]
+    except (FileNotFoundError, ValueError, KeyError): pass
     json.dump(data, open('data/map.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     # ZIP tables, split by first digit
     zips = json.load(open(SRC / 'tools/zips.json'))

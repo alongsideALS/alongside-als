@@ -1,0 +1,21 @@
+# Alongside ALS
+
+> An independent, volunteer-maintained guide for people living with ALS (amyotrophic lateral sclerosis) and their families in the United States: grants and financial help, services and benefits, clinical studies, ALS clinics by state, and a private "My plan" tracker. Every listing is checked against the organization's own page and carries the date it was checked. No ads, no accounts, no data collection.
+
+Site: https://alongside-als.org · Contact: alsalongside@gmail.com · Data license: CC BY 4.0
+
+## Directories
+- [Grants and scholarships](https://alongside-als.org/grants): {{GRANTS}} programs (one page each at /grant/<id>) with amount, application window, eligibility, documents and how to apply.
+- [Scholarships](https://alongside-als.org/scholarships): every scholarship on the site for students with a parent or family member living with ALS and for family caregivers, open ones first.
+- [Services and benefits](https://alongside-als.org/services): {{SERVICES}} programs (one page each at /service/<id>): Social Security and VA benefits, equipment loans, copay programs, respite, travel help.
+- [Clinical studies](https://alongside-als.org/trials): {{STUDIES}} active or planned ALS studies from ClinicalTrials.gov (one page each at /study/<NCT id>) with plain-language summaries and US sites.
+- [Map](https://alongside-als.org/map): {{CLINICS}} multidisciplinary ALS clinics, study sites and local programs by state or within 50/100/200 miles of a ZIP code. One page per state at /state/<two-letter code>, for example https://alongside-als.org/state/ma
+- [Local ALS organizations](https://alongside-als.org/local-organizations): who to call in each state, with phone numbers: the {{ALSU_MEMBERS}} ALS United member organizations (all or part of {{ALSU_STATES}} states) and the ALS Association's care services line (800-782-4747), which covers every state.
+- Machine-readable data: https://alongside-als.org/data/grants.json, /data/services.json, /data/trials.json, /data/map.json
+
+## Guides
+- [Understanding ALS](https://alongside-als.org/understanding-als)
+- [The road ahead](https://alongside-als.org/road-ahead): stage-by-stage checklist
+- [Get ready to apply](https://alongside-als.org/get-ready): documents and application trackers
+- [Resources](https://alongside-als.org/resources)
+- [About, methods and corrections](https://alongside-als.org/about)

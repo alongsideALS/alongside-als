@@ -1,7 +1,7 @@
 """Per-listing and per-state pages for search engines (and for sharing one program by link).
 Imported by build.py, which passes its wrappers. Output: grant/<id>.html, service/<id>.html, study/<nct>.html, state/<st>.html.
 These pages are plain HTML (no explorer); the Save button works through site.js's delegated handler."""
-import json, pathlib, datetime, html
+import json, pathlib, datetime, html, re, hashlib
 
 STATE_NAMES = {"AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado","CT":"Connecticut","DC":"Washington, D.C.","DE":"Delaware","FL":"Florida","GA":"Georgia","HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas","KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts","MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana","NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico","NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma","OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont","VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin","WY":"Wyoming"}
 NET = {"alsa-coe": "ALS Association Certified Center of Excellence", "alsa-rtc": "ALS Association Recognized Treatment Center", "mda": "MDA ALS Care Center", "va": "VA ALS clinic", "neals": "NEALS research site", "alsu": "ALS United partner clinic"}
@@ -34,6 +34,29 @@ def talk_section(st, name):
 def fmt_date(d):
     try: return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
     except Exception: return d or ""
+
+def content_sig(page):
+    """Fingerprint of what a page says, for the sitemap's lastmod: title, description, structured data and <main>.
+    Left out, because they change without the page saying anything new: the shared header and footer, asset hashes,
+    the registry snapshot date, the daily "N days left" countdown and email_off comments."""
+    parts = re.findall(r"<title>.*?</title>|<meta name=\"description\"[^>]*>|<script type=\"application/ld\+json\">.*?</script>|<main\b.*?</main>", page, re.S)
+    txt = "\n".join(parts)
+    for rx in (r"\?v=[0-9a-f]{8}", r"snapshot taken [^.<]*", r"\s*·\s*\d+ days? left", r"<!--/?email_off-->",
+               r"Clinic lists compiled [^;<]*;", r"\"dateModified\": \"[^\"]*\",? ?"):
+        txt = re.sub(rx, "", txt)
+    return hashlib.sha256(txt.encode()).hexdigest()[:16]
+
+def similar_nationwide(g, pool, n=5):
+    """Other nationwide listings of the same kind that share a category. Programs closed for now come last; ties go to the
+    next ones round the list, so links are spread evenly instead of always pointing at the first few names."""
+    i, size = pool.index(g), len(pool)
+    cats = set(g.get("categories") or [])
+    scored = []
+    for j, o in enumerate(pool):
+        shared = len(cats & set(o.get("categories") or []))
+        if o is g or not shared: continue
+        scored.append((o.get("status") == "closed", -shared, (j - i) % size, o))
+    return [o for *_, o in sorted(scored, key=lambda x: x[:3])[:n]]
 
 def clip(text, n=160, sentence=True):
     """Cut text to about n characters at a sentence end if there is one, otherwise at a word boundary."""
@@ -92,7 +115,7 @@ def breadcrumb_ld(site, parts):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": t, **({"item": site + h} if h else {})} for i, (t, h) in enumerate(parts)]}
 
-def program_page(g, kind, site, today, by_state, shared_names=()):
+def program_page(g, kind, site, today, by_state, shared_names=(), nationwide=()):
     plural = "grants" if kind == "grant" else "services"
     label = "Grant" if kind == "grant" else "Service"
     cls, lab = status_pill(g, today)
@@ -102,6 +125,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
         for o in by_state.get(st, []):
             if o["id"] != g["id"] and o not in related: related.append(o)
     related = related[:6]
+    similar = similar_nationwide(g, nationwide) if not regions and g in nationwide else []
     parts = [("Home", "/"), ("Grants" if kind == "grant" else "Services", f"/{plural}"), (g["name"], "")]
     body = f'''<div class="wrap page">
   {crumbs(parts)}
@@ -114,7 +138,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
   </div>
   <div class="detail-grid">
     <article class="card detail">
-      <dl class="facts">
+      <!--email_off--><dl class="facts">
         {"<dt>Amount</dt><dd>" + esc(g["amount"]) + "</dd>" if g.get("amount") else ""}
         {"<dt>When to apply</dt><dd>" + esc(g["window"]) + "</dd>" if g.get("window") else ""}
         {"<dt>Next deadline</dt><dd>" + esc(fmt_date(g["deadline"])) + "</dd>" if g.get("deadline") else ""}
@@ -123,12 +147,12 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
         {"<dt>How to apply</dt><dd>" + esc(g["howToApply"]) + "</dd>" if g.get("howToApply") else ""}
         {"<dt>Contact</dt><dd>" + esc(g["contact"]) + "</dd>" if g.get("contact") else ""}
         <dt>Checked</dt><dd>{esc(fmt_date(g.get("lastVerified")))} against the organization's own page. Funding is never guaranteed; confirm details with the program before applying.</dd>
-      </dl>
+      </dl><!--/email_off-->
       <div class="card-foot"><a class="btn btn-primary" href="{esc(g["url"])}" target="_blank" rel="noopener">Go to the program's page</a>{save_btn(kind, g["id"], g["name"])}</div>
     </article>
     <aside class="detail-side" aria-label="Related">
-      <div class="side-box"><h2>More for {esc(STATE_NAMES.get(regions[0], regions[0])) if regions else "you"}</h2>
-        {'<ul class="plain-list">' + "".join(f'<li><a href="/{"grant" if o["kind"] == "grant" else "service"}/{esc(o["id"])}">{esc(o["name"])}</a> <span class="muted small">{esc(o["org"])}</span></li>' for o in related) + "</ul>" if related else '<p class="small muted">Nationwide programs apply in every state.</p>'}
+      <div class="side-box"><h2>{"More for " + esc(STATE_NAMES.get(regions[0], regions[0])) if regions else "Similar nationwide programs" if similar else "More for you"}</h2>
+        {'<ul class="plain-list">' + "".join(f'<li><a href="/{"grant" if o["kind"] == "grant" else "service"}/{esc(o["id"])}">{esc(o["name"])}</a> <span class="muted small">{esc(o["org"])}</span></li>' for o in related or similar) + "</ul>" if related or similar else '<p class="small muted">Nationwide programs apply in every state.</p>'}
         <p class="small">{"".join(f'<a href="/state/{st.lower()}">All ALS help in {esc(STATE_NAMES.get(st, st))}</a> · ' for st in regions[:3])}{'<a href="/scholarships">All ALS scholarships</a> · ' if "Education & scholarships" in (g.get("categories") or []) else ""}<a href="/{plural}">Browse all {plural}</a></p>
       </div>
       <div class="help-box"><div><b>Before applying:</b> "up to" amounts are maximums, not promised payments. Ask the program what documents they want first; <a href="/get-ready">Get ready</a> lists the usual ones.</div></div>
@@ -216,7 +240,7 @@ def study_page(t, site, today, trials=()):
   </div>
   <div class="detail-grid">
     <article class="card detail">
-      <dl class="facts">
+      <!--email_off--><dl class="facts">
         {"<dt>In plain words</dt><dd>" + esc(summary) + (" <span class=\"muted small\">(Summary of the registry description.)</span>" if not ver.get("summary") else "") + "</dd>" if summary else ""}
         {"<dt>What it studies</dt><dd>" + esc(plain.get("purpose", "")) + "</dd>" if plain.get("purpose") else ""}
         {"<dt>Treatment being tested</dt><dd>" + esc(ver["intervention"]) + "</dd>" if ver.get("intervention") else ("<dt>Treatments being tested</dt><dd>" + esc(", ".join(t.get("interventions") or [])) + "</dd>" if t.get("interventions") else "")}
@@ -230,7 +254,7 @@ def study_page(t, site, today, trials=()):
         {"<dt>Other countries</dt><dd>" + esc(", ".join(others)) + "</dd>" if others else ""}
         {"<dt>Study contact</dt><dd>" + "; ".join(esc(" · ".join(x for x in [c.get("name"), c.get("phone"), c.get("email")] if x)) for c in (t.get("contacts") or [])[:2]) + "</dd>" if t.get("contacts") else ""}
         <dt>Registry record</dt><dd>Updated {esc(fmt_date(t.get("updated")))}; snapshot taken {esc(fmt_date(t.get("registryDate")))}. The study team decides eligibility; full criteria are on ClinicalTrials.gov.</dd>
-      </dl>
+      </dl><!--/email_off-->
       <div class="card-foot"><a class="btn btn-primary" href="https://clinicaltrials.gov/study/{esc(t["id"])}" target="_blank" rel="noopener">Official record on ClinicalTrials.gov</a>{save_btn("trial", t["id"], name)}</div>
     </article>
     <aside class="detail-side" aria-label="Related">
@@ -292,7 +316,7 @@ def state_page(st, grants, services, m, site):
     <span class="eyebrow">ALS help by state</span>
     <h1>ALS help in {esc(name)}</h1>
     <p class="intro">{len(clinics)} multidisciplinary ALS clinic{"" if len(clinics) == 1 else "s"}, {len(studies)} clinical stud{"y" if len(studies) == 1 else "ies"} with sites in {len(sites)} {"city" if len(sites) == 1 else "cities"}, and {len(lg) + len(lsv)} grant{"" if len(lg) + len(lsv) == 1 else "s"} and services that serve {esc(name)} in particular. Every nationwide program on this site applies too.</p>
-    <p><a class="btn btn-primary btn-sm" href="/map?state={st}">Open the {esc(name)} map</a> <a class="btn btn-line btn-sm" href="/grants?state={st}">Grants, {esc(name)} first</a> <a class="btn btn-line btn-sm" href="/trials?state={st}">Studies with {st} sites</a></p>
+    <p><a class="btn btn-primary btn-sm" href="/map#state={st}">Open the {esc(name)} map</a> <a class="btn btn-line btn-sm" href="/grants#state={st}">Grants, {esc(name)} first</a> <a class="btn btn-line btn-sm" href="/trials#state={st}">Studies with {st} sites</a></p>
   </div>
   {talk_section(st, name)}
   <section class="section"><div class="sec-head"><h2>Grants and services just for {esc(name)}</h2></div>
@@ -304,7 +328,7 @@ def state_page(st, grants, services, m, site):
   <section class="section"><div class="sec-head"><h2>Clinical studies with sites in {esc(name)}</h2></div>
     {'<ul class="static-list">' + "".join(f'<li><a href="/study/{esc(s["id"])}"><b>{esc(s["name"])}</b></a> <span class="muted">· {esc(ENROLL.get(s.get("enrolling"), ""))} · {esc(s.get("phase") or s.get("type") or "")}</span><p class="small">{esc("; ".join(sorted({c["city"] for c in sites if any(x["id"] == s["id"] for x in c["studies"])})))}</p></li>' for s in sorted(studies.values(), key=lambda s: s["name"])) + "</ul>" if studies else f'<p>No recruiting study lists a site in {esc(name)} right now. Some studies run from home: see <a href="/trials">Trials</a>.</p>'}
   </section>
-  <p class="small muted">Clinic lists compiled {esc(fmt_date(m.get("updated")))}; grants and studies as of the dates on each listing. <a href="/about#corrections">Report a change</a>.</p>
+  <p class="small muted">Clinic lists compiled {esc(m["clinicLists"])}; grants and studies as of the dates on each listing. <a href="/about#corrections">Report a change</a>.</p>
 </div>
 '''
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"ALS help in {name}", "url": f"{site}/state/{st.lower()}",
@@ -334,8 +358,10 @@ def build(site, wrap):
     seen = {}
     for o in grants + services: seen[o["name"]] = seen.get(o["name"], 0) + 1
     shared = {n for n, c in seen.items() if c > 1}
-    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state, shared), "grants"))
-    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state, shared), "services"))
+    nat = lambda items: sorted((g for g in items if not g.get("regions")), key=lambda g: g["id"])
+    nat_g, nat_s = nat(grants), nat(services)
+    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state, shared, nat_g), "grants"))
+    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state, shared, nat_s), "services"))
     for t in trials: urls.append(wrap(f"study/{t['id']}", *study_page(t, site, today, trials), "trials"))
     for st in STATE_NAMES: urls.append(wrap(f"state/{st.lower()}", *state_page(st, grants, services, m, site), "map"))
     # remove detail pages whose record no longer exists (a dropped grant, an ended study)

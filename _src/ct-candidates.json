@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "note": "Active registry entries the weekly refresh did not add because the ALS link is unclear. Add an id to data/trials.json (python3 _src/update_trials.py ... --include NCT...) or to _src/ct-reviewed.json to stop it reappearing.",
  "candidates": [
   {
@@ -2073,7 +2073,7 @@
    "conditions": [
     "Spinal Muscular Atrophy"
    ],
-   "start": "2026-11-30",
+   "start": "2027-01-15",
    "sponsor": "Novartis Pharmaceuticals",
    "countries": []
   },
@@ -2214,7 +2214,7 @@
   {
    "id": "NCT07962708",
    "title": "Multifidus Muscle Quality and Bone Quality as Predictors of Lumbar Facet Radiofrequency Neurotomy Success",
-   "status": "NOT_YET_RECRUITING",
+   "status": "RECRUITING",
    "conditions": [
     "Facet Joint Syndrome",
     "Low Back Pain",
@@ -2222,7 +2222,7 @@
     "Zygapophyseal Joint Arthritis",
     "Muscular Atrophy, Spinal"
    ],
-   "start": "2026-11-25",
+   "start": "2026-11-07",
    "sponsor": "Aydin Adnan Menderes University",
    "countries": [
     "Turkey (Türkiye)"
@@ -2257,6 +2257,20 @@
    "sponsor": "Lindsey A. George",
    "countries": [
     "United States"
+   ]
+  },
+  {
+   "id": "NCT08004269",
+   "title": "Whole-Body Vibration In Children With Type 1 Spinal Muscular Atrophy",
+   "status": "ENROLLING_BY_INVITATION",
+   "conditions": [
+    "Spinal Muscular Atrophy 1",
+    "Spinal Muscular Atrophy Type I"
+   ],
+   "start": "2026-02-20",
+   "sponsor": "Saglik Bilimleri Universitesi",
+   "countries": [
+    "Turkey (Türkiye)"
    ]
   }
  ]

@@ -436,6 +436,7 @@ def page_sig(u):
     except FileNotFoundError: return None
     txt = re.sub(r'\?v=[0-9a-f]{8}', '', txt)
     txt = re.sub(r'snapshot taken [^.<]*', '', txt)
+    txt = re.sub(r'<!--/?email_off-->', '', txt)
     return hashlib.sha256(txt.encode()).hexdigest()[:16]
 def lm(u):
     sig = page_sig(u)

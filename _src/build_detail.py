@@ -114,7 +114,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
   </div>
   <div class="detail-grid">
     <article class="card detail">
-      <dl class="facts">
+      <!--email_off--><dl class="facts">
         {"<dt>Amount</dt><dd>" + esc(g["amount"]) + "</dd>" if g.get("amount") else ""}
         {"<dt>When to apply</dt><dd>" + esc(g["window"]) + "</dd>" if g.get("window") else ""}
         {"<dt>Next deadline</dt><dd>" + esc(fmt_date(g["deadline"])) + "</dd>" if g.get("deadline") else ""}
@@ -123,7 +123,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
         {"<dt>How to apply</dt><dd>" + esc(g["howToApply"]) + "</dd>" if g.get("howToApply") else ""}
         {"<dt>Contact</dt><dd>" + esc(g["contact"]) + "</dd>" if g.get("contact") else ""}
         <dt>Checked</dt><dd>{esc(fmt_date(g.get("lastVerified")))} against the organization's own page. Funding is never guaranteed; confirm details with the program before applying.</dd>
-      </dl>
+      </dl><!--/email_off-->
       <div class="card-foot"><a class="btn btn-primary" href="{esc(g["url"])}" target="_blank" rel="noopener">Go to the program's page</a>{save_btn(kind, g["id"], g["name"])}</div>
     </article>
     <aside class="detail-side" aria-label="Related">
@@ -216,7 +216,7 @@ def study_page(t, site, today, trials=()):
   </div>
   <div class="detail-grid">
     <article class="card detail">
-      <dl class="facts">
+      <!--email_off--><dl class="facts">
         {"<dt>In plain words</dt><dd>" + esc(summary) + (" <span class=\"muted small\">(Summary of the registry description.)</span>" if not ver.get("summary") else "") + "</dd>" if summary else ""}
         {"<dt>What it studies</dt><dd>" + esc(plain.get("purpose", "")) + "</dd>" if plain.get("purpose") else ""}
         {"<dt>Treatment being tested</dt><dd>" + esc(ver["intervention"]) + "</dd>" if ver.get("intervention") else ("<dt>Treatments being tested</dt><dd>" + esc(", ".join(t.get("interventions") or [])) + "</dd>" if t.get("interventions") else "")}
@@ -230,7 +230,7 @@ def study_page(t, site, today, trials=()):
         {"<dt>Other countries</dt><dd>" + esc(", ".join(others)) + "</dd>" if others else ""}
         {"<dt>Study contact</dt><dd>" + "; ".join(esc(" · ".join(x for x in [c.get("name"), c.get("phone"), c.get("email")] if x)) for c in (t.get("contacts") or [])[:2]) + "</dd>" if t.get("contacts") else ""}
         <dt>Registry record</dt><dd>Updated {esc(fmt_date(t.get("updated")))}; snapshot taken {esc(fmt_date(t.get("registryDate")))}. The study team decides eligibility; full criteria are on ClinicalTrials.gov.</dd>
-      </dl>
+      </dl><!--/email_off-->
       <div class="card-foot"><a class="btn btn-primary" href="https://clinicaltrials.gov/study/{esc(t["id"])}" target="_blank" rel="noopener">Official record on ClinicalTrials.gov</a>{save_btn("trial", t["id"], name)}</div>
     </article>
     <aside class="detail-side" aria-label="Related">
@@ -304,7 +304,7 @@ def state_page(st, grants, services, m, site):
   <section class="section"><div class="sec-head"><h2>Clinical studies with sites in {esc(name)}</h2></div>
     {'<ul class="static-list">' + "".join(f'<li><a href="/study/{esc(s["id"])}"><b>{esc(s["name"])}</b></a> <span class="muted">· {esc(ENROLL.get(s.get("enrolling"), ""))} · {esc(s.get("phase") or s.get("type") or "")}</span><p class="small">{esc("; ".join(sorted({c["city"] for c in sites if any(x["id"] == s["id"] for x in c["studies"])})))}</p></li>' for s in sorted(studies.values(), key=lambda s: s["name"])) + "</ul>" if studies else f'<p>No recruiting study lists a site in {esc(name)} right now. Some studies run from home: see <a href="/trials">Trials</a>.</p>'}
   </section>
-  <p class="small muted">Clinic lists compiled {esc(fmt_date(m.get("updated")))}; grants and studies as of the dates on each listing. <a href="/about#corrections">Report a change</a>.</p>
+  <p class="small muted">Clinic lists compiled {esc(m["clinicLists"])}; grants and studies as of the dates on each listing. <a href="/about#corrections">Report a change</a>.</p>
 </div>
 '''
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"ALS help in {name}", "url": f"{site}/state/{st.lower()}",

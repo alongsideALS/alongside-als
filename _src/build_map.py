@@ -15,6 +15,8 @@ from albers import PROJECT
 MAPDATA = SRC / 'tools/clinic-sources'
 STATES50 = set("AL AK AZ AR CA CO CT DC DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
 TODAY = datetime.date.today().isoformat()
+# When the clinic lists in clinic-sources/ were gathered (shown on the state pages and the map). Change this only when those files are refreshed.
+CLINIC_LISTS = "October 19, 2026 (ALS United partner clinics: November 2, 2026)"
 
 EXCLUDE_NOTE = ('consider excluding', 'not a patient clinic', 'not a community clinic', 'not a clinic', 'sparse')
 EXCLUDE_NAMES = ('roseman university',)
@@ -193,7 +195,7 @@ def build():
     for s in STATES50:
         cl = [c for c in clinics if c['state'] == s]; st = [c for c in sites if c['state'] == s]
         counts[s] = {"clinics": len(cl), "siteCities": len(st), "studies": len({x['id'] for c in st for x in c['studies']}), "programs": len(programs.get(s, []))}
-    data = {"updated": TODAY, "sources": {
+    data = {"updated": TODAY, "clinicLists": CLINIC_LISTS, "sources": {
                 "alsa": "https://www.als.org/local-support/certified-centers-clinics", "mda": "https://www.mda.org/care/care-center-list",
                 "va": "https://www.va.gov/health/als.asp", "neals": "https://neals.org/about/neals-member-sites/", "alsu": "https://www.alsunited.org/our-members", "trials": "ClinicalTrials.gov snapshot " + json.load(open('data/trials.json'))['registrySnapshot']},
             "clinics": clinics, "sites": sites, "programs": programs, "counts": counts}

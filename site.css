@@ -205,6 +205,8 @@ details.more[open] > summary::before{transform:rotate(45deg)}
 .card:hover{border-color:#a9bbd6;box-shadow:var(--shadow)}
 .card h2{font-size:1.3rem;letter-spacing:-.2px}
 .card h2 + .small{margin-top:4px}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px}
 .org{font-size:.85rem;color:var(--muted);font-weight:700}
 .pills{display:flex;flex-wrap:wrap;gap:6px}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink-2);max-width:100%}

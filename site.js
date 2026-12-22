@@ -195,7 +195,7 @@ function catalog(which){
   const card = (g, i) => {
     const kind = g.kind === "service" ? "service" : "grant", st = grantStatus(g);
     return `<article class="card" id="item-${esc(g.id)}" style="--i:${Math.min(i,12)}">
-      <div class="card-top">${logoTag(g)}<div><div class="org">${esc(g.org)}</div><h2>${esc(g.name)}</h2></div></div>
+      <div class="card-top">${logoTag(g)}<div><div class="org">${esc(g.org)}</div><h2><a href="/${kind}/${encodeURIComponent(g.id)}">${esc(g.name)}</a></h2></div></div>
       <div class="pills"><span class="pill ${st.cls}">${esc(st.label)}</span><span class="pill">${g.scope === "Regional" ? esc((g.regions||[]).join(", ")) : "Nationwide"}</span>${(g.categories||[]).slice(0,2).map(c=>`<span class="pill">${esc(c)}</span>`).join("")}</div>
       ${g.amount ? `<div class="amount">${esc(g.amount)}</div>` : ""}
       <p>${esc(g.forWhat)}</p>
@@ -320,7 +320,7 @@ function trials(){
     const locLine = t.us ? `${usLocs.length || t.sites || "?"} U.S. site${usLocs.length===1?"":"s"}${t.countries && t.countries.length > 1 ? ` · ${t.countries.length} countries` : ""}` : `${(t.countries||[]).join(", ")}`;
     const kindPill = t.type === "Device" ? '<span class="pill">Device / BCI</span>' : t.type === "Observational" ? '<span class="pill">No drug · research only</span>' : t.type === "Care & lifestyle" ? '<span class="pill">Non-drug</span>' : t.type === "Expanded access" ? '<span class="pill">Drug outside a trial</span>' : "";
     return `<article class="card" id="item-${esc(t.id)}" style="--i:${Math.min(i,12)}">
-      <div><div class="nct">${esc(t.id)} · ${esc(t.sponsor)}</div><h2>${esc(title)}</h2>${t.name && t.name !== t.title && title !== t.title ? `<p class="small muted">${esc(t.title)}</p>` : ""}</div>
+      <div><div class="nct">${esc(t.id)} · ${esc(t.sponsor)}</div><h2><a href="/study/${encodeURIComponent(t.id)}">${esc(title)}</a></h2>${t.name && t.name !== t.title && title !== t.title ? `<p class="small muted">${esc(t.title)}</p>` : ""}</div>
       <div class="pills"><span class="pill ${en.cls}">${esc(en.label)}</span><span class="pill">${esc(t.phase)}</span>${kindPill}${t.placebo === false ? '<span class="pill">No placebo</span>' : t.placebo ? '<span class="pill">Placebo-controlled</span>' : ""}${t.remote ? '<span class="pill s-good">From home</span>' : ""}${gene && gene !== "Any" ? `<span class="pill">${esc(gene)}</span>` : ""}${v ? '<span class="pill s-info">Hand-checked</span>' : ""}</div>
       ${what ? `<p><b>${esc(what)}</b></p>` : ""}
       <p class="muted">${esc(summary)}</p>

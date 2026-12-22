@@ -385,6 +385,6 @@ fetch("/data/map.json", { cache: "no-cache" }).then(r => r.json()).then(d => {
   if (zip) { paint(); showZip(zip, q.get("mi") || 100, false); }
   else if (st && paths[st]) showState(st, false);
   else { const mine = AA.getState ? AA.getState() : ""; if (mine && paths[mine]) showState(mine, false); else showUS(false); }
-  const note = $("#mapNote"); if (note && d.updated) note.textContent += ` Clinic lists compiled ${new Date(d.updated + "T12:00:00").toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" })}.`;
+  const note = $("#mapNote"); if (note && d.clinicLists) note.textContent += ` Clinic lists compiled ${d.clinicLists}.`;
 }).catch(() => { side.innerHTML = `<div class="side-head"><h2>The map data didn't load</h2><p>Please refresh the page. The full clinic directory is still listed below.</p></div>`; });
 })();

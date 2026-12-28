@@ -1,0 +1,23 @@
+[
+ {
+  "id": "modest-needs-self-sufficiency-grant",
+  "kind": "grant",
+  "name": "Modest Needs Foundation",
+  "heading": "Modest Needs Foundation: what we know, and where to ask instead",
+  "pill": "Website offline · not on our grants list",
+  "searchTitle": "Modest Needs Foundation: site offline, where to ask instead",
+  "searchDescription": "The Modest Needs website has not loaded since at least November 28, 2026. What we know, what to do if you applied, and programs that are taking requests now.",
+  "intro": "Modest Needs paid small, one-time grants to low-income working households with an unexpected bill. Its website is offline, and we can't confirm that it is taking applications. If you need help with a bill now, call 211: it's a free line that connects you with local help for rent, utilities, food and medical costs.",
+  "checked": "2026-12-28",
+  "facts": [
+   ["Website", "modestneeds.org did not load any time we tried it: November 28, December 6 and December 28, 2026. We took the grant off our list on December 6."],
+   ["What happened", "In October 2026 the charity's founder and former chief executive was sentenced to eight years in prison for charity fraud and tax evasion, according to the <a href=\"https://www.justice.gov/usao-sdny/pr/founder-and-former-ceo-charity-sentenced-eight-years-prison-multimillion-dollar\" target=\"_blank\" rel=\"noopener\">U.S. Attorney's Office in New York</a>. We have not found a statement saying whether the charity will reopen."],
+   ["If you already applied", "Don't wait for an answer before asking somewhere else, and don't count on a Modest Needs payment to cover a bill."],
+   ["Watch out for", "Anyone who offers to process a Modest Needs application for you. Don't pay a fee, and don't share your Social Security number or bank details."],
+   ["Help with any bill", "Call <a href=\"tel:211\">211</a> or go to <a href=\"https://www.211.org/\" target=\"_blank\" rel=\"noopener\">211.org</a>. It works whether or not ALS is involved."]
+  ],
+  "insteadHeading": "If you or a family member has ALS",
+  "insteadIntro": "These nationwide programs are for people with ALS.",
+  "instead": ["project-main-street", "racing-for-als", "hoffman-fap", "healthwell-als", "catfish-foundation"]
+ }
+]

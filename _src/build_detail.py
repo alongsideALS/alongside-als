@@ -92,7 +92,17 @@ def breadcrumb_ld(site, parts):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": t, **({"item": site + h} if h else {})} for i, (t, h) in enumerate(parts)]}
 
-def program_page(g, kind, site, today, by_state, shared_names=()):
+def similar_nationwide(g, pool, n=6):
+    """For a nationwide listing: other nationwide programs of the same kind that share a category, most overlap first.
+    Ties go to the next names after this one in alphabetical order, so every listing gets links and not only the first few."""
+    mine = set(g.get("categories") or [])
+    ring = sorted((o for o in pool if o.get("scope") == "National"), key=lambda o: (o["name"].lower(), o["id"]))
+    at = next((i for i, o in enumerate(ring) if o["id"] == g["id"]), 0)
+    cands = [(o.get("status") == "closed", -len(mine & set(o.get("categories") or [])), (i - at) % len(ring), o)
+             for i, o in enumerate(ring) if o["id"] != g["id"] and mine & set(o.get("categories") or [])]
+    return [c[3] for c in sorted(cands, key=lambda c: c[:3])[:n]]
+
+def program_page(g, kind, site, today, by_state, shared_names=(), pool=()):
     plural = "grants" if kind == "grant" else "services"
     label = "Grant" if kind == "grant" else "Service"
     cls, lab = status_pill(g, today)
@@ -101,7 +111,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
     for st in regions[:3]:
         for o in by_state.get(st, []):
             if o["id"] != g["id"] and o not in related: related.append(o)
-    related = related[:6]
+    related = related[:6] if regions else similar_nationwide(g, pool)
     parts = [("Home", "/"), ("Grants" if kind == "grant" else "Services", f"/{plural}"), (g["name"], "")]
     body = f'''<div class="wrap page">
   {crumbs(parts)}
@@ -127,7 +137,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
       <div class="card-foot"><a class="btn btn-primary" href="{esc(g["url"])}" target="_blank" rel="noopener">Go to the program's page</a>{save_btn(kind, g["id"], g["name"])}</div>
     </article>
     <aside class="detail-side" aria-label="Related">
-      <div class="side-box"><h2>More for {esc(STATE_NAMES.get(regions[0], regions[0])) if regions else "you"}</h2>
+      <div class="side-box"><h2>{"More for " + esc(STATE_NAMES.get(regions[0], regions[0])) if regions else "Similar " + plural + ", nationwide"}</h2>
         {'<ul class="plain-list">' + "".join(f'<li><a href="/{"grant" if o["kind"] == "grant" else "service"}/{esc(o["id"])}">{esc(o["name"])}</a> <span class="muted small">{esc(o["org"])}</span></li>' for o in related) + "</ul>" if related else '<p class="small muted">Nationwide programs apply in every state.</p>'}
         <p class="small">{"".join(f'<a href="/state/{st.lower()}">All ALS help in {esc(STATE_NAMES.get(st, st))}</a> · ' for st in regions[:3])}{'<a href="/scholarships">All ALS scholarships</a> · ' if "Education & scholarships" in (g.get("categories") or []) else ""}<a href="/{plural}">Browse all {plural}</a></p>
       </div>
@@ -137,7 +147,7 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
 </div>
 '''
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": g["name"], "url": f"{site}/{kind}/{g['id']}", "description": g.get("forWhat", ""),
-           "dateModified": g.get("lastVerified"), "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": site + "/"},
+           "lastReviewed": g.get("lastVerified"), "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": site + "/"},
            "about": {"@type": "Organization", "name": g.get("org", ""), "url": g.get("url")}}, breadcrumb_ld(site, parts)]
     name, org = g["name"], g.get("org", "")
     with_org = f"{name} ({org})" if org else name
@@ -155,6 +165,40 @@ def program_page(g, kind, site, today, by_state, shared_names=()):
     if g.get("searchTitle"): head_title = fit_title([g["searchTitle"] + BRAND, g["searchTitle"]])
     if g.get("searchDescription"): desc = clip(g["searchDescription"], 160)
     return (title, head_title), desc, body, ld
+
+def closed_page(c, by_id, site, today):
+    """A program we no longer list but that people still look for (data: _src/closed.json): what we know, and what to try instead."""
+    plural = "grants" if c["kind"] == "grant" else "services"
+    parts = [("Home", "/"), (plural.capitalize(), f"/{plural}"), (c["name"], "")]
+    rows = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in c["facts"])        # values may hold links, so they are written as HTML in the data file
+    alt = [by_id[i] for i in c.get("instead", []) if i in by_id and status_pill(by_id[i], today)[0] != "s-bad"]
+    def li(o):
+        cls, lab = status_pill(o, today)
+        return (f'<li><div class="org">{esc(o["org"])} · {esc(where(o))}</div><h3><a href="/{o["kind"]}/{esc(o["id"])}">{esc(o["name"])}</a></h3>'
+                f'<p><span class="pill {cls}">{esc(lab)}</span></p><p>{esc(clip(o.get("forWhat", ""), 220))}</p>'
+                + (f'<p class="small"><b>Amount:</b> {esc(o["amount"])}</p>' if o.get("amount") else "") + "</li>")
+    body = f'''<div class="wrap page">
+  {crumbs(parts)}
+  <div class="page-head">
+    <span class="eyebrow">No longer listed</span>
+    <h1>{esc(c["heading"])}</h1>
+    <div class="pills"><span class="pill s-bad">{esc(c["pill"])}</span></div>
+    <p class="intro">{esc(c["intro"])}</p>
+  </div>
+  <article class="card detail"><dl class="facts">
+    {rows}
+    <dt>Checked</dt><dd>{esc(fmt_date(c["checked"]))}</dd>
+  </dl></article>
+  <section class="section"><div class="sec-head"><h2>{esc(c["insteadHeading"])}</h2><p class="muted">{esc(c["insteadIntro"])}</p></div>
+    <ul class="static-list">{"".join(li(o) for o in alt)}</ul>
+    <p style="margin-top:18px"><a href="/{plural}">Browse all ALS {plural}</a>, or <a href="/local-organizations">talk to your local ALS organization</a>.</p>
+  </section>
+  <div class="note"><div>Know something newer about {esc(c["name"])}? <a href="/about#corrections">Tell us</a>.</div></div>
+</div>
+'''
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": c["heading"], "url": f"{site}/{c['kind']}/{c['id']}", "description": c["searchDescription"],
+           "lastReviewed": c["checked"], "isPartOf": {"@type": "WebSite", "name": "Alongside ALS", "url": site + "/"}}, breadcrumb_ld(site, parts)]
+    return (c["heading"], fit_title([c["searchTitle"]])), clip(c["searchDescription"], 160), body, ld
 
 LD_STATUS = {"RECRUITING": "Recruiting", "NOT_YET_RECRUITING": "NotYetRecruiting", "ENROLLING_BY_INVITATION": "EnrollingByInvitation", "ACTIVE_NOT_RECRUITING": "ActiveNotRecruiting"}
 
@@ -334,14 +378,24 @@ def build(site, wrap):
     seen = {}
     for o in grants + services: seen[o["name"]] = seen.get(o["name"], 0) + 1
     shared = {n for n, c in seen.items() if c > 1}
-    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state, shared), "grants"))
-    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state, shared), "services"))
+    for g in grants: urls.append(wrap(f"grant/{g['id']}", *program_page(g, "grant", site, today, by_state, shared, grants), "grants"))
+    for g in services: urls.append(wrap(f"service/{g['id']}", *program_page(g, "service", site, today, by_state, shared, services), "services"))
+    by_id = {o["id"]: o for o in grants + services}
+    for c in json.load(open(pathlib.Path(__file__).resolve().parent / "closed.json")):
+        if c["id"] not in by_id: urls.append(wrap(f"{c['kind']}/{c['id']}", *closed_page(c, by_id, site, today), "grants" if c["kind"] == "grant" else "services"))
     for t in trials: urls.append(wrap(f"study/{t['id']}", *study_page(t, site, today, trials), "trials"))
     for st in STATE_NAMES: urls.append(wrap(f"state/{st.lower()}", *state_page(st, grants, services, m, site), "map"))
-    # remove detail pages whose record no longer exists (a dropped grant, an ended study)
+    # remove detail pages whose record no longer exists (a dropped grant, an ended study) and remember the address:
+    # build.py turns removed.json into redirects, so links from search results and saved plans don't end on "page not found"
+    log = pathlib.Path(__file__).resolve().parent / "removed.json"
+    removed = json.loads(log.read_text()) if log.exists() else {}
+    hub = {"grant": "/grants", "service": "/services", "study": "/trials", "state": "/map"}
     keep = {u[len(site) + 1:] + ".html" for u in urls}
     for d in ("grant", "service", "study", "state"):
         for f in pathlib.Path(d).glob("*.html"):
             if f.as_posix() not in keep:
                 f.unlink(); print("removed stale page", f)
+                removed["/" + f.as_posix()[:-5]] = {"to": hub[d], "on": today.isoformat()}
+    removed = {p: v for p, v in sorted(removed.items()) if p[1:] + ".html" not in keep}    # a listing that came back needs its own page, not a redirect
+    log.write_text(json.dumps(removed, indent=1) + "\n")
     return urls

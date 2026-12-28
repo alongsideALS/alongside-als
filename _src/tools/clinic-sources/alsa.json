@@ -130,7 +130,7 @@
       "state": "CA",
       "zip": "94109",
       "phone": "415-600-1264",
-      "url": "",
+      "url": "https://www.sutterhealth.org/services/amyotrophic-lateral-sclerosis-als",
       "source": "https://www.als.org/local-support/certified-centers-clinics",
       "notes": "Also an MDA/ALS center"
     },
@@ -286,7 +286,7 @@
       "state": "CA",
       "zip": "94118",
       "phone": "415-833-4555",
-      "url": "",
+      "url": "https://healthy.kaiserpermanente.org/northern-california/facilities/san-francisco-medical-center-100328",
       "source": "https://www.als.org/local-support/certified-centers-clinics?page=1",
       "notes": ""
     },
@@ -546,7 +546,7 @@
       "state": "IL",
       "zip": "60612",
       "phone": "312-996-4780",
-      "url": "",
+      "url": "https://hospital.uillinois.edu/primary-and-specialty-care/neurology-and-neurosurgery/neurological-conditions-we-treat/neuromuscular-disease/our-expertise/als-clinic-at-ui-health",
       "source": "https://www.als.org/local-support/certified-centers-clinics?page=4",
       "notes": ""
     },
@@ -1196,7 +1196,7 @@
       "state": "OR",
       "zip": "97213",
       "phone": "503-215-8580",
-      "url": "",
+      "url": "https://www.providence.org/locations/or/neuroscience-institute/programs/als-center",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Oregon",
       "notes": ""
     },
@@ -1222,7 +1222,7 @@
       "state": "PA",
       "zip": "15212",
       "phone": "412-359-8193",
-      "url": "",
+      "url": "https://www.ahn.org/services/neuroscience/departments/als-certified-treatment-center-of-excellence",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Pennsylvania",
       "notes": ""
     },
@@ -1456,7 +1456,7 @@
       "state": "TX",
       "zip": "78665",
       "phone": "512-509-2493",
-      "url": "",
+      "url": "https://www.bswhealth.com/conditions/als-lou-gehrigs-disease",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Texas",
       "notes": ""
     },

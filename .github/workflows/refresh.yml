@@ -2,7 +2,8 @@
 # 1. Pulls every listed clinical study from ClinicalTrials.gov, drops ended ones, adds clear new ALS studies.
 # 2. Rebuilds the site (directory pages, 500+ detail pages, sitemap, service worker) from _src/.
 # 3. Commits the result to main, which Cloudflare Pages deploys automatically.
-# 4. Checks every grant and service link and opens an issue when something looks broken or closed.
+# 4. Tells Bing and other IndexNow search engines which pages changed.
+# 5. Checks every grant and service link and opens an issue when something looks broken or closed.
 # Run it by hand any time: Actions tab -> "Refresh data" -> Run workflow.
 name: Refresh data
 
@@ -48,6 +49,12 @@ jobs:
             git commit -m "Refresh $(date -u +%Y-%m-%d): clinical studies and rebuilt pages"
             git push
           fi
+
+      - name: Tell Bing which pages changed (IndexNow)
+        continue-on-error: true
+        run: |
+          sleep 120   # give Cloudflare Pages time to publish the commit above
+          python3 _src/indexnow.py
 
       - name: Check grant and service links
         id: links

@@ -130,7 +130,7 @@
       "state": "CA",
       "zip": "94109",
       "phone": "415-600-1264",
-      "url": "https://www.sutterhealth.org/services/neuroscience/forbes-norris-mda-als-center-cpni",
+      "url": "",
       "source": "https://www.als.org/local-support/certified-centers-clinics",
       "notes": "Also an MDA/ALS center"
     },
@@ -286,7 +286,7 @@
       "state": "CA",
       "zip": "94118",
       "phone": "415-833-4555",
-      "url": "https://thrive.kaiserpermanente.org/care-near-you/northern-california/sanfrancisco/departments/neurology/",
+      "url": "",
       "source": "https://www.als.org/local-support/certified-centers-clinics?page=1",
       "notes": ""
     },
@@ -546,7 +546,7 @@
       "state": "IL",
       "zip": "60612",
       "phone": "312-996-4780",
-      "url": "https://hospital.uillinois.edu/primary-and-specialty-care/neurology-and-neurosurgery/neurological-conditions-we-treat/amyotrophic-lateral-scleroris-als",
+      "url": "",
       "source": "https://www.als.org/local-support/certified-centers-clinics?page=4",
       "notes": ""
     },
@@ -858,7 +858,7 @@
       "state": "MN",
       "zip": "55455",
       "phone": "612-672-1885",
-      "url": "https://www.mhealthfairview.org/conditions/Amyotrophic-Lateral-Sclerosis-ALS",
+      "url": "",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Minnesota",
       "notes": "Medical director: David Walk, M.D."
     },
@@ -1196,7 +1196,7 @@
       "state": "OR",
       "zip": "97213",
       "phone": "503-215-8580",
-      "url": "https://www.providence.org/locations/or/brain-and-spine-institute/programs/als-center",
+      "url": "",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Oregon",
       "notes": ""
     },
@@ -1222,7 +1222,7 @@
       "state": "PA",
       "zip": "15212",
       "phone": "412-359-8193",
-      "url": "https://www.ahn.org/services/neuroscience/clinics/als-certified-treatment-center-of-excellence",
+      "url": "",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Pennsylvania",
       "notes": ""
     },
@@ -1456,7 +1456,7 @@
       "state": "TX",
       "zip": "78665",
       "phone": "512-509-2493",
-      "url": "https://www.bswhealth.com/locations/round-rock-300-university-clinic",
+      "url": "",
       "source": "https://www.als.org/support/certified-centers-clinics?search_api_fulltext=Texas",
       "notes": ""
     },

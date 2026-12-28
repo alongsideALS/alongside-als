@@ -330,7 +330,7 @@ FOOTER = '''<div class="install-hint" id="installHint" hidden role="region" aria
       <p id="freshness" class="mono small"></p>
     </div>
     <nav aria-label="Site sections"><b>Find</b><a href="/grants">Grants</a><a href="/services">Services &amp; benefits</a><a href="/trials">Clinical studies</a><a href="/map">Map: help near you</a><a href="/local-organizations">Local ALS organizations</a><a href="/my-plan">My plan</a></nav>
-    <nav aria-label="Guides"><b>Learn</b><a href="/understanding-als">Understanding ALS</a><a href="/road-ahead">The road ahead</a><a href="/get-ready">Get ready to apply</a><a href="/resources">Resources</a></nav>
+    <nav aria-label="Guides"><b>Learn</b><a href="/understanding-als">Understanding ALS</a><a href="/road-ahead">The road ahead</a><a href="/get-ready">Get ready to apply</a><a href="/resources">Resources</a><a href="/forums">Forums &amp; support groups</a></nav>
     <nav aria-label="About this site"><b>About</b><a href="/about">About &amp; contact</a><a href="/about#corrections">Report outdated information</a><a href="/about#privacy">Privacy</a><a href="/about#disclaimer">Disclaimer</a><a href="/about#updates">What changed</a><a class="app-link" href="/app">Use as an app</a></nav>
   </div>
   <p class="small">Talk to a person: <a href="/local-organizations">find your local ALS organization</a> (ALS Association or ALS United), or call the ALS Association's information and referral line at <a href="tel:18007824747">800-782-4747</a>. If you are in crisis, call or text <a href="tel:988">988</a> (U.S.).</p>
@@ -357,15 +357,15 @@ for f in sorted((SRC/'pages').glob('*.html')):
     elif f.name == "grants.html":
         static, items = grant_list("grants")
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("ALS grants and scholarships", url, items, lambda g: g["url"])]
+        jsonld = [item_list_ld("ALS grants and scholarships", url, items, lambda g: f"{SITE}/grant/{g['id']}")]
     elif f.name == "services.html":
         static, items = grant_list("services")
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("ALS services and benefits", url, items, lambda g: g["url"])]
+        jsonld = [item_list_ld("ALS services and benefits", url, items, lambda g: f"{SITE}/service/{g['id']}")]
     elif f.name == "trials.html":
         static, items = trial_list()
         body = body.replace('<div id="explorer"></div>', f'<div id="explorer">\n{static}\n</div>', 1)
-        jsonld = [item_list_ld("Active ALS clinical studies", url, items, lambda t: f"https://clinicaltrials.gov/study/{t['id']}")]
+        jsonld = [item_list_ld("Active ALS clinical trials", url, items, lambda t: f"{SITE}/study/{t['id']}")]
     elif f.name == "local-organizations.html":
         body, d = local_orgs_page(body)
     elif f.name == "scholarships.html":
@@ -376,6 +376,11 @@ for f in sorted((SRC/'pages').glob('*.html')):
                       {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
                       {"@type": "ListItem", "position": 2, "name": "Grants", "item": SITE + "/grants"},
                       {"@type": "ListItem", "position": 3, "name": "Scholarships"}]}]
+    elif f.name == "forums.html":
+        jsonld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                      {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                      {"@type": "ListItem", "position": 2, "name": "Resources", "item": SITE + "/resources"},
+                      {"@type": "ListItem", "position": 3, "name": "Forums and support groups"}]}]
     elif f.name == "understanding-als.html":
         qa = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', body, re.S)
         jsonld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -400,7 +405,7 @@ for f in sorted((SRC/'pages').glob('*.html')):
                       {"@type": "ListItem", "position": 2, "name": label}]}]
     out = (head.replace('{{FULLTITLE}}', esc(full)).replace('{{TITLE}}', esc(t)).replace('{{DESC}}', esc(d))
            .replace('{{URL}}', url).replace('{{ROBOTS}}', robots).replace('{{JSONLD}}', ld(jsonld)).replace('{{PAGE}}', p)
-           .replace('{{CSS_V}}', CSS_V).replace('{{HEADER}}', header({"scholarships": "grants"}.get(p, p)))
+           .replace('{{CSS_V}}', CSS_V).replace('{{HEADER}}', header({"scholarships": "grants", "forums": "resources"}.get(p, p)))
            + body + foot.replace('{{FOOTER}}', FOOTER).replace('{{JS_V}}', JS_V))
     (pathlib.Path('.') / f.name).write_text(out)
     if robots.startswith("index"):
@@ -426,17 +431,31 @@ def _wrap_detail(name, t, d, body, jsonld, nav_key):
 detail_urls = build_detail.build(SITE, _wrap_detail)
 print('built', len(detail_urls), 'detail pages')
 
+# ---------- _redirects: hand-written lines first, then one pair for every page that was taken down (_src/removed.json) ----------
+MARK = "# Pages taken down since launch (written by _src/build.py from _src/removed.json; edit the target there)"
+def build_redirects():
+    rp = pathlib.Path('_redirects')
+    manual = rp.read_text().split(MARK)[0].rstrip()
+    taken = {line.split()[0] for line in manual.splitlines() if line.strip() and not line.startswith('#')}
+    removed = json.loads((SRC/'removed.json').read_text())
+    auto = [f"{src} {v['to']} 301" for path, v in removed.items() for src in (path, path + ".html") if src not in taken]
+    rp.write_text(manual + "\n" + ("\n" + MARK + "\n" + "\n".join(auto) + "\n" if auto else ""))
+    print('built _redirects:', len(taken), 'hand-written,', len(auto), 'for removed pages')
+build_redirects()
+
 # ---------- sitemap ----------
-# lastmod only moves when a page's content changes (asset hashes and the snapshot line are ignored), so Google can trust it.
+# lastmod only moves when what a page says changes. Google ignores lastmod on sites where it moves without a real change, so these are
+# left out: header, footer and side boxes, "checked on" and registry snapshot dates, and the "days left" countdown.
+NOT_CONTENT = [r'<aside class="detail-side".*?</aside>', r'<dt>Checked</dt><dd>.*?</dd>', r'<dt>Registry record</dt><dd>.*?</dd>',
+               r'\(checked [A-Z][a-z]+ \d+, \d{4}\)', r' · \d+ days? left', r'\?v=[0-9a-f]{8}', r'<!--/?email_off-->']
 LM = SRC / 'lastmod.json'
 lastmod = json.loads(LM.read_text()) if LM.exists() else {}
 def page_sig(u):
     name = u[len(SITE) + 1:] or 'index'
     try: txt = pathlib.Path(name + '.html').read_text()
     except FileNotFoundError: return None
-    txt = re.sub(r'\?v=[0-9a-f]{8}', '', txt)
-    txt = re.sub(r'snapshot taken [^.<]*', '', txt)
-    txt = re.sub(r'<!--/?email_off-->', '', txt)
+    txt = "".join(re.search(pat, txt, re.S).group(0) for pat in (r'<title>.*?</title>', r'<meta name="description"[^>]*>', r'<main.*?</main>'))
+    for pat in NOT_CONTENT: txt = re.sub(pat, '', txt, flags=re.S)
     return hashlib.sha256(txt.encode()).hexdigest()[:16]
 def lm(u):
     sig = page_sig(u)

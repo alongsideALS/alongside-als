@@ -18,8 +18,6 @@
 # Listings removed from the site (program ended or no longer offered): send old links to the closest live page
 /grant/love-for-als-caregiving-assistance /state/tx 301
 /grant/love-for-als-caregiving-assistance.html /state/tx 301
-/grant/modest-needs-self-sufficiency-grant /grants 301
-/grant/modest-needs-self-sufficiency-grant.html /grants 301
 /grant/als-assoc-community-of-angels-fund /grants 301
 /grant/als-assoc-community-of-angels-fund.html /grants 301
 /grant/alsa-florida-grants /state/fl 301
@@ -48,3 +46,37 @@
 /service/hope-jg-foundation.html /services 301
 /service/with-eddie-s-help-inc /services 301
 /service/with-eddie-s-help-inc.html /services 301
+
+# Pages taken down since launch (written by _src/build.py from _src/removed.json; edit the target there)
+/study/NCT04055623 /trials 301
+/study/NCT04055623.html /trials 301
+/study/NCT04562831 /trials 301
+/study/NCT04562831.html /trials 301
+/study/NCT05377424 /trials 301
+/study/NCT05377424.html /trials 301
+/study/NCT05995782 /trials 301
+/study/NCT05995782.html /trials 301
+/study/NCT06337578 /trials 301
+/study/NCT06337578.html /trials 301
+/study/NCT06365216 /trials 301
+/study/NCT06365216.html /trials 301
+/study/NCT06583395 /trials 301
+/study/NCT06583395.html /trials 301
+/study/NCT06598202 /trials 301
+/study/NCT06598202.html /trials 301
+/study/NCT06643481 /trials 301
+/study/NCT06643481.html /trials 301
+/study/NCT06689982 /trials 301
+/study/NCT06689982.html /trials 301
+/study/NCT06875739 /trials 301
+/study/NCT06875739.html /trials 301
+/study/NCT06889857 /trials 301
+/study/NCT06889857.html /trials 301
+/study/NCT07099066 /trials 301
+/study/NCT07099066.html /trials 301
+/study/NCT07446114 /trials 301
+/study/NCT07446114.html /trials 301
+/study/NCT07491562 /trials 301
+/study/NCT07491562.html /trials 301
+/study/NCT07572838 /trials 301
+/study/NCT07572838.html /trials 301

@@ -2272,6 +2272,78 @@
    "countries": [
     "Turkey (Türkiye)"
    ]
+  },
+  {
+   "id": "NCT08013265",
+   "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
+   "status": "RECRUITING",
+   "conditions": [
+    "Autism",
+    "Autism Disorder",
+    "Premature Ovarian Failure (POF)",
+    "COPD (Chronic Obstructive Pulmonary Disease)",
+    "Pulmonary Fibrosis, Idiopathic",
+    "Lupus Arthritis, Systemic Lupus Erythematosus",
+    "Lupus",
+    "Psoriasis",
+    "Traumatic Brain Injury",
+    "Stroke",
+    "Spinal Cord Injuries (SCI)",
+    "Neuropathy",
+    "ALS (Amyotrophic Lateral Sclerosis)",
+    "Multiple Sclerosis",
+    "Parkinsons Disease (PD)",
+    "Alzheimer s Disease",
+    "Trigeminal Neuralgia",
+    "Cerebral Palsy (CP)",
+    "PTSD - Post Traumatic Stress Disorder",
+    "Perinatal Anoxic-ischemic Brain Injury",
+    "CTE - Chronic Traumatic Encephalopathy",
+    "Osteoarthritis",
+    "Degenerative Disc Disease",
+    "Rotator Cuff Syndrome",
+    "Rotator Cuff Tear",
+    "Failed Back Surgery Syndrome (FBSS)",
+    "Back Pain",
+    "Neck Pain",
+    "Spinal Stenosis",
+    "Rheumatoid Arthritis & Other Inflammatory Polyarthropathies",
+    "Post Traumatic Arthritis",
+    "Lyme Disease, Chronic",
+    "Trigeminal Neuralgia (TN)",
+    "Fibromyalgia (FM)",
+    "Reflex Sympathetic Dystrophy",
+    "Erectile Dysfunction",
+    "Hair Loss",
+    "Ulcerative Colitis (UC)",
+    "Crohn Disease (CD)",
+    "Inflammatory Bowel Disease (IBD)",
+    "Liver Cirrhosis",
+    "Liver Failure",
+    "Lung Disease Chronic",
+    "COPD",
+    "Diabetes (DM)",
+    "Heart Disease",
+    "Kidney Failure",
+    "Complex Regional Pain Syndrome (CRPS)",
+    "Aging Frailty"
+   ],
+   "start": "2026-11-01",
+   "sponsor": "R3 Stem Cell",
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "NCT08014136",
+   "title": "A Study to Learn About the Safety and Effects of Salanersen (BIIB115) in Participants With Spinal Muscular Atrophy (SMA) Who Were Previously Treated With High-Dose Nusinersen",
+   "status": "NOT_YET_RECRUITING",
+   "conditions": [
+    "Spinal Muscular Atrophy"
+   ],
+   "start": "2027-05-10",
+   "sponsor": "Biogen",
+   "countries": []
   }
  ]
 }

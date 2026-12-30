@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "ssdi-als",
@@ -28,7 +28,7 @@
    "howToApply": "Apply online at ssa.gov/disability or call 1-800-772-1213. Say 'ALS' so the claim is flagged as a Compassionate Allowance.",
    "url": "https://www.ssa.gov/disability",
    "contact": "1-800-772-1213",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "sources": [
     "https://www.ssa.gov/benefits/disability/qualify.html"
@@ -61,7 +61,7 @@
    "howToApply": "Start at the VA ALS System of Care page (va.gov/health/als.asp), which links to how to file a claim, presumptive conditions, housing grants and caregiver support; a VSO can file the claim with you for free.",
    "url": "https://www.va.gov/health/als.asp",
    "contact": "1-800-827-1000",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "sources": [
     "https://www.va.gov/health/als.asp"
@@ -92,7 +92,7 @@
    "howToApply": "Search by drug or diagnosis on NeedyMeds.",
    "url": "https://www.needymeds.org/",
    "contact": "needymeds.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Homepage and /pap return only metadata (JS-rendered); content unreadable by fetch. No evidence of discontinuation; unchanged from Oct 24."
   },
@@ -120,7 +120,7 @@
    "howToApply": "Request services on the Bridging Voice website.",
    "url": "https://bridgingvoice.org/",
    "contact": "718-313-0030 · info@bridgingvoice.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "'Home - Bridging Voice' live. Voice banking and Tech Evaluation & Access listed; 718-313-0030, info@bridgingvoice.org; no pause notice."
   },
@@ -151,7 +151,7 @@
    "howToApply": "Use the online application on Team Gleason's 'Need Assistance?' page and choose the service you need.",
    "url": "https://teamgleason.org/need-assistance/",
    "contact": "teamgleason.org/contact-us",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "sources": [
     "https://teamgleason.org/need-assistance/",
@@ -182,7 +182,7 @@
    "howToApply": "Visit Hope Loves Company for current programs.",
    "url": "https://www.hopelovescompany.org/",
    "contact": "650-394-2424 · summer.owen@hopelovescompany.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Live. Camp HLC, Beyond the Bunk, Parent Meet Ups, Young Adult Peer Support Circle, HLC From Anywhere; no scholarship or dates on homepage; 650-394-2424."
   },
@@ -211,7 +211,7 @@
    "howToApply": "Enrollment follows SSDI. Ask your clinic social worker or the ALS Association Insurance & Benefits Resource Line for plan help.",
    "url": "https://www.medicare.gov/",
    "contact": "1-800-633-4227",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "'Welcome to Medicare' live; Open Enrollment through Dec 7 for 2027 plans; $90 one-time Part B rebate Oct 2026. No ALS text; no contradiction."
   },
@@ -238,7 +238,7 @@
    "howToApply": "Start from the program page on als.org.",
    "url": "https://www.als.org/support/programs/als-insurance-and-benefits-resource-line",
    "contact": "1-844-244-1306 (ALS Insurance & Benefits Resource Line, run with Patient Advocate Foundation)",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Fetched title 'ALS Insurance and Benefits Resource Line | The ALS Association'; first line 'Choosing insurance is a big decision...'. Free, with PAF, 1-844-244-1306. No pause."
   },
@@ -266,7 +266,7 @@
    "howToApply": "Ask your local ALS Association care services team.",
    "url": "https://www.als.org/support/programs/independence-mobility-program",
    "contact": "Local care services",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Fetched title 'Independence & Mobility Program | The ALS Association'; first line 'Our Independence & Mobility Program is designed to provide education...'. Free, not guaranteed; ramps grant-county on"
   },
@@ -293,7 +293,7 @@
    "howToApply": "Ask your local care services team for a referral.",
    "url": "https://www.als.org/support/programs/virtual-home-assessment-program",
    "contact": "Local care services",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Fetched title 'Virtual Home Assessment Program | The ALS Association'; first line 'Our Virtual Home Assessment Program (VHA) connects families...'. Free, referral via Care Services, 10 business days."
   },
@@ -323,7 +323,7 @@
    "howToApply": "Call or email Care Services.",
    "url": "https://alsgeorgia.org/navigating-als/our-care-services/",
    "contact": "404-636-9909 or 888-636-9940 · info@alsgeorgia.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "sources": [
     "https://alsgeorgia.org/in-home-respite-care/",
@@ -355,7 +355,7 @@
    "howToApply": "Sign up from the program page.",
    "url": "https://www.als.org/support/programs/caregiver-education-certification-course",
    "contact": "als.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Fetched title 'Caregiver Education Certification Course | The ALS Association'; first line 'The ALS Caregiver Education Course addresses the physical and emotional impacts...'. Free, self-paced on Sch"
   },
@@ -382,7 +382,7 @@
    "howToApply": "Register to receive support, and you'll be matched with a nearby volunteer.",
    "url": "https://livelikelou.org/als-families",
    "contact": "Info@livelikelou.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "'ALS Families' page live. Connect & Serve matches registered families with volunteers for one-time/short-term projects; no pause notice; Info@livelikelou.org."
   },
@@ -410,7 +410,7 @@
    "howToApply": "Register, or if already registered email support@livelikelou.org.",
    "url": "https://livelikelou.org/als-families",
    "contact": "support@livelikelou.org",
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "verifyNote": "Live. Talk to Me, Goose! free for registered North American ALS families, iOS/Android; email request stating platform and ElevenLabs option. No pause notice."
   },
@@ -446,7 +446,7 @@
     "https://www.radicava.com/patient/financial-support-options/",
     "https://www.drugs.com/price-guide/radicava"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live. $0 copay (commercial, 18+, annual re-enroll), PAP up to 5x FPL, VA no-cost; 1-844-772-4548 M-F 8-8 ET. Online copay portal down; use phone/fax/mail."
   },
   {
@@ -481,7 +481,7 @@
    "sources": [
     "https://www.qalsody.com/en-us/home/support-and-resources.html"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (content 01/24). Drug and administration copay programs, government insurance may be ineligible, MA/MN/RI excluded; 1-877-725-7639 M-F 8:30-8 ET. No pause."
   },
   {
@@ -514,7 +514,7 @@
    "sources": [
     "https://www.drugs.com/price-guide/nuedexta"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live. Savings card $0/90-day or $20/30-day, $1,335 per use, $2,670/yr for privately insured; 1-855-468-3339. OPAF not on this page. No expiry or discontinuation notice."
   },
   {
@@ -550,7 +550,7 @@
     "https://www.radicava.com/patient/financial-support-options/",
     "https://enroll.tafcares.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Nov 10, 2026: TAF covered-diseases list shows Amyotrophic Lateral Sclerosis (ALS) as WAITLIST. Unchanged."
   },
   {
@@ -583,7 +583,7 @@
    "sources": [
     "https://mercymedical.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "'Free Transportation to Medical Appointments' live. Volunteer flights Mid-Atlantic; airfare, ground, gas cards nationwide; request at travel.mercymedical.org/request. No pause."
   },
   {
@@ -616,7 +616,7 @@
     "https://aircharitynetwork.org",
     "https://www.angelflight.com"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live. Free volunteer-pilot flights in all 50 states for financially distressed patients incl. clinical trial participants; 877-621-7177, info@MercyMail.org. No pause."
   },
   {
@@ -646,7 +646,7 @@
    "sources": [
     "https://www.hhnetwork.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live. Locate-a-house directory; most houses little or no cost regardless of income; each sets own policies; info@hhnetwork.org. No notices."
   },
   {
@@ -677,7 +677,7 @@
    "sources": [
     "https://www.at3center.net/state-at-programs"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "'AT Act Programs' directory live with loan/demo/reuse/financial-loan contacts per state; some contacts vacant (AL, IA, MD); no funding-cut notice."
   },
   {
@@ -707,7 +707,7 @@
    "sources": [
     "https://rebuildingtogether.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "'Rebuilding Together' homepage live; no eligibility, cost or waitlist info; Find Help routes to Find Your Local Affiliate page. No pause notice."
   },
   {
@@ -740,7 +740,7 @@
    "sources": [
     "https://acl.gov/programs/support-caregivers/national-family-caregiver-support-program"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "ACL NFCSP page live (modified 2026-03-18). Eligibility and five service types match; Eldercare Locator linked, no phone on page. No change notice."
   },
   {
@@ -770,7 +770,7 @@
    "sources": [
     "https://archrespite.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "ARCH homepage live. Find a Respite Provider locator, state Lifespan Respite contacts and voucher pages; 703.256.2084. FY27 level funding news; new NOFO June 2026."
   },
   {
@@ -800,7 +800,7 @@
    "sources": [
     "https://wellspouse.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live: $39/yr membership, 25+ monthly peer groups, 24/7 online support, respite events, 2026 National Conference; (732) 577-8899, info@wellspouse.org. No pause notice."
   },
   {
@@ -830,7 +830,7 @@
    "sources": [
     "https://wishofalifetime.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (modified Aug 5, 2026). Still granting wishes to older adults; Submit a Wish page linked; no age minimum or cost on homepage; 303-954-9144. No pause notice."
   },
   {
@@ -863,7 +863,7 @@
    "sources": [
     "https://www.va.gov/pension/aid-attendance-housebound/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (updated May 8, 2026). Requires VA pension; A&A criteria (daily help, bedridden, nursing home, 5/200 eyesight) unchanged; cannot combine with Housebound. Apply online/mail/in person."
   },
   {
@@ -896,7 +896,7 @@
    "sources": [
     "https://www.caregiver.va.gov/support/support_benefits.asp"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (updated Oct 9, 2026). Stipend, CHAMPVA, counseling, travel, 30+ days respite; 70%+ rating, 6 months care; 855-260-3274; legacy transition through Sep 30, 2028. Paper checks discontinued (direct "
   },
   {
@@ -931,7 +931,7 @@
    "sources": [
     "https://alsunitedri.org/equipment-loans/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live: no-cost loans of Hoyer lifts, wheelchairs, hospital beds/air mattresses (by availability), rollators, AAC, Obi; registered clients eligible regardless of insurance; PT/OT/SLP eval encouraged; su"
   },
   {
@@ -967,7 +967,7 @@
    "sources": [
     "https://alsmidatlantic.org/care-services/our-care-services/scott-a-mackler-md-phd-assistive-technology-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (modified Jun 4, 2026). Assessments, insurance help, loaners for uninsured/hospice, virtual home/smart-home assessments, stair glide/ramp assistance; Alisa Brownlee 215-485-3441, alisa@alsmidatla"
   },
   {
@@ -1001,7 +1001,7 @@
    "sources": [
     "https://alsofnevada.org/care-services/team-curtis-4-a-cure-transportation-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (last modified Feb 2024). Medical and non-medical trips within Nevada, 2 weeks notice, ALS diagnosis; 702-790-1578 / 702-777-0500; cost not stated. No pause notice."
   },
   {
@@ -1036,7 +1036,7 @@
     "https://www.joemartinalsfoundation.org",
     "https://joemartinalsfoundation.org/what-we-do/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live: free weekly home care visits 'limited to logistics and staff availability', ALS questions, Home Life for PALS videos, Joe's Camp links; register online; 704-332-1929. Service area still unpublis"
   },
   {
@@ -1068,7 +1068,7 @@
    "sources": [
     "https://alsunitedct.org/living-with-als/our-care-services/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (modified Apr 27, 2026). Equipment Loan Program (power wheelchairs, Hoyer lifts) and Transportation Program (CTS short rides, van rentals) listed under free services; (203) 874-5050. No notices."
   },
   {
@@ -1099,7 +1099,7 @@
    "sources": [
     "https://www.doitforthelove.org/process"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Waitlist for new requests",
    "experience": true,
    "verifyNote": "Dec 6: page says 2026 wish grant applications are closed; waitlist open for the next round in early 2027."
@@ -1133,7 +1133,7 @@
    "sources": [
     "https://massachusetts.easterseals.com/get-support/areas-of-support/alternative-finance-program"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Loans and device access",
    "verifyNote": "Live (updated Apr 2026). Mini loans $100-$4,000 at 0%, low-interest larger loans, free device loans under $500; funded via MassAbility; people with disabilities and family; (508) 757-2756. No email sh"
   },
@@ -1164,7 +1164,7 @@
    "sources": [
     "https://teamhilliardfoundation.org/about"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Individual grant unconfirmed",
    "verifyNote": "Site live but only metadata readable (JS page): 'Honoring Jim Hilliard by funding ALS awareness, research, treatments, and support for families.' No program, eligibility or contact visible."
   },
@@ -1197,7 +1197,7 @@
    "sources": [
     "https://www.alshf.org/about-the-foundation"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Care and support",
    "verifyNote": "Live (2026 content, Oct 2026 events). Funds Temple's ALS Center of Hope and research; Resources menu lists Virtual Support Groups, ALS LEAP, Assistive Technology, Home guide, VAAC. No grants to indivi"
   },
@@ -1234,7 +1234,7 @@
    "sources": [
     "https://www.macangels.org/how-we-help"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Grants described; contact for intake",
    "verifyNote": "Live: grants for treatment-related/ongoing expenses (NYC, Westchester/Hudson Valley, Long Island, Fairfield County CT, Northern and Central NJ), clinic rides, DME, home visits, caregiver group, bereav"
   },
@@ -1267,7 +1267,7 @@
    "sources": [
     "https://susanmastals.org/services-support/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Regional support",
    "verifyNote": "Live (modified Dec 19, 2023). Lists Respite House, Meals, Brian's Locker, MyTurn Project Fund, Home Visits, Support Groups, Respite Care, Caregiver Resources; no descriptions, cost, eligibility or are"
   },
@@ -1331,7 +1331,7 @@
    "sources": [
     "https://www.phaals.org/hall-of-fame/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Confirm availability",
    "experience": true,
    "verifyNote": "Live: Hall of Fame honors people with ALS; inductees/families get guidance, support groups, Diamond Dreams and LEGEND Scholarship access (no details or amounts); apply via forms page; 419-235-1908; 20"
@@ -1363,7 +1363,7 @@
    "sources": [
     "https://lesturnerals.org/als-money-guide/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Additional resource",
    "verifyNote": "Live (reviewed Mar 6, 2026; modified Aug 21, 2026). Free PDF in English and Spanish, no access requirements; covers expenses, SSDI/benefits, legal planning, financial stress, support team; info@lestur"
   },
@@ -1396,7 +1396,7 @@
    "sources": [
     "https://www.instagram.com/adaptiveimpact/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "note": "Contact for availability",
    "experience": true,
    "verifyNote": "Unread 2026-10-24: Instagram profile cannot be fetched (robots_disallowed); no verification possible. Consider finding a non-Instagram source or contact."
@@ -1436,7 +1436,7 @@
     "https://als-ny.org/who-we-are/contact-us/",
     "https://als-ny.org/who-we-are/what-we-do/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (modified Sep 23, 2026). LCSW psychotherapy and Patient and Family Grants for Mental Health; no amounts, deadlines or formal eligibility; 'contact your caregiver coordinator'; (212) 619-1400. No "
   },
   {
@@ -1477,7 +1477,7 @@
     "https://alsgeorgia.org/navigating-als/chapter-grant-program/",
     "https://secure.alsgeorgia.org/site/DocServer/2025_Team_Captain_Kit.pdf?docID=361"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live (modified Apr 14, 2026). Rides, van rentals, pre-approved van modifications, $1,000 van grant by need/impact; 2 weeks notice; 404-636-9909 / 888-636-9940, info@alsgeorgia.org. No pause."
   },
   {
@@ -1514,7 +1514,7 @@
    "sources": [
     "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live, application window 'Open': loans to $40,000 at 1% for 20 yrs, grants to $10,000 lifetime for 62+, combined $50,000, grant repaid if sold within 3 years; year-round via local RD office. No shutdo"
   },
   {
@@ -1550,7 +1550,7 @@
     "https://alsofnevada.org/care-services/support-for-families/",
     "https://alsofnevada.org/who-we-are/what-we-do/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Checked Dec 28, 2026: the old care-services link now lands on a staff page. ALS of Nevada describes respite care on its For Caregivers page; call to ask what is available."
   },
   {
@@ -1584,7 +1584,7 @@
     "https://www.joandancyandpals.org/general-5",
     "https://sinderellasball.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live: nurse Pat Schaeffer and social worker Kathy Valentino home visits; equipment list unchanged; Zoom groups 1st (patients) and 3rd (caregivers) Tuesday 6:30-8 pm; 609-433-6333. Financial assistance"
   },
   {
@@ -1619,7 +1619,7 @@
     "https://alsrideforlife.org/programs-assistance/mobility-program/",
     "https://alsrideforlife.org/wheelchair-accessible-van-rental-assistance-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Live: temporary van loans only for PALS on Long Island NY and neighboring areas; confirmed diagnosis (physician info); availability varies; power wheelchairs 'Currently unavailable'; rfldirector@aol.c"
   },
   {
@@ -1653,7 +1653,7 @@
     "https://tiglutik.com/how-does-anovo-help-with-the-tiglutik-prescription-process/",
     "https://tiglutik.com/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Page 'What Does TIGLUTIK Cost?' (c2026): $0 per fill, max savings limit, commercial only, Medicare/Medicaid/TRICARE excluded, Anovo only, USA/PR; footer now EDW Pharma (formerly ITF). Meta tag still s"
   },
   {
@@ -1687,7 +1687,7 @@
     "https://touchedbyals.org/programs/",
     "https://touchedbyals.org/assistance-application"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Life-Sustaining Generator Loan Program still listed: Ryobi generators for ventilator/equipment-dependent PALS, need verified, safety risks prioritized, retrieved after; (864) 214-6745, TouchedByALS@gm"
   },
   {
@@ -1716,7 +1716,7 @@
    "sources": [
     "https://inheritanceofhope.org/find-support/retreats/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Checked Dec 28, 2026: the retreats page lists Orlando (February 12-14), Dallas-Fort Worth (April 30-May 2) and Minneapolis (June 11-13)."
   },
   {
@@ -1745,7 +1745,7 @@
    "sources": [
     "https://pva.org/information-veterans-als/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Page (modified 2026-09-16) says services free 'from time of disability to end of life'; NSOs trained for ALS claims; 90+ days active duty presumptive; 1-800-424-8200 HQ, 1-866-734-0857 benefits helpli"
   },
   {
@@ -1776,7 +1776,7 @@
    "sources": [
     "https://helphopelive.org/financial-support-for-als"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "ALS page (modified 2026-09-21) still: verifies medical need, tax-deductible donations, funds not personal income/assets, protects state benefits; 800-642-8399. No pause notice."
   },
   {
@@ -1805,7 +1805,7 @@
    "sources": [
     "https://www.shiphelp.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "shiphelp.org: local one-on-one Medicare counseling 'at no cost to you', Find Your SHIP locator, promoting Open Enrollment; 877-839-2675 is SHIP TA Center line. ACL-funded; no pause notice."
   },
   {
@@ -1834,7 +1834,7 @@
    "sources": [
     "https://www.dav.org/veterans/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Nov 28: old link redirects to the Free Services for Veterans page; link updated."
   },
   {
@@ -1868,7 +1868,7 @@
    "sources": [
     "https://alsnorthwest.org/navigating-als/als-care-services/medical-equipment-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Loans at no charge for as long as needed, subject to availability; regional coordinators (SW WA/Portland: Gabriel O'Brien 503-238-5559 x124; communication equip 503-765-7635). No pause notice."
   },
   {
@@ -1902,7 +1902,7 @@
    "sources": [
     "https://als-ny.org/navigating-als/transportation-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Lopatin program active: free ambulette/car service to ALS Center/clinic, 4 ALS Center visits/yr due to limited funding, mileage caps may apply; Christine Dunn (212) 720-3044. Page last modified Nov 20"
   },
   {
@@ -1936,7 +1936,7 @@
    "sources": [
     "https://als-ny.org/navigating-als/equipment-loan-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Equipment loans 'at no cost to the recipient or family'; NYC, Westchester, Rockland, Orange, Ulster, Dutchess, Putnam, LI, central/northern NJ; availability depends on donations; (212) 720-3058 for la"
   },
   {
@@ -1970,7 +1970,7 @@
    "sources": [
     "https://alsmidatlantic.org/navigating-als/our-care-services/equipment-loan-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Nov 28: page moved on the chapter site; link updated. Program text unchanged."
   },
   {
@@ -2004,7 +2004,7 @@
    "sources": [
     "https://alsmidatlantic.org/navigating-als/our-care-services/transportation-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Nov 28: page moved on the chapter site; link updated. Program text unchanged."
   },
   {
@@ -2036,7 +2036,7 @@
    "sources": [
     "https://alsuoc.org/navigating-als/equipment-loan-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Equipment 'loaned at no cost to people living with ALS in Orange County, CA'; first-come first-served, stock varies weekly; call/text 714-285-1088 or info@alsuoc.org. Augmentative Communication on sep"
   },
   {
@@ -2068,7 +2068,7 @@
    "sources": [
     "https://alsnc.org/navigating-als/equipment-loan-program/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Loaner program only for NC residents with verified ALS diagnosis; seven equipment types, four closets w/ Stalls Medical & Adaptive Vans; free delivery/pickup; equipment stays in NC; Diana Van Valen 91"
   },
   {
@@ -2100,7 +2100,7 @@
    "sources": [
     "https://alsnetwork.org/serving-hawaiis-als-community/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Hawaii page lists care management, monthly connection groups (Nov 2026-Apr 2027 calendar), DME and AAC device loans, emergency/disaster assistance; Mac Negre, Equipment Lending Coordinator, 808-394-76"
   },
   {
@@ -2131,7 +2131,7 @@
    "sources": [
     "https://triagecancer.org/gethelp"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Nov 28: old link redirects to the Legal & Financial Navigation Program page; link updated."
   },
   {
@@ -2160,7 +2160,7 @@
    "sources": [
     "https://dollarfor.org/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Homepage: 'We can help you apply — for free' for hospital charity care; 'on average, a family of 4 earning less than $100,000 a year will qualify'; nonprofit hospitals legally required to offer. No pa"
   },
   {
@@ -2190,7 +2190,7 @@
    "sources": [
     "https://liheapch.ncat.org/node/1516"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "NEAR page: free referral service to local LIHEAP office; 1-866-674-6327 or energyassistance@ncat.org with city/county/state. No shutdown/funding notice on page; links OCS Disaster Flexibilities Hub."
   },
   {
@@ -2222,7 +2222,7 @@
    "sources": [
     "https://www.texasramps.org/request-a-ramp/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Referrals only from qualified orgs/healthcare professionals/EMS-fire-police; verified mobility need + financial hardship; wait 3-6 months or longer, Amarillo ~30 days; referral@texasramps.org, (214) 5"
   },
   {
@@ -2254,7 +2254,7 @@
    "sources": [
     "https://www.legalhospice.org/services"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Services page lists estate planning (wills, POA, living wills, guardianship), insurance, employment, public benefits/SS appeals, housing/eviction for HIV or terminal diagnosis; Dallas 75219; (214) 521"
   },
   {
@@ -2288,7 +2288,7 @@
    "sources": [
     "https://www.glwd.org/get-meals/for-you-or-your-loved-ones/eligibility-forms-client-form/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Eligibility unchanged: severe and/or chronic illness, lives in NYC or Hudson County NJ, difficulty shopping/cooking, provider-signed referral form; 212-294-8102, clientservices@glwd.org. No waitlist n"
   },
   {
@@ -2322,7 +2322,7 @@
    "sources": [
     "https://www.servings.org/meal-delivery/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Weekly medically tailored meals 'at no cost to them' for MA and RI residents with critical/chronic illness and food insecurity; provider completes Medical Certification Form (self-referral OK); 617-52"
   },
   {
@@ -2353,7 +2353,7 @@
    "sources": [
     "https://www.als.org/support/programs/communication-support-program-alabama"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-26 from the ALS Association program catalog; page read in Chrome."
   },
   {
@@ -2385,7 +2385,7 @@
     "https://www.als.org/support/programs/youth-and-children-program-texas",
     "https://www.als.org/support/programs/caregiver-program-texas"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-26 from the ALS Association program catalog; page read in Chrome."
   },
   {
@@ -2421,7 +2421,7 @@
    "sources": [
     "https://www.medicaid.gov/medicaid/home-community-based-services"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-30 on the suggestion of a CCALS care liaison. Nov 2, 2026: medicaid.gov moved the HCBS overview (old /index.html URL now 404); link updated to the new page, which loads. State details must be checked locally."
   },
   {
@@ -2458,7 +2458,7 @@
    "sources": [
     "https://www.mass.gov/info-details/masshealth-commonhealth"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-30; mass.gov page read (eligibility, premiums, application routes)."
   },
   {
@@ -2487,7 +2487,7 @@
    "sources": [
     "https://globalneuroycare.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-30 on a CCALS liaison's recommendation; homepage read."
   },
   {
@@ -2519,7 +2519,7 @@
    "sources": [
     "https://www.mghpact.org"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-10-30; site read (cancer-focused with other-illness guides; free MGH consultations)."
   },
   {
@@ -2552,7 +2552,7 @@
    "sources": [
     "https://www.medicare.gov/care-compare/?providerType=HomeHealth"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-11-05 to answer 'how do I find in-home care near me'. Care Compare loads with the Home health provider type; Medicare home health coverage rules unchanged."
   },
   {
@@ -2583,7 +2583,7 @@
    "sources": [
     "https://eldercare.acl.gov/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-11-05. eldercare.acl.gov live: 'Find help in your community by entering a location', 1-800-677-1116 call or text, online chat."
   },
   {
@@ -2613,12 +2613,12 @@
    "sources": [
     "https://www.caregiver.org/connecting-caregivers/services-by-state/"
    ],
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "verifyNote": "Added 2026-11-05. Services by State page live ('helps family caregivers locate public, nonprofit, and private programs and services nearest their loved one')."
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "id": "als-united-indiana-adaptive-equipment-lending",
    "kind": "service",
    "name": "Adaptive Equipment Lending Program",
@@ -2652,7 +2652,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "id": "als-united-missouri-adaptive-equipment-lending",
    "kind": "service",
    "name": "Adaptive Equipment Lending Program",
@@ -2686,7 +2686,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "id": "als-united-indiana-online-counseling",
    "kind": "service",
    "name": "ALS Online Counseling Services",
@@ -2717,7 +2717,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "id": "als-united-missouri-online-counseling",
    "kind": "service",
    "name": "ALS Online Counseling Services",
@@ -2748,7 +2748,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "id": "allys-wish",
    "kind": "service",
    "name": "Wishes for Terminally Ill Mothers",
@@ -2780,7 +2780,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "id": "pals-for-pals-cincinnati-family-help",
    "name": "Free help at home for ALS families in Greater Cincinnati",
@@ -2812,7 +2812,7 @@
   },
   {
    "deadline": null,
-   "lastVerified": "2026-12-28",
+   "lastVerified": "2026-12-30",
    "kind": "service",
    "id": "als-lifeline-direct-help",
    "name": "Hands-on help and donated equipment",

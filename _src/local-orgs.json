@@ -1,6 +1,6 @@
 {
   "_about": "Local ALS organizations people can call. Used by build.py (/local-organizations page, footer), build_detail.py (state pages) and build_map.py (map state panel). Names, phones and service areas are copied from each organization's own site; re-check them when the grants are re-checked.",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "partly": ["KY", "NY", "OH", "PA", "WA"],
   "alsa": {
     "name": "The ALS Association",
